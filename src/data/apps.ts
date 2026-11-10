@@ -18,6 +18,8 @@ export interface AppScores {
 export interface ShortDramaApp {
   slug: string;
   name: string;
+  /** Short ranking label, e.g. "Best overall" */
+  shortLabel: string;
   tagline: string;
   website: string;
   platforms: Array<'iOS' | 'Android' | 'Web'>;
@@ -30,7 +32,12 @@ export interface ShortDramaApp {
   scores: AppScores;
   pros: string[];
   cons: string[];
+  tags: string[];
+  /** Placeholder icon background (no official logos as brand assets) */
+  iconBg: string;
   bestFor: string;
+  /** Public ranking score shown on cards (out of 10), topdrama-style */
+  displayScore: number;
   rank: number;
   featured: boolean;
 }
@@ -48,10 +55,34 @@ export function overallScore(scores: AppScores): number {
   return Math.round(avg * 10) / 10;
 }
 
+/** Prefer curated displayScore; fall back to averaged 1–5 scores × 2. */
+export function scoreOutOfTen(appOrScores: ShortDramaApp | AppScores): number {
+  if ('displayScore' in appOrScores) return appOrScores.displayScore;
+  return Math.round(overallScore(appOrScores) * 2 * 10) / 10;
+}
+
+export function ratingLabel(score10: number): string {
+  if (score10 >= 9.5) return 'Exceptional';
+  if (score10 >= 8.8) return 'Excellent';
+  if (score10 >= 8.0) return 'Great';
+  if (score10 >= 7.0) return 'Good';
+  return 'Fair';
+}
+
+export function platformTag(platforms: ShortDramaApp['platforms']): string {
+  const map: Record<string, string> = {
+    iOS: 'iPhone',
+    Android: 'Android',
+    Web: 'web player',
+  };
+  return platforms.map((p) => map[p] ?? p).join(' · ');
+}
+
 export const apps: ShortDramaApp[] = [
   {
     slug: 'dramabox',
     name: 'DramaBox',
+    shortLabel: 'Best overall',
     tagline: 'Fast-paced vertical dramas with frequent new releases.',
     website: 'https://www.dramabox.com',
     platforms: ['iOS', 'Android', 'Web'],
@@ -70,13 +101,17 @@ export const apps: ShortDramaApp[] = [
       'Coin / unlock pricing can feel aggressive mid-episode',
       'Weekly plans add up quickly without careful use',
     ],
+    tags: ['First episodes free', 'Large catalog'],
+    iconBg: '#7c3aed',
     bestFor: 'Viewers who want the widest short-drama catalog',
+    displayScore: 9.8,
     rank: 1,
     featured: true,
   },
   {
     slug: 'reelshort',
     name: 'ReelShort',
+    shortLabel: 'Best English originals',
     tagline: 'Polished originals and strong mobile playback experience.',
     website: 'https://www.reelshort.com',
     platforms: ['iOS', 'Android'],
@@ -95,13 +130,17 @@ export const apps: ShortDramaApp[] = [
       'Free episodes are limited before coin unlocks',
       'Weekly subscription is easy to forget to cancel',
     ],
+    tags: ['Strong originals', 'Clear plans'],
+    iconBg: '#8b5cf6',
     bestFor: 'Users who prefer polished originals over sheer volume',
+    displayScore: 9.6,
     rank: 2,
     featured: true,
   },
   {
     slug: 'netshort',
     name: 'NetShort',
+    shortLabel: 'Best value',
     tagline: 'Budget-friendly short dramas with a lighter paywall feel.',
     website: 'https://www.netshort.com',
     platforms: ['iOS', 'Android'],
@@ -120,13 +159,17 @@ export const apps: ShortDramaApp[] = [
       'Smaller hit catalog than DramaBox / ReelShort',
       'App store ratings and availability vary by region',
     ],
+    tags: ['Lower entry price', 'Friendlier free path'],
+    iconBg: '#a78bfa',
     bestFor: 'Price-sensitive viewers testing the short-drama format',
+    displayScore: 9.4,
     rank: 3,
     featured: true,
   },
   {
     slug: 'shortmax',
     name: 'ShortMax',
+    shortLabel: 'Best for binge scrolling',
     tagline: 'High-volume feeds aimed at binge sessions.',
     website: 'https://www.shortmax.tv',
     platforms: ['iOS', 'Android'],
@@ -145,13 +188,17 @@ export const apps: ShortDramaApp[] = [
       'Discovery quality varies; hits sit next to filler',
       'Pricing details change often — verify before buying',
     ],
+    tags: ['Feed-style browse', 'Promo coin packs'],
+    iconBg: '#6d28d9',
     bestFor: 'Mobile users who scroll and sample many titles quickly',
+    displayScore: 9.2,
     rank: 4,
     featured: true,
   },
   {
     slug: 'goodshort',
     name: 'GoodShort',
+    shortLabel: 'Best for romance fans',
     tagline: 'Romance-heavy shorts with frequent coin promotions.',
     website: 'https://www.goodshort.com',
     platforms: ['iOS', 'Android'],
@@ -170,7 +217,10 @@ export const apps: ShortDramaApp[] = [
       'Paywall can interrupt mid-arc hard',
       'Subscription value depends heavily on how much you watch',
     ],
+    tags: ['Romance-heavy', 'Frequent promos'],
+    iconBg: '#5b21b6',
     bestFor: 'Romance fans who already expect to unlock episodes',
+    displayScore: 9.0,
     rank: 5,
     featured: true,
   },

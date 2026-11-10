@@ -1,7 +1,6 @@
 ---
-import type { ScoreKey, ShortDramaApp } from '@/data/apps';
-import { SCORE_LABELS, overallScore } from '@/data/apps';
-import ScoreBar from '@/components/ScoreBar.astro';
+import type { ShortDramaApp } from '@/data/apps';
+import { platformTag, ratingLabel, scoreOutOfTen } from '@/data/apps';
 import AffiliateLink from '@/components/AffiliateLink.astro';
 
 interface Props {
@@ -9,63 +8,126 @@ interface Props {
 }
 
 const { app } = Astro.props;
-const score = overallScore(app.scores);
-const scoreKeys = Object.keys(SCORE_LABELS) as ScoreKey[];
+const score10 = scoreOutOfTen(app);
+const label = ratingLabel(score10);
+const isTop = app.rank === 1;
+const isRunner = app.rank === 2;
+const starsFilled = Math.max(1, Math.min(5, Math.round(score10 / 2)));
+const ctaLabel = isTop ? 'Watch Free' : 'Visit Site';
+const pills = [...app.tags, platformTag(app.platforms)];
+const initial = app.name.slice(0, 1).toUpperCase();
 ---
 
-<article class="rounded-2xl border border-border bg-surface p-5 shadow-sm">
-  <div class="flex flex-wrap items-start justify-between gap-3">
-    <div class="flex items-start gap-3">
+<article
+  id={isTop ? 'ranking' : undefined}
+  class:list={[
+    'relative rounded-2xl bg-surface p-6 shadow-[0_2px_8px_rgba(0,0,0,0.06)] lg:p-7',
+    isTop ? 'border-2 border-top' : 'border border-border',
+  ]}
+>
+  {
+    isTop && (
+      <div class="absolute left-0 top-0 rounded-br-md bg-top px-3 py-1.5 text-xs font-bold text-white">
+        Top Drama App 2026
+      </div>
+    )
+  }
+  {
+    isRunner && (
+      <div class="absolute left-0 top-0 rounded-br-md bg-runner px-3 py-1.5 text-xs font-bold text-white">
+        Runner-up
+      </div>
+    )
+  }
+
+  <div class:list={['lg:grid lg:grid-cols-[auto_1fr_auto] lg:items-start lg:gap-8', (isTop || isRunner) && 'mt-6']}>
+    <!-- Left: rank + icon -->
+    <div class="flex items-center gap-4 lg:pt-1">
       <div
-        class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-600 text-sm font-bold text-white"
+        class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-ink text-base font-bold"
         aria-label={`Rank ${app.rank}`}
       >
-        #{app.rank}
+        {app.rank}
       </div>
-      <div>
-        <h2 class="text-xl font-semibold tracking-tight">
-          <a class="hover:text-brand-700" href={`/reviews/${app.slug}`}>{app.name}</a>
-        </h2>
-        <p class="mt-1 text-sm text-muted">{app.tagline}</p>
-        <p class="mt-2 text-xs text-muted">
-          Best for: <span class="text-ink">{app.bestFor}</span>
-        </p>
+      <div
+        class="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl text-2xl font-bold text-white shadow-md"
+        style={`background:${app.iconBg}`}
+        aria-hidden="true"
+      >
+        {initial}
+      </div>
+
+      <!-- Mobile score (hidden on desktop; desktop score sits on the right) -->
+      <div class="ml-auto flex items-center gap-2.5 lg:hidden">
+        <div class="text-right">
+          <div class="text-sm font-bold text-score">{label}</div>
+          <div class="mt-0.5 flex justify-end gap-px" aria-hidden="true">
+            {Array.from({ length: 5 }).map((_, i) => (
+              <span class:list={['text-[13px]', i < starsFilled ? 'text-star' : 'text-border']}>★</span>
+            ))}
+          </div>
+        </div>
+        <div class="rounded-md bg-score px-2.5 py-1.5 text-center text-white">
+          <div class="text-[1.35rem] font-bold leading-none tabular-nums">{score10.toFixed(1)}</div>
+        </div>
       </div>
     </div>
-    <div class="rounded-xl bg-brand-50 px-3 py-2 text-center">
-      <div class="text-2xl font-bold text-brand-700 tabular-nums">{score}</div>
-      <div class="text-[11px] uppercase tracking-wide text-muted">Overall</div>
-    </div>
-  </div>
 
-  <div class="mt-5 grid gap-3 sm:grid-cols-2">
-    {scoreKeys.map((key) => (
-      <ScoreBar label={SCORE_LABELS[key]} value={app.scores[key]} />
-    ))}
-  </div>
+    <!-- Center: copy + CTA -->
+    <div class="mt-4 min-w-0 lg:mt-0">
+      <h2 class="text-xl font-bold leading-snug text-ink lg:text-2xl">
+        {app.name}
+        <span class="font-semibold text-muted"> – {app.shortLabel}</span>
+      </h2>
 
-  <div class="mt-5 grid gap-4 sm:grid-cols-2">
-    <div>
-      <h3 class="text-sm font-semibold text-emerald-700">Pros</h3>
-      <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-muted">
-        {app.pros.slice(0, 2).map((item) => <li>{item}</li>)}
+      <ul class="mt-3 grid gap-1.5 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+        {
+          app.pros.slice(0, 3).map((item) => (
+            <li class="flex gap-2 text-[15px] leading-6 text-muted">
+              <span class="mt-[1px] font-bold text-check" aria-hidden="true">
+                ✓
+              </span>
+              <span>{item}</span>
+            </li>
+          ))
+        }
       </ul>
-    </div>
-    <div>
-      <h3 class="text-sm font-semibold text-rose-700">Cons</h3>
-      <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-muted">
-        {app.cons.slice(0, 2).map((item) => <li>{item}</li>)}
-      </ul>
-    </div>
-  </div>
 
-  <div class="mt-5 flex flex-wrap gap-3">
-    <AffiliateLink affiliateKey={app.affiliateKey} variant="button" label={`Try ${app.name}`} />
-    <a
-      href={`/reviews/${app.slug}`}
-      class="inline-flex items-center justify-center rounded-lg border border-border px-4 py-2.5 text-sm font-medium text-ink hover:bg-page"
-    >
-      Full review
-    </a>
+      <div class="mt-5 flex flex-wrap items-center gap-4">
+        <AffiliateLink
+          affiliateKey={app.affiliateKey}
+          variant="button"
+          label={ctaLabel}
+          class="min-w-[160px] px-8 py-3 text-base"
+        />
+        <a
+          href={`/reviews/${app.slug}/`}
+          class="text-sm font-medium text-ink underline decoration-border underline-offset-2 hover:text-link"
+        >
+          Read {app.name} review
+        </a>
+      </div>
+
+      <div class="mt-4 flex flex-wrap gap-2">
+        {
+          pills.map((tag) => (
+            <span class="rounded-full bg-pill px-3.5 py-1.5 text-[12px] font-medium text-pill-text">{tag}</span>
+          ))
+        }
+      </div>
+    </div>
+
+    <!-- Right: desktop score -->
+    <div class="hidden lg:flex lg:flex-col lg:items-end lg:gap-1 lg:pt-1">
+      <div class="text-right text-sm font-bold text-score">{label}</div>
+      <div class="flex justify-end gap-px" aria-hidden="true">
+        {Array.from({ length: 5 }).map((_, i) => (
+          <span class:list={['text-base', i < starsFilled ? 'text-star' : 'text-border']}>★</span>
+        ))}
+      </div>
+      <div class="mt-1 rounded-lg bg-score px-4 py-3 text-center text-white">
+        <div class="text-3xl font-bold leading-none tabular-nums">{score10.toFixed(1)}</div>
+      </div>
+    </div>
   </div>
 </article>

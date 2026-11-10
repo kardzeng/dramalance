@@ -1,17 +1,28 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  /* Match topdrama ranking accents; purple kept for DramaLance brand mark */
   --color-brand-50: #f5f3ff;
   --color-brand-100: #ede9fe;
   --color-brand-500: #7c3aed;
   --color-brand-600: #6d28d9;
   --color-brand-700: #5b21b6;
-  --color-ink: #0f172a;
-  --color-muted: #64748b;
+  --color-cta: #eb5e6c;
+  --color-cta-hover: #dd4f5d;
+  --color-score: #2f5aa8;
+  --color-top: #1f6b4f;
+  --color-runner: #2f5aa8;
+  --color-ink: #1a1a1a;
+  --color-muted: #5c5c5c;
   --color-surface: #ffffff;
-  --color-page: #f8fafc;
-  --color-border: #e2e8f0;
+  --color-page: #f3f4f6;
+  --color-border: #e5e7eb;
+  --color-star: #f5b301;
+  --color-check: #22a06b;
+  --color-pill: #e8eef8;
+  --color-pill-text: #334155;
+  --color-link: #2563eb;
 }
 
 html {
@@ -19,5 +30,6 @@ html {
 }
 
 body {
-  @apply bg-page text-ink antialiased;
+  @apply bg-page font-sans text-ink antialiased;
+  min-height: 100vh;
 }

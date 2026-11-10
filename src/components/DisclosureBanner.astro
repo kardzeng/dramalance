@@ -8,19 +8,13 @@ interface Props {
 const { compact = false } = Astro.props;
 ---
 
-<aside
-  class:list={[
-    'rounded-lg border border-amber-200 bg-amber-50 text-amber-950',
-    compact ? 'px-3 py-2 text-xs' : 'px-3 py-2.5 text-sm',
-  ]}
-  data-affiliate-disclosure="true"
->
+<aside class:list={[compact ? 'text-xs' : 'text-sm', 'text-muted']} data-affiliate-disclosure="true">
   <p>
-    <span class="font-semibold">Affiliate disclosure:</span>
+    <span class="font-semibold text-ink">Affiliate disclosure:</span>
     {' '}
     {site.disclosure}
     {' '}
-    <a class="underline underline-offset-2 hover:text-amber-900" href="/legal/disclosure/">
+    <a class="text-link underline underline-offset-2" href="/legal/disclosure/">
       Read our affiliate disclosure
     </a>
   </p>

@@ -1,85 +1,51 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import RankCard from '@/components/RankCard.astro';
-import { getRankedApps, overallScore } from '@/data/apps';
-import { site } from '@/data/site';
+import { getRankedApps } from '@/data/apps';
 import { websiteJsonLd } from '@/lib/seo';
 
 const ranked = getRankedApps();
-const updatedLabel = 'November 2026';
+const year = 2026;
 ---
 
 <BaseLayout
-  title="Best Short Drama Apps in 2026 — Ranked & Compared | DramaLance"
-  description="Independent 2026 rankings of DramaBox, ReelShort, NetShort, ShortMax, and GoodShort. Compare price, free path, and paywall fairness before you subscribe."
+  title={`Best Short Drama Apps ${year} — Ranked & Compared | DramaLance`}
+  description={`Independent ${year} rankings of DramaBox, ReelShort, NetShort, ShortMax, and GoodShort. Compare price, free path, and paywall fairness before you subscribe.`}
   canonicalPath="/"
   showAffiliateDisclosure
+  wide
+  fullBleed
   jsonLd={websiteJsonLd()}
 >
-  <section class="mb-8 rounded-2xl border border-border bg-surface p-6 sm:p-8">
-    <p class="text-sm font-medium uppercase tracking-wide text-brand-600">
-      {site.name} · 2026 rankings · Updated {updatedLabel}
-    </p>
-    <h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
-      Best Short Drama Apps in 2026
+  <section class="mx-auto max-w-6xl px-6 pb-6 pt-10 lg:px-8 lg:pt-14">
+    <h1 class="max-w-4xl text-3xl font-bold leading-tight tracking-tight text-ink lg:text-5xl">
+      The {ranked.length} best short drama apps of {year}, ranked
     </h1>
-    <p class="mt-3 max-w-2xl text-muted">
-      We score each app on price, library depth, free viewing path, and paywall fairness.
-      Prices and coin packs change often — treat the numbers below as research baselines
-      and verify on the official app before you buy.
+    <p class="mt-4 max-w-3xl text-base leading-8 text-muted lg:text-lg">
+      Updated for {year}. We score each app on price, library depth, free viewing path, and paywall fairness.
+      See
+      <a class="text-link underline underline-offset-2" href="/about/">how we rate</a>.
     </p>
   </section>
 
-  <section class="mb-10 overflow-x-auto rounded-2xl border border-border bg-surface">
-    <table class="min-w-full text-left text-sm">
-      <thead class="border-b border-border bg-page text-muted">
-        <tr>
-          <th class="px-4 py-3 font-medium">Rank</th>
-          <th class="px-4 py-3 font-medium">App</th>
-          <th class="px-4 py-3 font-medium">Overall</th>
-          <th class="px-4 py-3 font-medium">Weekly from</th>
-          <th class="px-4 py-3 font-medium">Best for</th>
-        </tr>
-      </thead>
-      <tbody>
-        {
-          ranked.map((app) => (
-            <tr class="border-b border-border last:border-0">
-              <td class="px-4 py-3 font-semibold tabular-nums">#{app.rank}</td>
-              <td class="px-4 py-3">
-                <a class="font-medium text-brand-700 hover:underline" href={`/reviews/${app.slug}`}>
-                  {app.name}
-                </a>
-              </td>
-              <td class="px-4 py-3 tabular-nums">{overallScore(app.scores)}</td>
-              <td class="px-4 py-3 tabular-nums">
-                {app.weeklyPriceUsd != null ? `$${app.weeklyPriceUsd.toFixed(2)}` : '—'}
-              </td>
-              <td class="px-4 py-3 text-muted">{app.bestFor}</td>
-            </tr>
-          ))
-        }
-      </tbody>
-    </table>
-  </section>
-
-  <section class="space-y-5">
-    <h2 class="text-xl font-semibold tracking-tight">Full scorecards</h2>
+  <section class="mx-auto max-w-6xl space-y-5 px-6 pb-12 lg:px-8" aria-label="Short drama app rankings">
     {ranked.map((app) => <RankCard app={app} />)}
   </section>
 
-  <section class="mt-12 grid gap-4 sm:grid-cols-3">
-    <a href="/reviews/dramabox" class="rounded-2xl border border-border bg-surface p-5 hover:border-brand-500">
-      <h2 class="font-semibold">Reviews</h2>
-      <p class="mt-2 text-sm text-muted">Deep scorecards for DramaBox, ReelShort, and more.</p>
-    </a>
-    <a href="/compare/dramabox-vs-reelshort" class="rounded-2xl border border-border bg-surface p-5 hover:border-brand-500">
-      <h2 class="font-semibold">Compare</h2>
-      <p class="mt-2 text-sm text-muted">Head-to-head tables and free-app roundups.</p>
-    </a>
-    <a href="/guides/how-to-watch-dramabox-free" class="rounded-2xl border border-border bg-surface p-5 hover:border-brand-500">
-      <h2 class="font-semibold">Guides</h2>
-      <p class="mt-2 text-sm text-muted">Free watching tips and subscription cancel steps.</p>
-    </a>
+  <section class="mx-auto max-w-6xl px-6 pb-16 lg:px-8">
+    <div class="grid gap-4 md:grid-cols-3">
+      <a href="/reviews/dramabox/" class="rounded-2xl border border-border bg-surface p-6 hover:border-score">
+        <h2 class="text-lg font-bold text-ink">Reviews</h2>
+        <p class="mt-2 text-sm leading-6 text-muted">Deep scorecards for every ranked app.</p>
+      </a>
+      <a href="/compare/dramabox-vs-reelshort/" class="rounded-2xl border border-border bg-surface p-6 hover:border-score">
+        <h2 class="text-lg font-bold text-ink">Compare</h2>
+        <p class="mt-2 text-sm leading-6 text-muted">Head-to-head tables and free-app roundups.</p>
+      </a>
+      <a href="/guides/how-to-watch-dramabox-free/" class="rounded-2xl border border-border bg-surface p-6 hover:border-score">
+        <h2 class="text-lg font-bold text-ink">Guides</h2>
+        <p class="mt-2 text-sm leading-6 text-muted">Free watching tips and cancel steps.</p>
+      </a>
+    </div>
   </section>
 </BaseLayout>
