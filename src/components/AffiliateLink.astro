@@ -1,0 +1,44 @@
+---
+/**
+ * Only allowed component for outbound affiliate CTAs.
+ * Forces rel="sponsored noopener" + target="_blank".
+ * URL is read as-is from affiliate.ts (no mutation, no redirect wrapper).
+ */
+import { getAffiliateUrl, isAffiliateConfigured, type AffiliateKey } from '@/data/affiliate';
+
+type Variant = 'button' | 'link' | 'raw';
+
+interface Props {
+  affiliateKey: AffiliateKey | string;
+  variant?: Variant;
+  class?: string;
+  /** Optional visible label when not using a default slot */
+  label?: string;
+}
+
+const { affiliateKey, variant = 'link', class: className, label } = Astro.props;
+const href = getAffiliateUrl(affiliateKey);
+const configured = isAffiliateConfigured(affiliateKey);
+
+const variantClass =
+  variant === 'button'
+    ? 'inline-flex items-center justify-center rounded-lg bg-brand-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-brand-700'
+    : variant === 'link'
+      ? 'font-medium text-brand-700 underline-offset-2 hover:underline'
+      : '';
+
+const classes = [variantClass, className].filter(Boolean).join(' ');
+---
+
+<a
+  href={href}
+  target="_blank"
+  rel="sponsored noopener"
+  data-affiliate="true"
+  data-affiliate-key={affiliateKey}
+  data-affiliate-configured={configured ? 'true' : 'false'}
+  class={classes || undefined}
+  title={configured ? undefined : 'Affiliate tracking link placeholder — replace in src/data/affiliate.ts'}
+>
+  <slot>{label}</slot>
+</a>

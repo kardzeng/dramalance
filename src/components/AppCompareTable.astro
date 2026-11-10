@@ -1,0 +1,51 @@
+---
+import type { ShortDramaApp } from '@/data/apps';
+import { overallScore } from '@/data/apps';
+
+interface Props {
+  apps: ShortDramaApp[];
+  highlightSlug?: string;
+}
+
+const { apps, highlightSlug } = Astro.props;
+---
+
+<div class="overflow-x-auto rounded-2xl border border-border bg-surface">
+  <table class="min-w-full text-left text-sm">
+    <thead class="border-b border-border bg-page text-muted">
+      <tr>
+        <th class="px-4 py-3 font-medium">App</th>
+        <th class="px-4 py-3 font-medium">Overall</th>
+        <th class="px-4 py-3 font-medium">Weekly</th>
+        <th class="px-4 py-3 font-medium">Coins from</th>
+        <th class="px-4 py-3 font-medium">Best for</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        apps.map((app) => (
+          <tr
+            class:list={[
+              'border-b border-border last:border-0',
+              highlightSlug === app.slug && 'bg-brand-50/60',
+            ]}
+          >
+            <td class="px-4 py-3">
+              <a class="font-medium text-brand-700 hover:underline" href={`/reviews/${app.slug}`}>
+                {app.name}
+              </a>
+            </td>
+            <td class="px-4 py-3 tabular-nums">{overallScore(app.scores)}</td>
+            <td class="px-4 py-3 tabular-nums">
+              {app.weeklyPriceUsd != null ? `$${app.weeklyPriceUsd.toFixed(2)}` : '—'}
+            </td>
+            <td class="px-4 py-3 tabular-nums">
+              {app.coinPackFromUsd != null ? `$${app.coinPackFromUsd.toFixed(2)}` : '—'}
+            </td>
+            <td class="px-4 py-3 text-muted">{app.bestFor}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>

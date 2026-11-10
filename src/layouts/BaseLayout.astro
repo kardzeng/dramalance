@@ -1,0 +1,103 @@
+---
+import '@/styles/global.css';
+import DisclosureBanner from '@/components/DisclosureBanner.astro';
+import JsonLd from '@/components/JsonLd.astro';
+import { site } from '@/data/site';
+import { absoluteUrl, defaultOgImage } from '@/lib/seo';
+
+interface Props {
+  title: string;
+  description?: string;
+  /** Pathname for canonical + OG url, e.g. /reviews/dramabox/ */
+  canonicalPath?: string;
+  ogImage?: string;
+  ogType?: 'website' | 'article';
+  noindex?: boolean;
+  /** Auto-inject FTC disclosure at the top of <main> on affiliate pages */
+  showAffiliateDisclosure?: boolean;
+  jsonLd?: Record<string, unknown> | Array<Record<string, unknown> | null | undefined>;
+}
+
+const {
+  title,
+  description = site.tagline,
+  canonicalPath,
+  ogImage = defaultOgImage(),
+  ogType = 'website',
+  noindex = false,
+  showAffiliateDisclosure = false,
+  jsonLd,
+} = Astro.props;
+
+const canonical = absoluteUrl(canonicalPath ?? Astro.url.pathname);
+const ogImageAbsolute = absoluteUrl(ogImage);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    {noindex && <meta name="robots" content="noindex,nofollow" />}
+    <title>{title}</title>
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImageAbsolute} />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageAbsolute} />
+
+    {jsonLd && <JsonLd data={jsonLd} />}
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <header class="border-b border-border bg-surface">
+      <div class="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-4">
+        <a href="/" class="text-lg font-semibold tracking-tight text-ink">
+          Drama<span class="text-brand-600">Lance</span>
+        </a>
+        <nav class="flex flex-wrap gap-4 text-sm text-muted">
+          <a class="hover:text-ink" href="/">Rankings</a>
+          <a class="hover:text-ink" href="/reviews/dramabox">Reviews</a>
+          <a class="hover:text-ink" href="/compare/dramabox-vs-reelshort">Compare</a>
+          <a class="hover:text-ink" href="/guides/how-to-watch-dramabox-free">Guides</a>
+          <a class="hover:text-ink" href="/about">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="mx-auto w-full max-w-5xl flex-1 px-4 py-8">
+      {
+        showAffiliateDisclosure && (
+          <div class="mb-6">
+            <DisclosureBanner />
+          </div>
+        )
+      }
+      <slot />
+    </main>
+
+    <footer class="border-t border-border bg-surface">
+      <div class="mx-auto flex max-w-5xl flex-col gap-2 px-4 py-6 text-sm text-muted sm:flex-row sm:justify-between">
+        <p>© {new Date().getFullYear()} {site.name}. Independent affiliate reviews.</p>
+        <div class="flex gap-4">
+          <a class="hover:text-ink" href="/legal/disclosure">Disclosure</a>
+          <a class="hover:text-ink" href="/legal/privacy">Privacy</a>
+          <a class="hover:text-ink" href="/about">About</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

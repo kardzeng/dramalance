@@ -1,0 +1,121 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ReviewScoreCard from '@/components/ReviewScoreCard.astro';
+import ProsCons from '@/components/ProsCons.astro';
+import AffiliateCta from '@/components/AffiliateCta.astro';
+import AppCompareTable from '@/components/AppCompareTable.astro';
+import FaqList from '@/components/FaqList.astro';
+import Prose from '@/components/Prose.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import { getAppBySlug, getRankedApps } from '@/data/apps';
+import { site } from '@/data/site';
+import { articleJsonLd, breadcrumbJsonLd, faqPageJsonLd } from '@/lib/seo';
+
+export async function getStaticPaths() {
+  const reviews = await getCollection('reviews', ({ data }) => !data.draft);
+  return reviews.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const app = getAppBySlug(entry.data.appSlug);
+
+if (!app) {
+  throw new Error(`Unknown appSlug "${entry.data.appSlug}" in review ${entry.id}`);
+}
+
+const path = `/reviews/${entry.id}/`;
+const peers = getRankedApps().filter((item) => item.slug !== app.slug).slice(0, 4);
+const relatedCompares = (await getCollection('compares', ({ data }) => !data.draft)).filter(
+  (compare) => compare.data.appSlugs.includes(app.slug),
+);
+
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Reviews', href: '/reviews/dramabox/' },
+  { name: app.name, href: path },
+];
+---
+
+<BaseLayout
+  title={entry.data.title}
+  description={entry.data.description}
+  canonicalPath={path}
+  ogType="article"
+  showAffiliateDisclosure
+  jsonLd={[
+    articleJsonLd({
+      title: entry.data.title,
+      description: entry.data.description,
+      path,
+      publishedAt: entry.data.publishedAt,
+      updatedAt: entry.data.updatedAt,
+    }),
+    faqPageJsonLd(entry.data.faqs),
+    breadcrumbJsonLd(crumbs),
+  ]}
+>
+  <article class="space-y-8">
+    <header class="space-y-3">
+      <Breadcrumbs items={crumbs} />
+      <p class="text-sm font-medium uppercase tracking-wide text-brand-600">
+        App review · Rank #{app.rank}
+      </p>
+      <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">{entry.data.title}</h1>
+      <p class="max-w-2xl text-muted">{entry.data.description}</p>
+    </header>
+
+    <ReviewScoreCard app={app} />
+
+    <ProsCons pros={app.pros} cons={app.cons} />
+
+    <AffiliateCta
+      affiliateKey={app.affiliateKey}
+      label={`Try ${app.name}`}
+      secondaryHref="/"
+      secondaryLabel="See full rankings"
+    />
+
+    <Prose>
+      <Content />
+    </Prose>
+
+    <section class="space-y-3">
+      <h2 class="text-xl font-semibold tracking-tight">How {app.name} compares</h2>
+      <AppCompareTable apps={[app, ...peers]} highlightSlug={app.slug} />
+      <p class="text-sm text-muted">
+        Related:
+        {
+          peers.slice(0, 2).map((peer, index) => (
+            <>
+              {index > 0 && ' · '}
+              <a class="text-brand-700 hover:underline" href={`/reviews/${peer.slug}/`}>
+                {peer.name} review
+              </a>
+            </>
+          ))
+        }
+        {
+          relatedCompares.slice(0, 2).map((compare) => (
+            <>
+              {' · '}
+              <a class="text-brand-700 hover:underline" href={`/compare/${compare.id}/`}>
+                {compare.data.title}
+              </a>
+            </>
+          ))
+        }
+      </p>
+    </section>
+
+    <FaqList items={entry.data.faqs} />
+
+    <p class="text-xs text-muted">
+      Reviewed for {site.name}. Pricing fields are placeholders until verified on the official app.
+    </p>
+  </article>
+</BaseLayout>

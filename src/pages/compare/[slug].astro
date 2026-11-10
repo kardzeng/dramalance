@@ -1,0 +1,105 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import AppCompareTable from '@/components/AppCompareTable.astro';
+import AffiliateCta from '@/components/AffiliateCta.astro';
+import FaqList from '@/components/FaqList.astro';
+import Prose from '@/components/Prose.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import { getAppBySlug } from '@/data/apps';
+import { articleJsonLd, breadcrumbJsonLd, faqPageJsonLd } from '@/lib/seo';
+
+export async function getStaticPaths() {
+  const compares = await getCollection('compares', ({ data }) => !data.draft);
+  return compares.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const apps = entry.data.appSlugs.map((slug) => {
+  const app = getAppBySlug(slug);
+  if (!app) throw new Error(`Unknown appSlug "${slug}" in compare ${entry.id}`);
+  return app;
+});
+const primary = apps[0];
+const path = `/compare/${entry.id}/`;
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Compare', href: '/compare/dramabox-vs-reelshort/' },
+  { name: entry.data.title, href: path },
+];
+---
+
+<BaseLayout
+  title={entry.data.title}
+  description={entry.data.description}
+  canonicalPath={path}
+  ogType="article"
+  showAffiliateDisclosure
+  jsonLd={[
+    articleJsonLd({
+      title: entry.data.title,
+      description: entry.data.description,
+      path,
+      publishedAt: entry.data.publishedAt,
+      updatedAt: entry.data.updatedAt,
+    }),
+    faqPageJsonLd(entry.data.faqs),
+    breadcrumbJsonLd(crumbs),
+  ]}
+>
+  <article class="space-y-8">
+    <header class="space-y-3">
+      <Breadcrumbs items={crumbs} />
+      <p class="text-sm font-medium uppercase tracking-wide text-brand-600">Comparison</p>
+      <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">{entry.data.title}</h1>
+      <p class="max-w-2xl text-muted">{entry.data.description}</p>
+    </header>
+
+    <AppCompareTable apps={apps} />
+
+    {
+      entry.data.verdict && (
+        <aside class="rounded-2xl border border-brand-100 bg-brand-50 p-5">
+          <h2 class="text-sm font-semibold uppercase tracking-wide text-brand-700">Quick verdict</h2>
+          <p class="mt-2 text-sm text-ink">{entry.data.verdict}</p>
+        </aside>
+      )
+    }
+
+    {
+      primary && (
+        <AffiliateCta
+          affiliateKey={primary.affiliateKey}
+          label={`Start with ${primary.name}`}
+          secondaryHref={`/reviews/${primary.slug}/`}
+          secondaryLabel={`${primary.name} review`}
+        />
+      )
+    }
+
+    <Prose>
+      <Content />
+    </Prose>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold tracking-tight">Deep reviews</h2>
+      <ul class="list-disc space-y-1 pl-5 text-sm text-muted">
+        {
+          apps.map((app) => (
+            <li>
+              <a class="text-brand-700 hover:underline" href={`/reviews/${app.slug}/`}>
+                {app.name} review
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <FaqList items={entry.data.faqs} />
+  </article>
+</BaseLayout>

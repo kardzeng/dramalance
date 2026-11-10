@@ -1,0 +1,16 @@
+---
+interface Props {
+  data: Record<string, unknown> | Array<Record<string, unknown> | null | undefined>;
+}
+
+const { data } = Astro.props;
+const payloads = (Array.isArray(data) ? data : [data]).filter(
+  (item): item is Record<string, unknown> => Boolean(item),
+);
+---
+
+{
+  payloads.map((payload) => (
+    <script type="application/ld+json" set:html={JSON.stringify(payload)} />
+  ))
+}

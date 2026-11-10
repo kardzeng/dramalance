@@ -1,0 +1,23 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { site } from '@/data/site';
+---
+
+<BaseLayout
+  title={`Affiliate Disclosure — ${site.name}`}
+  description="FTC-style affiliate disclosure for DramaLance."
+  canonicalPath="/legal/disclosure/"
+>
+  <article class="space-y-4">
+    <h1 class="text-3xl font-bold tracking-tight">Affiliate Disclosure</h1>
+    <p class="text-muted">{site.disclosure}</p>
+    <p class="text-sm text-muted">
+      Some links on {site.domain} are affiliate tracking links. If you click and purchase or top up
+      inside a partner app, we may earn a commission. This does not change the price you pay.
+    </p>
+    <p class="text-sm text-muted">
+      We aim to label affiliate links with <code>rel="sponsored"</code> and to keep disclosures visible
+      on pages that contain partner CTAs.
+    </p>
+  </article>
+</BaseLayout>

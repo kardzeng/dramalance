@@ -1,0 +1,93 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import AffiliateCta from '@/components/AffiliateCta.astro';
+import FaqList from '@/components/FaqList.astro';
+import Prose from '@/components/Prose.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import { getAppBySlug } from '@/data/apps';
+import { articleJsonLd, breadcrumbJsonLd, faqPageJsonLd } from '@/lib/seo';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides', ({ data }) => !data.draft);
+  return guides.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const relatedApps = entry.data.relatedAppSlugs
+  .map((slug) => getAppBySlug(slug))
+  .filter((app): app is NonNullable<typeof app> => Boolean(app));
+const primary = relatedApps[0];
+const path = `/guides/${entry.id}/`;
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Guides', href: '/guides/how-to-watch-dramabox-free/' },
+  { name: entry.data.title, href: path },
+];
+---
+
+<BaseLayout
+  title={entry.data.title}
+  description={entry.data.description}
+  canonicalPath={path}
+  ogType="article"
+  showAffiliateDisclosure={Boolean(primary)}
+  jsonLd={[
+    articleJsonLd({
+      title: entry.data.title,
+      description: entry.data.description,
+      path,
+      publishedAt: entry.data.publishedAt,
+      updatedAt: entry.data.updatedAt,
+    }),
+    faqPageJsonLd(entry.data.faqs),
+    breadcrumbJsonLd(crumbs),
+  ]}
+>
+  <article class="space-y-8">
+    <header class="space-y-3">
+      <Breadcrumbs items={crumbs} />
+      <p class="text-sm font-medium uppercase tracking-wide text-brand-600">Guide</p>
+      <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">{entry.data.title}</h1>
+      <p class="max-w-2xl text-muted">{entry.data.description}</p>
+    </header>
+
+    {
+      primary && (
+        <AffiliateCta
+          affiliateKey={primary.affiliateKey}
+          label={`Open ${primary.name}`}
+          secondaryHref={`/reviews/${primary.slug}/`}
+          secondaryLabel={`${primary.name} review`}
+        />
+      )
+    }
+
+    <Prose>
+      <Content />
+    </Prose>
+
+    {
+      relatedApps.length > 0 && (
+        <section class="space-y-2">
+          <h2 class="text-xl font-semibold tracking-tight">Related apps</h2>
+          <ul class="list-disc space-y-1 pl-5 text-sm text-muted">
+            {relatedApps.map((app) => (
+              <li>
+                <a class="text-brand-700 hover:underline" href={`/reviews/${app.slug}/`}>
+                  {app.name} review
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    <FaqList items={entry.data.faqs} />
+  </article>
+</BaseLayout>

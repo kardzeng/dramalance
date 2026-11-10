@@ -1,0 +1,43 @@
+---
+import type { ShortDramaApp } from '@/data/apps';
+import { SCORE_LABELS, overallScore, type ScoreKey } from '@/data/apps';
+import ScoreBar from '@/components/ScoreBar.astro';
+
+interface Props {
+  app: ShortDramaApp;
+}
+
+const { app } = Astro.props;
+const score = overallScore(app.scores);
+const scoreKeys = Object.keys(SCORE_LABELS) as ScoreKey[];
+---
+
+<section class="rounded-2xl border border-border bg-surface p-5 sm:p-6">
+  <div class="flex flex-wrap items-start justify-between gap-4">
+    <div>
+      <p class="text-sm text-muted">DramaLance scorecard</p>
+      <h2 class="mt-1 text-2xl font-semibold tracking-tight">{app.name} review scores</h2>
+      <p class="mt-2 text-sm text-muted">
+        Platforms: {app.platforms.join(' · ')}
+        {
+          app.weeklyPriceUsd != null && (
+            <>
+              {' '}
+              · Weekly from <span class="font-medium text-ink">${app.weeklyPriceUsd.toFixed(2)}</span>
+            </>
+          )
+        }
+      </p>
+    </div>
+    <div class="rounded-xl bg-brand-50 px-4 py-3 text-center">
+      <div class="text-3xl font-bold text-brand-700 tabular-nums">{score}</div>
+      <div class="text-[11px] uppercase tracking-wide text-muted">Overall / 5</div>
+    </div>
+  </div>
+
+  <div class="mt-5 grid gap-3 sm:grid-cols-2">
+    {scoreKeys.map((key) => (
+      <ScoreBar label={SCORE_LABELS[key]} value={app.scores[key]} />
+    ))}
+  </div>
+</section>

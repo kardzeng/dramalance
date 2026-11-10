@@ -1,0 +1,36 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { site } from '@/data/site';
+---
+
+<BaseLayout
+  title={`About ${site.name} — How We Rank Short Drama Apps`}
+  description="Editorial methodology for DramaLance rankings, reviews, and affiliate disclosures."
+  canonicalPath="/about/"
+>
+  <article class="space-y-6">
+    <h1 class="text-3xl font-bold tracking-tight">About {site.name}</h1>
+    <p class="text-muted">
+      {site.name} ({site.domain}) publishes independent rankings, reviews, and money-saving guides
+      for short drama apps. We are not the official publisher of DramaBox, ReelShort, or any app we cover.
+    </p>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold">How we score apps</h2>
+      <ul class="list-disc space-y-1 pl-5 text-sm text-muted">
+        <li>Price — entry subscription and coin pack pressure</li>
+        <li>Library — breadth and freshness of titles</li>
+        <li>Free path — how far you can watch before paying</li>
+        <li>Paywall fairness — how aggressive mid-story locks feel</li>
+      </ul>
+    </section>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold">Affiliate relationship</h2>
+      <p class="text-sm text-muted">
+        {site.disclosure}
+        Rankings can still place a lower-commission app higher when the product is better for readers.
+      </p>
+    </section>
+  </article>
+</BaseLayout>

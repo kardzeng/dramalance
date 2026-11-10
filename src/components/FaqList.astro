@@ -1,0 +1,29 @@
+---
+interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+interface Props {
+  items: FaqItem[];
+  heading?: string;
+}
+
+const { items, heading = 'FAQ' } = Astro.props;
+---
+
+{
+  items.length > 0 && (
+    <section class="space-y-4">
+      <h2 class="text-xl font-semibold tracking-tight">{heading}</h2>
+      <div class="space-y-3">
+        {items.map((item) => (
+          <details class="rounded-xl border border-border bg-surface px-4 py-3">
+            <summary class="cursor-pointer font-medium">{item.question}</summary>
+            <p class="mt-2 text-sm text-muted">{item.answer}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  )
+}

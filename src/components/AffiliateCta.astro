@@ -1,0 +1,26 @@
+---
+import AffiliateLink from '@/components/AffiliateLink.astro';
+
+interface Props {
+  affiliateKey: string;
+  label: string;
+  secondaryHref?: string;
+  secondaryLabel?: string;
+}
+
+const { affiliateKey, label, secondaryHref, secondaryLabel = 'Read more' } = Astro.props;
+---
+
+<div class="flex flex-wrap gap-3">
+  <AffiliateLink affiliateKey={affiliateKey} variant="button" label={label} />
+  {
+    secondaryHref && (
+      <a
+        href={secondaryHref}
+        class="inline-flex items-center justify-center rounded-lg border border-border px-4 py-2.5 text-sm font-medium text-ink hover:bg-page"
+      >
+        {secondaryLabel}
+      </a>
+    )
+  }
+</div>

@@ -1,0 +1,23 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { site } from '@/data/site';
+---
+
+<BaseLayout
+  title={`Privacy Policy — ${site.name}`}
+  description="Privacy policy placeholder for DramaLance."
+  canonicalPath="/legal/privacy/"
+>
+  <article class="space-y-4">
+    <h1 class="text-3xl font-bold tracking-tight">Privacy Policy</h1>
+    <p class="text-muted">
+      {site.name} is a static content site. We do not run a user account system or store form submissions
+      on our own servers in the current version.
+    </p>
+    <p class="text-sm text-muted">
+      If we add analytics (Umami or GA4), this page will be updated to describe what is collected,
+      why, and how to opt out where applicable. Hosting may be provided by Cloudflare Pages.
+    </p>
+    <p class="text-sm text-muted">Last updated: November 10, 2026</p>
+  </article>
+</BaseLayout>
