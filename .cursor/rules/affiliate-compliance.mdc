@@ -1,0 +1,29 @@
+---
+description: FTC affiliate disclosure, Privacy Policy, and Cookie notice requirements
+alwaysApply: true
+---
+
+# Affiliate & Legal Compliance (DramaLance)
+
+## Affiliate disclosure (required)
+
+- Every page that contains affiliate / tracking / sponsored outbound links MUST show an affiliate disclosure at the **top of the page content** (before the first CTA).
+- Use `showAffiliateDisclosure` on `BaseLayout`, or render `DisclosureBanner`.
+- Default copy (keep equivalent meaning if edited):
+
+  > This post contains affiliate links. We may earn a commission at no extra cost to you.
+
+- Full policy lives at `/legal/disclosure/`.
+- All affiliate outbound links must use `AffiliateLink` with `rel="sponsored noopener"` and URLs from `src/data/affiliate.ts` only (no custom redirect wrappers, do not alter tracking params).
+
+## Privacy & Cookies (required)
+
+- Site must keep reachable **Privacy Policy** (`/legal/privacy/`) and **Cookie** explanation (`/legal/cookies/` or a clear Cookies section linked from the footer).
+- If adding analytics (Umami, GA4, ads, pixels), update Privacy + Cookies pages in the same change, and keep the cookie notice accurate.
+- Do not remove footer links to Disclosure / Privacy / Cookies.
+
+## When adding a new page
+
+1. If the page has any affiliate CTA → enable disclosure at top.
+2. Confirm Privacy + Cookies pages still linked from footer.
+3. Never ship affiliate links without disclosure.

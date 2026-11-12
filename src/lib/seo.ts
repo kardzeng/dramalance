@@ -20,6 +20,44 @@ export function defaultOgImage(): string {
   return absoluteUrl('/og-default.png');
 }
 
+/** Build a per-page OG image URL from a canonical path, e.g. `/reviews/dramabox/` → `/og/reviews/dramabox.png`. */
+export function pageOgImage(path = '/'): string {
+  const clean = path.replace(/^\/+|\/+$/g, '');
+  const slug = clean.length > 0 ? clean : 'home';
+  return absoluteUrl(`/og/${slug}.png`);
+}
+
+export function escapeXml(value: string): string {
+  return value
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&apos;');
+}
+
+/** Wrap long titles into SVG tspans (max ~2 lines). */
+export function wrapOgTitle(title: string, maxChars = 34): string[] {
+  const words = title.trim().split(/\s+/);
+  const lines: string[] = [];
+  let current = '';
+  for (const word of words) {
+    const next = current ? `${current} ${word}` : word;
+    if (next.length > maxChars && current) {
+      lines.push(current);
+      current = word;
+      if (lines.length === 2) break;
+    } else {
+      current = next;
+    }
+  }
+  if (lines.length < 2 && current) lines.push(current);
+  if (lines.length === 2 && words.join(' ').length > lines.join(' ').length) {
+    lines[1] = `${lines[1].replace(/\s+\S*$/, '')}…`;
+  }
+  return lines.slice(0, 2);
+}
+
 export function breadcrumbJsonLd(items: BreadcrumbItem[]) {
   return {
     '@context': 'https://schema.org',

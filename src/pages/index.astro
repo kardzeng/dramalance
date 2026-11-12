@@ -1,51 +1,229 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import RankCard from '@/components/RankCard.astro';
+import OurPickCard from '@/components/OurPickCard.astro';
+import FaqList from '@/components/FaqList.astro';
 import { getRankedApps } from '@/data/apps';
-import { websiteJsonLd } from '@/lib/seo';
+import { scoreOutOfTen } from '@/data/apps';
+import { pageOgImage, websiteJsonLd } from '@/lib/seo';
 
 const ranked = getRankedApps();
+const pick = ranked[0];
 const year = 2026;
+
+const resources = [
+  {
+    href: '/compare/dramabox-vs-reelshort/',
+    title: 'DramaBox vs ReelShort',
+    blurb: 'Head-to-head on price, library, and paywall feel.',
+    tag: 'Compare',
+  },
+  {
+    href: '/compare/best-free-short-drama-apps/',
+    title: 'Best free short drama apps',
+    blurb: 'Where you can watch more before hitting a hard paywall.',
+    tag: 'Roundup',
+  },
+  {
+    href: '/guides/how-to-watch-dramabox-free/',
+    title: 'Watch DramaBox free',
+    blurb: 'Practical ways to sample titles without overspending.',
+    tag: 'Guide',
+  },
+  {
+    href: '/guides/how-to-cancel-reelshort-weekly-subscription/',
+    title: 'Cancel ReelShort weekly',
+    blurb: 'Step-by-step cancel path so trials do not auto-renew.',
+    tag: 'Guide',
+  },
+];
+
+const faqs = [
+  {
+    question: 'Which short drama app is best overall right now?',
+    answer:
+      'DramaBox ranks #1 on our board for catalog depth and release pace. If you care more about polished English originals, ReelShort is usually the closer fit.',
+  },
+  {
+    question: 'Can I watch short dramas without paying?',
+    answer:
+      'Most apps unlock early episodes for free, then switch to coins or a weekly plan. NetShort tends to feel lighter on the free path; always check the in-app unlock price before bingeing.',
+  },
+  {
+    question: 'How often do these rankings update?',
+    answer:
+      'We refresh scores when pricing, library depth, or paywall behavior changes in a meaningful way. The date on this page shows the latest editorial pass.',
+  },
+  {
+    question: 'Do you earn commissions from these links?',
+    answer:
+      'Yes. Some outbound links are affiliate links. Rankings follow our score model; commissions do not buy a higher slot. See our affiliate disclosure for details.',
+  },
+];
 ---
 
 <BaseLayout
   title={`Best Short Drama Apps ${year} — Ranked & Compared | DramaLance`}
   description={`Independent ${year} rankings of DramaBox, ReelShort, NetShort, ShortMax, and GoodShort. Compare price, free path, and paywall fairness before you subscribe.`}
   canonicalPath="/"
+  ogImage={pageOgImage('/')}
   showAffiliateDisclosure
   wide
   fullBleed
   jsonLd={websiteJsonLd()}
 >
-  <section class="mx-auto max-w-6xl px-6 pb-6 pt-10 lg:px-8 lg:pt-14">
-    <h1 class="max-w-4xl text-3xl font-bold leading-tight tracking-tight text-ink lg:text-5xl">
-      The {ranked.length} best short drama apps of {year}, ranked
-    </h1>
-    <p class="mt-4 max-w-3xl text-base leading-8 text-muted lg:text-lg">
-      Updated for {year}. We score each app on price, library depth, free viewing path, and paywall fairness.
-      See
-      <a class="text-link underline underline-offset-2" href="/about/">how we rate</a>.
-    </p>
-  </section>
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-[#1a1524]">
+    <div
+      class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_80%_40%,rgba(124,58,237,0.45),transparent_55%),radial-gradient(ellipse_at_20%_80%,rgba(88,28,135,0.35),transparent_50%)]"
+      aria-hidden="true"
+    ></div>
 
-  <section class="mx-auto max-w-6xl space-y-5 px-6 pb-12 lg:px-8" aria-label="Short drama app rankings">
-    {ranked.map((app) => <RankCard app={app} />)}
-  </section>
+    <div class="relative mx-auto grid max-w-6xl items-center gap-8 px-6 pb-16 pt-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-4 lg:px-8 lg:pb-20 lg:pt-16">
+      <div class="relative z-10 max-w-xl">
+        <h1 class="text-3xl font-bold leading-tight tracking-tight text-white lg:text-5xl">
+          The {ranked.length} best short drama apps of {year}, ranked
+        </h1>
+        <p class="mt-4 text-base leading-8 text-white/75 lg:text-lg">
+          Updated for {year}. We score each app on price, library depth, free viewing path, and paywall fairness.
+          See
+          <a class="text-violet-200 underline underline-offset-2 hover:text-white" href="/about/">how we rate</a>.
+        </p>
+        <p class="mt-5 inline-flex items-center rounded-full border border-white/15 bg-white/10 px-3.5 py-1.5 text-sm font-medium text-white/85">
+          Last updated: November 2026
+        </p>
+      </div>
 
-  <section class="mx-auto max-w-6xl px-6 pb-16 lg:px-8">
-    <div class="grid gap-4 md:grid-cols-3">
-      <a href="/reviews/dramabox/" class="rounded-2xl border border-border bg-surface p-6 hover:border-score">
-        <h2 class="text-lg font-bold text-ink">Reviews</h2>
-        <p class="mt-2 text-sm leading-6 text-muted">Deep scorecards for every ranked app.</p>
-      </a>
-      <a href="/compare/dramabox-vs-reelshort/" class="rounded-2xl border border-border bg-surface p-6 hover:border-score">
-        <h2 class="text-lg font-bold text-ink">Compare</h2>
-        <p class="mt-2 text-sm leading-6 text-muted">Head-to-head tables and free-app roundups.</p>
-      </a>
-      <a href="/guides/how-to-watch-dramabox-free/" class="rounded-2xl border border-border bg-surface p-6 hover:border-score">
-        <h2 class="text-lg font-bold text-ink">Guides</h2>
-        <p class="mt-2 text-sm leading-6 text-muted">Free watching tips and cancel steps.</p>
-      </a>
+      <div class="relative mx-auto w-full max-w-lg lg:max-w-none lg:justify-self-end">
+        <img
+          src="/images/hero-apps.svg"
+          alt=""
+          width="560"
+          height="420"
+          class="w-full select-none drop-shadow-2xl"
+          decoding="async"
+        />
+      </div>
     </div>
+  </section>
+
+  <!-- Rankings + sticky pick -->
+  <section class="mx-auto max-w-6xl px-6 pb-6 pt-10 lg:px-8">
+    <div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_300px] lg:items-start xl:grid-cols-[minmax(0,1fr)_320px]">
+      <div class="space-y-5" aria-label="Short drama app rankings">
+        <div class="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h2 class="text-2xl font-bold tracking-tight text-ink">Full ranking</h2>
+            <p class="mt-1 text-sm text-muted">Scored on price, library, free path, and paywall fairness.</p>
+          </div>
+          <a href="#quick-compare" class="text-sm font-medium text-link hover:underline">Jump to quick compare</a>
+        </div>
+        {ranked.map((app) => <RankCard app={app} />)}
+      </div>
+
+      {pick && <OurPickCard app={pick} />}
+    </div>
+  </section>
+
+  <!-- Quick compare -->
+  <section id="quick-compare" class="mx-auto max-w-6xl px-6 py-10 lg:px-8">
+    <h2 class="text-2xl font-bold tracking-tight text-ink">Quick compare</h2>
+    <p class="mt-2 max-w-2xl text-sm leading-6 text-muted">
+      Snapshot of weekly pricing and scores. Verify live prices in each app before you buy.
+    </p>
+    <div class="mt-5 overflow-x-auto rounded-2xl border border-border bg-surface shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
+      <table class="min-w-full text-left text-sm">
+        <thead class="border-b border-border bg-page text-muted">
+          <tr>
+            <th class="px-4 py-3 font-semibold">Rank</th>
+            <th class="px-4 py-3 font-semibold">App</th>
+            <th class="px-4 py-3 font-semibold">Score</th>
+            <th class="px-4 py-3 font-semibold">Weekly</th>
+            <th class="px-4 py-3 font-semibold">Best for</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            ranked.map((app) => (
+              <tr class="border-b border-border last:border-0">
+                <td class="px-4 py-3 tabular-nums font-semibold text-ink">#{app.rank}</td>
+                <td class="px-4 py-3">
+                  <a class="font-semibold text-ink hover:text-link" href={`/reviews/${app.slug}/`}>
+                    {app.name}
+                  </a>
+                </td>
+                <td class="px-4 py-3">
+                  <span class="inline-flex rounded-md bg-score px-2 py-1 text-xs font-bold text-white tabular-nums">
+                    {scoreOutOfTen(app).toFixed(1)}
+                  </span>
+                </td>
+                <td class="px-4 py-3 tabular-nums text-muted">
+                  {app.weeklyPriceUsd != null ? `$${app.weeklyPriceUsd.toFixed(2)}` : '—'}
+                </td>
+                <td class="px-4 py-3 text-muted">{app.shortLabel}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- How we rank -->
+  <section class="mx-auto max-w-6xl px-6 py-6 lg:px-8">
+    <div class="rounded-2xl border border-border bg-surface px-6 py-8 lg:px-8">
+      <h2 class="text-2xl font-bold tracking-tight text-ink">How we rank short drama apps</h2>
+      <p class="mt-2 max-w-3xl text-sm leading-6 text-muted">
+        Each app gets four equal-weight scores. We re-check when pricing or unlock behavior shifts.
+      </p>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl bg-page px-4 py-4">
+          <p class="text-sm font-bold text-ink">Price</p>
+          <p class="mt-1 text-sm leading-6 text-muted">Weekly plans, coin packs, and value per episode.</p>
+        </div>
+        <div class="rounded-xl bg-page px-4 py-4">
+          <p class="text-sm font-bold text-ink">Library</p>
+          <p class="mt-1 text-sm leading-6 text-muted">Catalog depth, hit density, and release pace.</p>
+        </div>
+        <div class="rounded-xl bg-page px-4 py-4">
+          <p class="text-sm font-bold text-ink">Free path</p>
+          <p class="mt-1 text-sm leading-6 text-muted">How far you can watch before a hard paywall.</p>
+        </div>
+        <div class="rounded-xl bg-page px-4 py-4">
+          <p class="text-sm font-bold text-ink">Paywall fairness</p>
+          <p class="mt-1 text-sm leading-6 text-muted">Clarity of unlocks and mid-arc interrupt risk.</p>
+        </div>
+      </div>
+      <a href="/about/" class="mt-5 inline-block text-sm font-medium text-link hover:underline">Read the full methodology →</a>
+    </div>
+  </section>
+
+  <!-- Guides & compares -->
+  <section class="mx-auto max-w-6xl px-6 py-10 lg:px-8">
+    <div class="flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <h2 class="text-2xl font-bold tracking-tight text-ink">Guides & comparisons</h2>
+        <p class="mt-1 text-sm text-muted">Deeper reads before you subscribe or cancel.</p>
+      </div>
+    </div>
+    <div class="mt-5 grid gap-4 sm:grid-cols-2">
+      {
+        resources.map((item) => (
+          <a
+            href={item.href}
+            class="group rounded-2xl border border-border bg-surface p-5 shadow-[0_2px_8px_rgba(0,0,0,0.04)] transition hover:border-brand-500/40 hover:shadow-md"
+          >
+            <span class="text-xs font-bold uppercase tracking-wide text-brand-600">{item.tag}</span>
+            <h3 class="mt-2 text-lg font-bold text-ink group-hover:text-brand-700">{item.title}</h3>
+            <p class="mt-2 text-sm leading-6 text-muted">{item.blurb}</p>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="mx-auto max-w-6xl px-6 pb-16 lg:px-8">
+    <FaqList items={faqs} heading="Frequently asked questions" />
   </section>
 </BaseLayout>

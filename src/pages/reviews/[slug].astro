@@ -8,9 +8,10 @@ import AppCompareTable from '@/components/AppCompareTable.astro';
 import FaqList from '@/components/FaqList.astro';
 import Prose from '@/components/Prose.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import RelatedLinks from '@/components/RelatedLinks.astro';
 import { getAppBySlug, getRankedApps } from '@/data/apps';
 import { site } from '@/data/site';
-import { articleJsonLd, breadcrumbJsonLd, faqPageJsonLd } from '@/lib/seo';
+import { articleJsonLd, breadcrumbJsonLd, faqPageJsonLd, pageOgImage } from '@/lib/seo';
 
 export async function getStaticPaths() {
   const reviews = await getCollection('reviews', ({ data }) => !data.draft);
@@ -33,11 +34,32 @@ const peers = getRankedApps().filter((item) => item.slug !== app.slug).slice(0, 
 const relatedCompares = (await getCollection('compares', ({ data }) => !data.draft)).filter(
   (compare) => compare.data.appSlugs.includes(app.slug),
 );
+const relatedGuides = (await getCollection('guides', ({ data }) => !data.draft)).filter((guide) =>
+  guide.data.relatedAppSlugs.includes(app.slug),
+);
 
 const crumbs = [
   { name: 'Home', href: '/' },
-  { name: 'Reviews', href: '/reviews/dramabox/' },
+  { name: 'Reviews', href: '/reviews/' },
   { name: app.name, href: path },
+];
+
+const related = [
+  ...peers.slice(0, 3).map((peer) => ({
+    href: `/reviews/${peer.slug}/`,
+    label: `${peer.name} review`,
+    kind: 'Review',
+  })),
+  ...relatedCompares.slice(0, 2).map((compare) => ({
+    href: `/compare/${compare.id}/`,
+    label: compare.data.title,
+    kind: 'Compare',
+  })),
+  ...relatedGuides.slice(0, 2).map((guide) => ({
+    href: `/guides/${guide.id}/`,
+    label: guide.data.title,
+    kind: 'Guide',
+  })),
 ];
 ---
 
@@ -45,6 +67,7 @@ const crumbs = [
   title={entry.data.title}
   description={entry.data.description}
   canonicalPath={path}
+  ogImage={pageOgImage(path)}
   ogType="article"
   showAffiliateDisclosure
   jsonLd={[
@@ -54,6 +77,7 @@ const crumbs = [
       path,
       publishedAt: entry.data.publishedAt,
       updatedAt: entry.data.updatedAt,
+      image: pageOgImage(path),
     }),
     faqPageJsonLd(entry.data.faqs),
     breadcrumbJsonLd(crumbs),
@@ -87,30 +111,9 @@ const crumbs = [
     <section class="space-y-3">
       <h2 class="text-xl font-semibold tracking-tight">How {app.name} compares</h2>
       <AppCompareTable apps={[app, ...peers]} highlightSlug={app.slug} />
-      <p class="text-sm text-muted">
-        Related:
-        {
-          peers.slice(0, 2).map((peer, index) => (
-            <>
-              {index > 0 && ' · '}
-              <a class="text-brand-700 hover:underline" href={`/reviews/${peer.slug}/`}>
-                {peer.name} review
-              </a>
-            </>
-          ))
-        }
-        {
-          relatedCompares.slice(0, 2).map((compare) => (
-            <>
-              {' · '}
-              <a class="text-brand-700 hover:underline" href={`/compare/${compare.id}/`}>
-                {compare.data.title}
-              </a>
-            </>
-          ))
-        }
-      </p>
     </section>
+
+    <RelatedLinks links={related} />
 
     <FaqList items={entry.data.faqs} />
 

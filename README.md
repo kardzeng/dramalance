@@ -103,3 +103,9 @@ Target: SEO score ≥ 95. This repo already ships per-page title/description/can
 - Change prices/scores in `src/data/apps.ts` only.
 - Affiliate URLs are placeholders until real DramaCPS / RS Boost links are pasted.
 - Verify all prices against official apps before publishing.
+
+## Compliance checklist (do not skip)
+
+- Any page with affiliate CTAs must set `showAffiliateDisclosure` (top-of-page copy: “This post contains affiliate links…”).
+- Keep `/legal/disclosure/`, `/legal/privacy/`, and `/legal/cookies/` reachable from the footer.
+- Use `AffiliateLink` only; never strip `rel="sponsored noopener"`.

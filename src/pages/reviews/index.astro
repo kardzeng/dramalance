@@ -1,0 +1,56 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ContentListCard from '@/components/ContentListCard.astro';
+import { getAppBySlug } from '@/data/apps';
+import { breadcrumbJsonLd, pageOgImage } from '@/lib/seo';
+
+const path = '/reviews/';
+const reviews = (await getCollection('reviews', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf(),
+);
+
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Reviews', href: path },
+];
+---
+
+<BaseLayout
+  title="Short Drama App Reviews — DramaLance"
+  description="Independent reviews of DramaBox, ReelShort, NetShort, ShortMax, GoodShort, and more. Scores for price, library, free path, and paywall fairness."
+  canonicalPath={path}
+  ogImage={pageOgImage(path)}
+  jsonLd={breadcrumbJsonLd(crumbs)}
+>
+  <div class="space-y-8">
+    <header class="space-y-3">
+      <Breadcrumbs items={crumbs} />
+      <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Short drama app reviews</h1>
+      <p class="max-w-2xl text-muted">
+        Deep scorecards for every ranked app. Prefer a side-by-side view?
+        <a class="text-link underline underline-offset-2" href="/compare/">Browse comparisons</a>
+        or jump back to the
+        <a class="text-link underline underline-offset-2" href="/#ranking">full ranking</a>.
+      </p>
+    </header>
+
+    <div class="grid gap-4 sm:grid-cols-2">
+      {
+        reviews.map((entry) => {
+          const app = getAppBySlug(entry.data.appSlug);
+          return (
+            <ContentListCard
+              href={`/reviews/${entry.id}/`}
+              title={entry.data.title}
+              description={entry.data.description}
+              tag="Review"
+              meta={app ? `Rank #${app.rank} · Score ${app.displayScore.toFixed(1)}` : undefined}
+            />
+          );
+        })
+      }
+    </div>
+  </div>
+</BaseLayout>

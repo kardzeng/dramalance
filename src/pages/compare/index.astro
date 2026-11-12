@@ -1,0 +1,52 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ContentListCard from '@/components/ContentListCard.astro';
+import { breadcrumbJsonLd, pageOgImage } from '@/lib/seo';
+
+const path = '/compare/';
+const compares = (await getCollection('compares', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf(),
+);
+
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Compare', href: path },
+];
+---
+
+<BaseLayout
+  title="Short Drama App Comparisons — DramaLance"
+  description="Head-to-head comparisons of short drama apps: DramaBox vs ReelShort, free-app roundups, and more."
+  canonicalPath={path}
+  ogImage={pageOgImage(path)}
+  jsonLd={breadcrumbJsonLd(crumbs)}
+>
+  <div class="space-y-8">
+    <header class="space-y-3">
+      <Breadcrumbs items={crumbs} />
+      <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Comparisons</h1>
+      <p class="max-w-2xl text-muted">
+        Side-by-side tables and verdicts. Also see
+        <a class="text-link underline underline-offset-2" href="/reviews/">individual reviews</a>
+        and
+        <a class="text-link underline underline-offset-2" href="/guides/">money-saving guides</a>.
+      </p>
+    </header>
+
+    <div class="grid gap-4 sm:grid-cols-2">
+      {
+        compares.map((entry) => (
+          <ContentListCard
+            href={`/compare/${entry.id}/`}
+            title={entry.data.title}
+            description={entry.data.description}
+            tag="Compare"
+            meta={entry.data.verdict ? `Verdict: ${entry.data.verdict.slice(0, 90)}${entry.data.verdict.length > 90 ? '…' : ''}` : undefined}
+          />
+        ))
+      }
+    </div>
+  </div>
+</BaseLayout>

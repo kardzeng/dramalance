@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" fill="none" role="img" aria-label="Short drama apps">
+  <defs>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+    <linearGradient id="tile-a" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#A78BFA"/><stop offset="1" stop-color="#5B21B6"/>
+    </linearGradient>
+    <linearGradient id="tile-b" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F472B6"/><stop offset="1" stop-color="#BE185D"/>
+    </linearGradient>
+    <linearGradient id="tile-c" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#60A5FA"/><stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="tile-d" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#34D399"/><stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="tile-e" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FBBF24"/><stop offset="1" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="tile-f" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#C4B5FD"/><stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="tile-g" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FB7185"/><stop offset="1" stop-color="#9F1239"/>
+    </linearGradient>
+    <linearGradient id="tile-h" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#818CF8"/><stop offset="1" stop-color="#3730A3"/>
+    </linearGradient>
+  </defs>
+
+  <!-- floating app tiles (abstract, not official logos) -->
+  <g filter="url(#soft)">
+    <g transform="translate(48 78) rotate(-14)">
+      <rect width="108" height="108" rx="26" fill="url(#tile-a)"/>
+      <path d="M44 34l42 24-42 24V34Z" fill="#fff" fill-opacity=".95"/>
+    </g>
+    <g transform="translate(168 28) rotate(8)">
+      <rect width="118" height="118" rx="28" fill="url(#tile-b)"/>
+      <circle cx="59" cy="59" r="28" fill="#fff" fill-opacity=".18"/>
+      <path d="M50 42l36 17-36 17V42Z" fill="#fff"/>
+    </g>
+    <g transform="translate(320 54) rotate(-6)">
+      <rect width="100" height="100" rx="24" fill="url(#tile-c)"/>
+      <rect x="28" y="24" width="44" height="52" rx="10" fill="#fff" fill-opacity=".92"/>
+      <path d="M42 40l20 12-20 12V40Z" fill="#1D4ED8"/>
+    </g>
+    <g transform="translate(420 120) rotate(12)">
+      <rect width="96" height="96" rx="24" fill="url(#tile-d)"/>
+      <path d="M34 30h28a8 8 0 0 1 8 8v36H42a8 8 0 0 1-8-8V30Z" fill="#fff" fill-opacity=".9"/>
+      <circle cx="48" cy="52" r="8" fill="#047857"/>
+    </g>
+    <g transform="translate(86 210) rotate(10)">
+      <rect width="102" height="102" rx="24" fill="url(#tile-e)"/>
+      <path d="M32 36h38v8H32V36Zm0 18h38v8H32v-8Zm0 18h26v8H32v-8Z" fill="#fff" fill-opacity=".92"/>
+    </g>
+    <g transform="translate(230 188) rotate(-9)">
+      <rect width="124" height="124" rx="30" fill="url(#tile-f)"/>
+      <path d="M48 40l48 26-48 26V40Z" fill="#fff"/>
+    </g>
+    <g transform="translate(380 230) rotate(7)">
+      <rect width="110" height="110" rx="26" fill="url(#tile-g)"/>
+      <rect x="30" y="28" width="50" height="54" rx="12" fill="#fff" fill-opacity=".2"/>
+      <path d="M46 42l32 17-32 17V42Z" fill="#fff"/>
+    </g>
+    <g transform="translate(160 300) rotate(-4)">
+      <rect width="92" height="92" rx="22" fill="url(#tile-h)"/>
+      <circle cx="46" cy="46" r="22" fill="#fff" fill-opacity=".16"/>
+      <path d="M40 34l26 12-26 12V34Z" fill="#fff"/>
+    </g>
+  </g>
+</svg>

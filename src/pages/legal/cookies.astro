@@ -1,0 +1,55 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { site } from '@/data/site';
+import { pageOgImage } from '@/lib/seo';
+---
+
+<BaseLayout
+  title={`Cookie Notice — ${site.name}`}
+  description="How DramaLance uses cookies and similar technologies."
+  canonicalPath="/legal/cookies/"
+  ogImage={pageOgImage('/legal/cookies/')}
+>
+  <article class="space-y-6">
+    <h1 class="text-3xl font-bold tracking-tight">Cookie Notice</h1>
+    <p class="text-sm text-muted">Last updated: November 12, 2026</p>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold">What are cookies?</h2>
+      <p class="text-muted">
+        Cookies are small text files stored on your device. Similar technologies include local storage
+        and pixels used by analytics or advertising tools.
+      </p>
+    </section>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold">How {site.name} uses them</h2>
+      <ul class="list-disc space-y-2 pl-5 text-muted">
+        <li>
+          <span class="font-medium text-ink">Essential / hosting:</span>
+          Cloudflare (or our host) may set cookies needed to deliver security and basic site operation.
+        </li>
+        <li>
+          <span class="font-medium text-ink">Analytics (optional, consent-gated):</span>
+          After you click Accept on the cookie banner, we may load Umami and/or Google Analytics 4
+          (when configured with environment variables). These tools may collect pages viewed,
+          referrer, device/browser info, and approximate location. Reject keeps analytics off.
+        </li>
+        <li>
+          <span class="font-medium text-ink">Preferences:</span>
+          A small local preference may be used to remember whether you dismissed the on-site cookie
+          notice.
+        </li>
+      </ul>
+    </section>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold">Your choices</h2>
+      <p class="text-muted">
+        Use Accept / Reject on the on-site banner, or clear site data in your browser to see the
+        banner again. You can also block cookies in browser settings. See our
+        <a class="text-link underline underline-offset-2" href="/legal/privacy/">Privacy Policy</a>.
+      </p>
+    </section>
+  </article>
+</BaseLayout>

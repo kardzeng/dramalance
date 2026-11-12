@@ -1,12 +1,14 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { site } from '@/data/site';
+import { pageOgImage } from '@/lib/seo';
 ---
 
 <BaseLayout
   title={`About ${site.name} — How We Rank Short Drama Apps`}
   description="Editorial methodology for DramaLance rankings, reviews, and affiliate disclosures."
   canonicalPath="/about/"
+  ogImage={pageOgImage('/about/')}
 >
   <article class="space-y-6">
     <h1 class="text-3xl font-bold tracking-tight">About {site.name}</h1>
@@ -31,6 +33,16 @@ import { site } from '@/data/site';
         {site.disclosure}
         Rankings can still place a lower-commission app higher when the product is better for readers.
       </p>
+    </section>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold">Explore the site</h2>
+      <ul class="list-disc space-y-1 pl-5 text-sm text-muted">
+        <li><a class="text-link underline underline-offset-2" href="/#ranking">Current rankings</a></li>
+        <li><a class="text-link underline underline-offset-2" href="/reviews/">All reviews</a></li>
+        <li><a class="text-link underline underline-offset-2" href="/compare/">Comparisons</a></li>
+        <li><a class="text-link underline underline-offset-2" href="/guides/">Guides</a></li>
+      </ul>
     </section>
   </article>
 </BaseLayout>

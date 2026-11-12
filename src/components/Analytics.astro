@@ -1,0 +1,63 @@
+---
+/**
+ * Loads Umami and/or GA4 only after cookie acceptance (or when already accepted).
+ * Set PUBLIC_UMAMI_SRC + PUBLIC_UMAMI_WEBSITE_ID and/or PUBLIC_GA4_ID in env.
+ */
+const umamiSrc = import.meta.env.PUBLIC_UMAMI_SRC ?? '';
+const umamiId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID ?? '';
+const ga4Id = import.meta.env.PUBLIC_GA4_ID ?? '';
+const enabled = Boolean((umamiSrc && umamiId) || ga4Id);
+---
+
+{
+  enabled && (
+    <script
+      is:inline
+      define:vars={{ umamiSrc, umamiId, ga4Id }}
+    >
+      (function () {
+        const KEY = 'dramalance_cookie_choice';
+
+        function loadUmami() {
+          if (!umamiSrc || !umamiId) return;
+          if (document.querySelector('script[data-dramalance-umami]')) return;
+          var s = document.createElement('script');
+          s.async = true;
+          s.defer = true;
+          s.src = umamiSrc;
+          s.dataset.websiteId = umamiId;
+          s.dataset.dramalanceUmami = 'true';
+          document.head.appendChild(s);
+        }
+
+        function loadGa4() {
+          if (!ga4Id) return;
+          if (document.querySelector('script[data-dramalance-ga4]')) return;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(ga4Id);
+          s.dataset.dramalanceGa4 = 'true';
+          document.head.appendChild(s);
+          window.dataLayer = window.dataLayer || [];
+          function gtag() {
+            window.dataLayer.push(arguments);
+          }
+          window.gtag = gtag;
+          gtag('js', new Date());
+          gtag('config', ga4Id, { anonymize_ip: true });
+        }
+
+        function loadAnalytics() {
+          loadUmami();
+          loadGa4();
+        }
+
+        if (localStorage.getItem(KEY) === 'accepted') {
+          loadAnalytics();
+        }
+
+        window.addEventListener('dramalance:cookies-accepted', loadAnalytics);
+      })();
+    </script>
+  )
+}

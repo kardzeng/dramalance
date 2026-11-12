@@ -1,0 +1,39 @@
+---
+export interface RelatedLink {
+  href: string;
+  label: string;
+  kind?: string;
+}
+
+interface Props {
+  heading?: string;
+  links: RelatedLink[];
+}
+
+const { heading = 'Related reading', links } = Astro.props;
+---
+
+{
+  links.length > 0 && (
+    <section class="space-y-3">
+      <h2 class="text-xl font-semibold tracking-tight">{heading}</h2>
+      <ul class="grid gap-2 sm:grid-cols-2">
+        {links.map((link) => (
+          <li>
+            <a
+              href={link.href}
+              class="flex items-start gap-2 rounded-xl border border-border bg-surface px-4 py-3 text-sm transition hover:border-brand-500/40"
+            >
+              {link.kind && (
+                <span class="mt-0.5 shrink-0 text-[11px] font-bold uppercase tracking-wide text-brand-600">
+                  {link.kind}
+                </span>
+              )}
+              <span class="font-medium text-ink hover:text-brand-700">{link.label}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}

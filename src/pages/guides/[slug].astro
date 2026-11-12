@@ -5,8 +5,9 @@ import AffiliateCta from '@/components/AffiliateCta.astro';
 import FaqList from '@/components/FaqList.astro';
 import Prose from '@/components/Prose.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import RelatedLinks from '@/components/RelatedLinks.astro';
 import { getAppBySlug } from '@/data/apps';
-import { articleJsonLd, breadcrumbJsonLd, faqPageJsonLd } from '@/lib/seo';
+import { articleJsonLd, breadcrumbJsonLd, faqPageJsonLd, pageOgImage } from '@/lib/seo';
 
 export async function getStaticPaths() {
   const guides = await getCollection('guides', ({ data }) => !data.draft);
@@ -23,10 +24,35 @@ const relatedApps = entry.data.relatedAppSlugs
   .filter((app): app is NonNullable<typeof app> => Boolean(app));
 const primary = relatedApps[0];
 const path = `/guides/${entry.id}/`;
+const relatedCompares = (await getCollection('compares', ({ data }) => !data.draft)).filter((compare) =>
+  compare.data.appSlugs.some((slug) => entry.data.relatedAppSlugs.includes(slug)),
+);
+const otherGuides = (await getCollection('guides', ({ data }) => !data.draft)).filter(
+  (guide) => guide.id !== entry.id,
+);
+
 const crumbs = [
   { name: 'Home', href: '/' },
-  { name: 'Guides', href: '/guides/how-to-watch-dramabox-free/' },
+  { name: 'Guides', href: '/guides/' },
   { name: entry.data.title, href: path },
+];
+
+const related = [
+  ...relatedApps.map((app) => ({
+    href: `/reviews/${app.slug}/`,
+    label: `${app.name} review`,
+    kind: 'Review',
+  })),
+  ...relatedCompares.slice(0, 2).map((compare) => ({
+    href: `/compare/${compare.id}/`,
+    label: compare.data.title,
+    kind: 'Compare',
+  })),
+  ...otherGuides.slice(0, 2).map((guide) => ({
+    href: `/guides/${guide.id}/`,
+    label: guide.data.title,
+    kind: 'Guide',
+  })),
 ];
 ---
 
@@ -34,6 +60,7 @@ const crumbs = [
   title={entry.data.title}
   description={entry.data.description}
   canonicalPath={path}
+  ogImage={pageOgImage(path)}
   ogType="article"
   showAffiliateDisclosure={Boolean(primary)}
   jsonLd={[
@@ -43,6 +70,7 @@ const crumbs = [
       path,
       publishedAt: entry.data.publishedAt,
       updatedAt: entry.data.updatedAt,
+      image: pageOgImage(path),
     }),
     faqPageJsonLd(entry.data.faqs),
     breadcrumbJsonLd(crumbs),
@@ -71,22 +99,7 @@ const crumbs = [
       <Content />
     </Prose>
 
-    {
-      relatedApps.length > 0 && (
-        <section class="space-y-2">
-          <h2 class="text-xl font-semibold tracking-tight">Related apps</h2>
-          <ul class="list-disc space-y-1 pl-5 text-sm text-muted">
-            {relatedApps.map((app) => (
-              <li>
-                <a class="text-brand-700 hover:underline" href={`/reviews/${app.slug}/`}>
-                  {app.name} review
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )
-    }
+    <RelatedLinks links={related} />
 
     <FaqList items={entry.data.faqs} />
   </article>

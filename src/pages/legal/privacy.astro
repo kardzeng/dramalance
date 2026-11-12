@@ -1,23 +1,75 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { site } from '@/data/site';
+import { pageOgImage } from '@/lib/seo';
 ---
 
 <BaseLayout
   title={`Privacy Policy — ${site.name}`}
-  description="Privacy policy placeholder for DramaLance."
+  description="Privacy policy for DramaLance, including analytics and cookies."
   canonicalPath="/legal/privacy/"
+  ogImage={pageOgImage('/legal/privacy/')}
 >
-  <article class="space-y-4">
+  <article class="space-y-6">
     <h1 class="text-3xl font-bold tracking-tight">Privacy Policy</h1>
-    <p class="text-muted">
-      {site.name} is a static content site. We do not run a user account system or store form submissions
-      on our own servers in the current version.
-    </p>
-    <p class="text-sm text-muted">
-      If we add analytics (Umami or GA4), this page will be updated to describe what is collected,
-      why, and how to opt out where applicable. Hosting may be provided by Cloudflare Pages.
-    </p>
-    <p class="text-sm text-muted">Last updated: November 10, 2026</p>
+    <p class="text-sm text-muted">Last updated: November 12, 2026</p>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold">Who we are</h2>
+      <p class="text-muted">
+        {site.name} ({site.domain}) publishes independent rankings, reviews, and guides about short
+        drama apps. We are not the official publisher of the apps we cover.
+      </p>
+    </section>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold">What we collect</h2>
+      <p class="text-muted">
+        This site is primarily static content. We do not run user accounts or store contact-form
+        submissions on our own servers in the current version.
+      </p>
+      <p class="text-muted">
+        Hosting may be provided by Cloudflare Pages. Cloudflare may process standard technical
+        request data (such as IP address, user agent, and timestamps) to deliver and secure the site.
+      </p>
+    </section>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold">Analytics & cookies</h2>
+      <p class="text-muted">
+        We may load analytics only after you accept cookies on this site. Supported tools:
+      </p>
+      <ul class="list-disc space-y-2 pl-5 text-muted">
+        <li>
+          <span class="font-medium text-ink">Umami</span> — privacy-friendly pageview analytics
+          (configured via environment variables when enabled).
+        </li>
+        <li>
+          <span class="font-medium text-ink">Google Analytics 4</span> — optional traffic measurement
+          with IP anonymization enabled when configured.
+        </li>
+      </ul>
+      <p class="text-muted">
+        Details and controls are listed on our
+        <a class="text-link underline underline-offset-2" href="/legal/cookies/">Cookie Notice</a>.
+      </p>
+    </section>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold">Affiliate links</h2>
+      <p class="text-muted">
+        Some pages include affiliate links. If you click and later purchase or top up inside a partner
+        app, we may earn a commission. See our
+        <a class="text-link underline underline-offset-2" href="/legal/disclosure/">Affiliate Disclosure</a>.
+      </p>
+    </section>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold">Contact</h2>
+      <p class="text-muted">
+        For privacy questions, use the contact method listed on our
+        <a class="text-link underline underline-offset-2" href="/about/">About</a> page once published.
+      </p>
+    </section>
   </article>
 </BaseLayout>

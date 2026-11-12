@@ -1,0 +1,54 @@
+---
+---
+
+<aside
+  id="cookie-notice"
+  class="fixed inset-x-0 bottom-0 z-50 border-t border-border bg-surface/95 px-4 py-3 shadow-[0_-4px_20px_rgba(0,0,0,0.06)] backdrop-blur"
+  hidden
+  data-cookie-notice
+>
+  <div class="mx-auto flex max-w-6xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+    <p class="text-sm text-muted">
+      We use cookies for hosting/security and may use analytics cookies to understand traffic.
+      <a class="text-link underline underline-offset-2" href="/legal/cookies/">Cookie Notice</a>
+      ·
+      <a class="text-link underline underline-offset-2" href="/legal/privacy/">Privacy Policy</a>
+    </p>
+    <div class="flex gap-2">
+      <button
+        type="button"
+        class="rounded-md border border-border px-3 py-1.5 text-sm font-medium text-ink hover:bg-page"
+        data-cookie-reject
+      >
+        Reject
+      </button>
+      <button
+        type="button"
+        class="rounded-md bg-ink px-3 py-1.5 text-sm font-medium text-white hover:bg-ink/90"
+        data-cookie-accept
+      >
+        Accept
+      </button>
+    </div>
+  </div>
+</aside>
+
+<script>
+  const KEY = 'dramalance_cookie_choice';
+  const notice = document.querySelector('[data-cookie-notice]');
+  if (notice instanceof HTMLElement) {
+    const saved = localStorage.getItem(KEY);
+    if (!saved) notice.hidden = false;
+
+    const save = (value: string) => {
+      localStorage.setItem(KEY, value);
+      notice.hidden = true;
+      if (value === 'accepted') {
+        window.dispatchEvent(new Event('dramalance:cookies-accepted'));
+      }
+    };
+
+    notice.querySelector('[data-cookie-accept]')?.addEventListener('click', () => save('accepted'));
+    notice.querySelector('[data-cookie-reject]')?.addEventListener('click', () => save('rejected'));
+  }
+</script>
