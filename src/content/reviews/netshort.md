@@ -1,6 +1,6 @@
 ---
-title: "NetShort Review 2026: The Best Free Path in Short Drama — If You're Willing to Grind"
-description: "NetShort's coins are the most expensive we've tested ($0.65 an episode at the best rate), but its free path is the strongest: 2 ads per episode, a Lucky Spin that pays out real VIP days, and a task list that never stops."
+title: "NetShort Review 2026: Best Free Path, Most Expensive Coins"
+description: "NetShort charges 98 coins an episode — the most expensive we've tested — but unlocks episodes for two ads and pays out real VIP days on a daily spin."
 appSlug: netshort
 publishedAt: 2026-11-10
 updatedAt: 2026-11-13

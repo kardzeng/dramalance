@@ -1,5 +1,5 @@
 ---
-title: "How to Watch DramaBox Free (2026): What 6 Episodes and 200 Coins Actually Get You"
+title: "How to Watch DramaBox Free: 6 Episodes and 200 Coins a Day"
 description: "A realistic guide to DramaBox's free path: six free episodes, the reward-coin loop that pays 100–200 coins a day, and the two traps that eat your balance."
 relatedAppSlugs:
   - dramabox

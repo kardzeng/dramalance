@@ -1,6 +1,6 @@
 ---
-title: "How to Cancel ReelShort VIP (2026): Stop the $22.99 Auto-Renewal in 60 Seconds"
-description: "ReelShort's weekly VIP jumps to $22.99 after the intro week. Here is the exact cancellation path for iPhone and Android, when to cancel so it counts, and what happens to your remaining VIP days."
+title: "How to Cancel ReelShort VIP: Stop the $22.99 Renewal (2026)"
+description: "ReelShort's weekly VIP jumps to $22.99 after the intro week. Here is the exact cancellation path for iPhone and Android, and when to cancel."
 relatedAppSlugs:
   - reelshort
 publishedAt: 2026-11-10

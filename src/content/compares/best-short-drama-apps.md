@@ -1,6 +1,6 @@
 ---
-title: "Best Short Drama Apps in 2026: We Spent $10 in Each One So You Don't Have To"
-description: "We tested DramaBox, ReelShort, NetShort, GoodShort and ShortMax in the US App Store: coin math, subscription break-evens, free paths and cancellation traps, with real November 2026 prices."
+title: "Best Short Drama Apps 2026: We Spent $10 in Each One"
+description: "We tested DramaBox, ReelShort, NetShort, GoodShort and ShortMax in the US App Store: coin math, break-evens, free paths and cancellation traps."
 appSlugs:
   - dramabox
   - reelshort

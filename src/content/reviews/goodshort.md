@@ -1,6 +1,6 @@
 ---
-title: "GoodShort Review 2026: DramaBox's Coin Math with the Cheapest Annual Plan in the Category"
-description: "GoodShort charges the same 50 coins an episode as DramaBox and its $11.99 intro week runs three times longer. But its free path is the weakest we've tested, and the two price ladders at checkout are confusing."
+title: "GoodShort Review 2026: Cheapest Annual Plan, Weakest Free Path"
+description: "GoodShort charges the same 50 coins an episode as DramaBox, and its $11.99 intro week runs three weeks. But the free path is the weakest we tested."
 appSlug: goodshort
 publishedAt: 2026-11-10
 updatedAt: 2026-11-13

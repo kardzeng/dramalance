@@ -42,7 +42,7 @@ Episodes cost **50 coins**, the DramaBox standard. The packs, captured in the US
 | 2,500 + 250 | $24.99 | 2,750 | $0.00909 | 55 |
 | 3,500 + 700 | $34.99 | 4,200 | **$0.00833** | 84 |
 
-**Our $10 test:** at the $3.49 pack rate, $10 buys about **40 episodes** — the best per-dollar figure we have measured anywhere in this category. But read the table again: the value curve runs *backwards*. Every bigger pack is worse than the last, landing at $0.42 an episode where DramaBox's equivalent is $0.37. The optimal strategy on ShortMax is one we have not recommended anywhere else: **buy the smallest pack, repeatedly**. There is no discount for loyalty here — quite the opposite.
+**Our $10 test:** three $3.49 packs cost $10.47 and buy **42 episodes** — the best per-dollar figure we have measured anywhere in this category. But read the table again: the value curve runs *backwards*. Every bigger pack is worse than the last, landing at $0.42 an episode where DramaBox's equivalent is $0.37. The optimal strategy on ShortMax is one we have not recommended anywhere else: **buy the smallest pack, repeatedly**. There is no discount for loyalty here — quite the opposite.
 
 ## The subscription: a $19.99 wall with no ramp
 

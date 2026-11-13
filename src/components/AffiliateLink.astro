@@ -1,5 +1,6 @@
 ---
 import { getAffiliateUrl, isAffiliateConfigured, type AffiliateKey } from '@/data/affiliate';
+import { getAppBySlug } from '@/data/apps';
 
 type Variant = 'button' | 'link' | 'raw';
 
@@ -10,9 +11,14 @@ interface Props {
   label?: string;
 }
 
-const { affiliateKey, variant = 'link', class: className, label } = Astro.props;
-const href = getAffiliateUrl(affiliateKey);
+const { affiliateKey, variant = 'button', class: className, label } = Astro.props;
 const configured = isAffiliateConfigured(affiliateKey);
+
+// Until real tracking URLs are pasted into src/data/affiliate.ts, send readers to
+// the app's official site instead of a broken placeholder host.
+const fallbackWebsite = getAppBySlug(String(affiliateKey))?.website;
+const href = configured ? getAffiliateUrl(affiliateKey) : (fallbackWebsite ?? getAffiliateUrl(affiliateKey));
+const rel = configured ? 'sponsored noopener' : 'noopener';
 
 const variantClass =
   variant === 'button'
@@ -27,7 +33,7 @@ const classes = [variantClass, className].filter(Boolean).join(' ');
 <a
   href={href}
   target="_blank"
-  rel="sponsored noopener"
+  rel={rel}
   data-affiliate="true"
   data-affiliate-key={affiliateKey}
   data-affiliate-configured={configured ? 'true' : 'false'}

@@ -1,6 +1,6 @@
 ---
-title: "Best Free Short Drama Apps (2026): What “Free” Really Costs in Minutes"
-description: "All five major short drama apps promise free viewing. We measured what each actually pays: NetShort's 2-ads-per-episode unlock, ReelShort's free VIP days, DramaBox's 200 coins a day — and the ones that barely try."
+title: "Best Free Short Drama Apps 2026: What \"Free\" Really Costs"
+description: "All five apps promise free viewing. We measured what each actually costs in minutes: NetShort's 2-ads unlock, ReelShort's free VIP days, and the ones barely trying."
 appSlugs:
   - netshort
   - reelshort

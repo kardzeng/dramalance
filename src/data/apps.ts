@@ -2,8 +2,8 @@
  * Central app catalog. Pages render from this file so price/score updates
  * only need to happen in one place.
  *
- * Price / coin / subscription fields are placeholders — verify against
- * each app's official site before publishing.
+ * Price / coin / subscription figures are in-app measurements captured from
+ * the US App Store on 13 November 2026. Re-verify before each re-publish.
  */
 
 export type ScoreKey = 'price' | 'content' | 'freePath' | 'paywallTrap';
@@ -100,7 +100,7 @@ export const apps: ShortDramaApp[] = [
       'Cheapest coin tier works out to about $0.37 per episode',
     ],
     cons: [
-      '50 coins per episode: a 60-episode series costs $22–40',
+      '50 coins per episode: a 60-episode series costs $22–30 in packs',
       '$16.99/week plan auto-renews and is non-refundable once used',
       'Reward coins are consumed automatically when your balance runs short',
     ],

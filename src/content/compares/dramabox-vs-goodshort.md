@@ -1,6 +1,6 @@
 ---
-title: "DramaBox vs GoodShort (2026): Same 50-Coin Episodes, Very Different Price Ladders"
-description: "Both charge 50 coins an episode, but GoodShort's intro week is $11.99 for 3 weeks and its annual plan is $129.99 — $20 cheaper than DramaBox. The full coin and VIP math from in-app testing."
+title: "DramaBox vs GoodShort 2026: Same 50-Coins, Different Ladders"
+description: "Both charge 50 coins an episode, but GoodShort's intro week is $11.99 for three weeks and its annual plan is $129.99 — $20 under DramaBox."
 appSlugs:
   - dramabox
   - goodshort

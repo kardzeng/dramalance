@@ -1,6 +1,6 @@
 ---
-title: "Is ReelShort Worth It in 2026? We Tested the Coins, the VIP, and the Cancel Path"
-description: "ReelShort's first VIP week costs $11.99 — then $22.99. We break down coin-pack math at 60 coins an episode, the free VIP Gems path, and how to cancel before renewal."
+title: "ReelShort Review 2026: Worth $11.99, or a $22.99 Trap?"
+description: "ReelShort's first VIP week costs $11.99, then jumps to $22.99. We break down 60-coin episodes, the free Gems path, and how to cancel in time."
 appSlug: reelshort
 publishedAt: 2026-11-10
 updatedAt: 2026-11-13

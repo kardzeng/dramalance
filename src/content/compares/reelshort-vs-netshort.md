@@ -1,6 +1,6 @@
 ---
-title: "ReelShort vs NetShort (2026): Premium Subscription or Free-Path Grinding?"
-description: "ReelShort charges 60 coins an episode but its $11.99 intro week breaks even at 26 eps; NetShort charges 98 coins but unlocks episodes for 2 ads. Real numbers from in-app testing."
+title: "ReelShort vs NetShort 2026: Pay for VIP, or Grind for Free?"
+description: "ReelShort charges 60 coins an episode but breaks even at 26 eps on its $11.99 intro week; NetShort charges 98 coins and unlocks episodes for two ads."
 appSlugs:
   - reelshort
   - netshort
@@ -34,7 +34,7 @@ Quick rule: **willing to spend money → ReelShort. Watching free on principle �
 |---|---|---|
 | Episode unlock cost | 60 coins | 98 coins |
 | Best per-episode rate | ~$0.46 ($29.99 pack) | ~$0.65 ($49.99 pack) |
-| $10 buys (best pack) | ~18 episodes | ~11 episodes |
+| $10 buys (in packs) | ~18 episodes ($9.99) | ~11 episodes ($9.99) |
 | Cheapest entry pack | $4.99 (500 coins) | none visible ($9.99 smallest) |
 | Weekly VIP (intro) | **$11.99** (week 1) | $15.99 (weeks 1–2; ~$11.99 with new-user coupon) |
 | Weekly VIP (regular) | $22.99 after week 1 | **$19.99** steady, no cliff |
