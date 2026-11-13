@@ -2,6 +2,7 @@
 import type { ShortDramaApp } from '@/data/apps';
 import { ratingLabel, scoreOutOfTen } from '@/data/apps';
 import AffiliateLink from '@/components/AffiliateLink.astro';
+import AppIcon from '@/components/AppIcon.astro';
 
 interface Props {
   app: ShortDramaApp;
@@ -10,19 +11,12 @@ interface Props {
 const { app } = Astro.props;
 const score10 = scoreOutOfTen(app);
 const label = ratingLabel(score10);
-const initial = app.name.slice(0, 1).toUpperCase();
 ---
 
 <aside class="rounded-2xl border border-border bg-surface p-5 shadow-[0_2px_8px_rgba(0,0,0,0.06)] lg:sticky lg:top-6">
   <p class="text-xs font-bold uppercase tracking-wide text-muted">Our pick</p>
   <div class="mt-4 flex items-center gap-3">
-    <div
-      class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-xl font-bold text-white shadow-md"
-      style={`background:${app.iconBg}`}
-      aria-hidden="true"
-    >
-      {initial}
-    </div>
+    <AppIcon app={app} sizeClass="h-14 w-14" textClass="text-xl" />
     <div class="min-w-0">
       <h2 class="text-lg font-bold text-ink">{app.name}</h2>
       <p class="text-sm text-muted">{app.shortLabel}</p>

@@ -33,8 +33,10 @@ export interface ShortDramaApp {
   pros: string[];
   cons: string[];
   tags: string[];
-  /** Placeholder icon background (no official logos as brand assets) */
+  /** Fallback letter-tile background when iconSrc is missing */
   iconBg: string;
+  /** Optional app icon under /public (e.g. /images/apps/dramabox.png) */
+  iconSrc?: string;
   bestFor: string;
   /** Public ranking score shown on cards (out of 10), topdrama-style */
   displayScore: number;
@@ -104,6 +106,7 @@ export const apps: ShortDramaApp[] = [
     ],
     tags: ['6 free episodes', 'Largest catalogue'],
     iconBg: '#7c3aed',
+    iconSrc: '/images/apps/dramabox.png',
     bestFor: 'Heavy viewers who finish 40+ episodes a week',
     displayScore: 9.8,
     rank: 1,
@@ -134,6 +137,7 @@ export const apps: ShortDramaApp[] = [
     ],
     tags: ['$11.99 intro week', 'Free VIP days via Gems'],
     iconBg: '#8b5cf6',
+    iconSrc: '/images/apps/reelshort.png',
     bestFor: 'Daily viewers who will subscribe instead of buying coins',
     displayScore: 9.6,
     rank: 2,
@@ -164,6 +168,7 @@ export const apps: ShortDramaApp[] = [
     ],
     tags: ['Watch free with ads', 'Daily VIP lottery spin'],
     iconBg: '#a78bfa',
+    iconSrc: '/images/apps/netshort.png',
     bestFor: 'Non-payers who will grind tasks and ads instead of spending',
     displayScore: 9.4,
     rank: 3,
@@ -172,28 +177,30 @@ export const apps: ShortDramaApp[] = [
   {
     slug: 'shortmax',
     name: 'ShortMax',
-    shortLabel: 'Best for binge scrolling',
-    tagline: 'High-volume feeds aimed at binge sessions.',
+    shortLabel: 'Cheapest sampler pack',
+    tagline: 'The $3.49 pack is the cheapest trial in short drama — but the $19.99 weekly pass has no intro discount and bonuses expire in 5 days.',
     website: 'https://www.shortmax.tv',
     platforms: ['iOS', 'Android'],
     affiliateKey: 'shortmax',
-    weeklyPriceUsd: 14.99,
+    weeklyPriceUsd: 19.99,
     monthlyPriceUsd: null,
-    coinPackFromUsd: 0.99,
+    coinPackFromUsd: 3.49,
     commissionNote: 'Via DramaCPS (verify live rate)',
-    scores: { price: 3, content: 4, freePath: 3, paywallTrap: 3 },
+    scores: { price: 3, content: 3, freePath: 2, paywallTrap: 3 },
     pros: [
-      'Feed-style browsing that suits mobile binge habits',
-      'Competitive coin packs on promotions',
-      'Growing English-title slate',
+      'Cheapest sampler pack in the category: $3.49 for 700 coins (~$0.25 an episode)',
+      'Flat $19.99 weekly with no renewal step-up — the banner price is the real price',
+      'Watch-time rewards pay up to 120 bonus a day',
     ],
     cons: [
-      'Discovery quality varies; hits sit next to filler',
-      'Pricing details change often — verify before buying',
+      'No intro discount: the $19.99 weekly pass breaks even only at ~48 episodes a week',
+      'Bonus expires after 5 days — the shortest validity we have measured',
+      'Bigger coin packs get worse per episode: $0.42–0.50 versus DramaBox $0.37',
     ],
-    tags: ['Feed-style browse', 'Promo coin packs'],
+    tags: ['$3.49 sampler', 'No intro discount'],
     iconBg: '#6d28d9',
-    bestFor: 'Mobile users who scroll and sample many titles quickly',
+    iconSrc: '/images/apps/shortmax.png',
+    bestFor: 'First-timers testing the format with the smallest possible spend',
     displayScore: 9.2,
     rank: 4,
     featured: true,
@@ -223,6 +230,7 @@ export const apps: ShortDramaApp[] = [
     ],
     tags: ['$129.99 annual VIP', '3-week intro offer'],
     iconBg: '#5b21b6',
+    iconSrc: '/images/apps/goodshort.png',
     bestFor: 'Subscribers and annual-plan buyers',
     displayScore: 9.0,
     rank: 5,

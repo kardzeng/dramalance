@@ -1,0 +1,45 @@
+---
+import type { ShortDramaApp } from '@/data/apps';
+
+interface Props {
+  app: ShortDramaApp;
+  class?: string;
+  sizeClass?: string;
+  textClass?: string;
+}
+
+const {
+  app,
+  class: className = '',
+  sizeClass = 'h-20 w-20',
+  textClass = 'text-2xl',
+} = Astro.props;
+const initial = app.name.slice(0, 1).toUpperCase();
+---
+
+{
+  app.iconSrc ? (
+    <img
+      src={app.iconSrc}
+      alt={`${app.name} app icon`}
+      width="160"
+      height="160"
+      class:list={[sizeClass, 'shrink-0 rounded-2xl object-cover shadow-md', className]}
+      loading="lazy"
+      decoding="async"
+    />
+  ) : (
+    <div
+      class:list={[
+        'flex shrink-0 items-center justify-center rounded-2xl font-bold text-white shadow-md',
+        sizeClass,
+        textClass,
+        className,
+      ]}
+      style={`background:${app.iconBg}`}
+      aria-hidden="true"
+    >
+      {initial}
+    </div>
+  )
+}
