@@ -40,7 +40,7 @@ Episodes cost **98 coins**, and the packs we captured on the US App Store were:
 | 3,000 + 900 | $29.99 | 3,900 | $0.00769 | 39 |
 | 5,000 + 2,500 | $49.99 | 7,500 | **$0.00667** | 76 |
 
-**Our $10 test:** the $9.99 pack turns $10 into about **11 episodes** — against 18 on ReelShort and 27 on DramaBox. Even at the best rate in the table, a 60-episode series costs roughly **$39**, versus $22 on DramaBox. There was no $4.99 entry pack visible on the paywall we captured, which makes NetShort the only app of the three without a cheap sampler option (tap "View all" on your own paywall to check whether your region shows one).
+**Our $10 test:** the $9.99 pack turns $10 into about **11 episodes** — against 18 on ReelShort and 21 on DramaBox. Even at the best rate in the table, a 60-episode series costs roughly **$39**, versus $22 on DramaBox. There was no $4.99 entry pack visible on the paywall we captured, which makes NetShort the only app of the three without a cheap sampler option (tap "View all" on your own paywall to check whether your region shows one).
 
 Coin buyers, in short, are paying a premium of 40–75% over DramaBox for the same habit. Which raises the obvious question: why does anyone pay here? The answer is below.
 

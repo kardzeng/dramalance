@@ -42,13 +42,13 @@ Episodes cost **50 coins or Bonus**, matching DramaBox exactly. The packs, captu
 
 \* The bonus percentage **changed between our sessions** — +10%/+35% on one visit, +25%/+50% on the next, minutes apart. These are rotating promotions, not fixed tiers.
 
-At the conservative end, the $29.99 pack works out to **$0.37 an episode** — a dead heat with DramaBox. At the promotional end, $0.33, which would make it the cheapest coin product we have measured. **Our $10 test:** the $9.99 pack buys about **21 episodes**, versus DramaBox's 27 — the smaller pack carries a thinner bonus, so DramaBox wins the entry tier while GoodShort can win the big packs on promo weeks.
+At the conservative end, the $29.99 pack works out to **$0.37 an episode** — a dead heat with DramaBox. At the promotional end, $0.33, which would make it the cheapest coin product we have measured. **Our $10 test:** the $9.99 pack buys about **21 episodes** — pack-for-pack identical to DramaBox's, since both carry the same 1,000 + 50 structure. GoodShort only pulls ahead on the $29.99 tier when the bigger bonus banner is up.
 
 ## The subscription ladder — cheapest in the category, with a catch
 
 Here is where GoodShort quietly beats everyone:
 
-- **$11.99 a week for the first three weeks** (a coupon screen confirms "37% OFF, weekly VIP's first 3 weeks", struck through from $18.99). ReelShort's famous intro week lasts *one* week; DramaBox's $16.99 intro lasts two. GoodShort gives you three weeks to decide at the lowest intro price.
+- **$11.99 a week for the first three weeks** (a coupon screen confirms "37% OFF, weekly VIP's first 3 weeks", struck through from $18.99). ReelShort's famous intro week lasts *one* week; DramaBox's $16.99 intro lasts three. GoodShort gives you three weeks to decide at the lowest intro price.
 - **Steady state $18.99/week** — under DramaBox's $19.99, NetShort's $19.99, and way under ReelShort's $22.99.
 - **Annual $129.99** — about **$2.50 a week**, the cheapest yearly VIP we have measured (DramaBox $149.99, NetShort $149.99, ReelShort $199.99).
 

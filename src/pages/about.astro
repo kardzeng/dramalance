@@ -6,24 +6,69 @@ import { pageOgImage } from '@/lib/seo';
 
 <BaseLayout
   title={`About ${site.name} — How We Rank Short Drama Apps`}
-  description="Editorial methodology for DramaLance rankings, reviews, and affiliate disclosures."
+  description="How DramaLance tests short drama apps: US App Store screenshots, per-episode coin math, subscription break-evens, and a no-paid-rankings policy."
   canonicalPath="/about/"
   ogImage={pageOgImage('/about/')}
 >
   <article class="space-y-6">
     <h1 class="text-3xl font-bold tracking-tight">About {site.name}</h1>
     <p class="text-muted">
-      {site.name} ({site.domain}) publishes independent rankings, reviews, and money-saving guides
-      for short drama apps. We are not the official publisher of DramaBox, ReelShort, or any app we cover.
+      {site.name} ({site.domain}) publishes independent rankings, reviews and money-saving guides
+      for English-language short drama apps. We are not the official publisher of DramaBox,
+      ReelShort, NetShort, GoodShort, ShortMax, or any app we cover, and we are not affiliated
+      with their studios.
     </p>
 
     <section class="space-y-2">
-      <h2 class="text-xl font-semibold">How we score apps</h2>
+      <h2 class="text-xl font-semibold">How we test</h2>
+      <p class="text-sm text-muted">
+        Every app on this site is installed on a US App Store account and walked through by hand:
+        the coin store, the membership page, at least one locked episode, the rewards tab, and the
+        small print at the bottom of each screen. We photograph what we see and publish the
+        capture date on every page. From those screenshots we compute two numbers that decide
+        most of our verdicts:
+      </p>
       <ul class="list-disc space-y-1 pl-5 text-sm text-muted">
-        <li>Price — entry subscription and coin pack pressure</li>
-        <li>Library — breadth and freshness of titles</li>
-        <li>Free path — how far you can watch before paying</li>
-        <li>Paywall fairness — how aggressive mid-story locks feel</li>
+        <li>
+          <strong>Per-episode cost</strong> — pack price ÷ total coins (bonus included) ÷ coins
+          charged per episode
+        </li>
+        <li>
+          <strong>Subscription break-even</strong> — how many episodes a week the intro weekly
+          price must unlock before it beats buying coins at the app's best rate
+        </li>
+      </ul>
+      <p class="text-sm text-muted">
+        Our "$10 test" asks a simpler question: if a reader spends ten dollars today, spent the
+        smartest way that app allows, how many episodes do they actually get? The answers range
+        from 11 to roughly 40, which is why we publish the arithmetic instead of a star rating.
+      </p>
+    </section>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold">How we score apps</h2>
+      <p class="text-sm text-muted">
+        Four dimensions, weighted toward what costs readers money:
+      </p>
+      <ul class="list-disc space-y-1 pl-5 text-sm text-muted">
+        <li><strong>Price</strong> — entry subscription, coin pack pressure and renewal step-ups</li>
+        <li><strong>Library</strong> — breadth, freshness, and whether the catalogue matches the marketing</li>
+        <li><strong>Free path</strong> — how far a $0 viewer can realistically get, in episodes per day</li>
+        <li><strong>Paywall fairness</strong> — how aggressive mid-story locks feel, and whether the rules are disclosed</li>
+      </ul>
+      <p class="text-sm text-muted">
+        Scores are comparative, not absolute: they describe how the five apps we cover stack up
+        against each other this month, not how they compare to an ideal app. When an app changes
+        its prices, its ladder or its rewards terms, the score changes with it.
+      </p>
+    </section>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold">What we will not do</h2>
+      <ul class="list-disc space-y-1 pl-5 text-sm text-muted">
+        <li>We do not host, stream or repost any drama footage. Every episode we discuss is watched inside the official app.</li>
+        <li>We do not sell rankings, scores or placements, and no brand sees a review before it publishes.</li>
+        <li>We do not publish a price we have not seen on a paywall, and we do not convert currencies to guess at a US price.</li>
       </ul>
     </section>
 
@@ -31,7 +76,22 @@ import { pageOgImage } from '@/lib/seo';
       <h2 class="text-xl font-semibold">Affiliate relationship</h2>
       <p class="text-sm text-muted">
         {site.disclosure}
-        Rankings can still place a lower-commission app higher when the product is better for readers.
+        Rankings can still place a lower-commission app higher when the product is better for
+        readers — that is the whole point of publishing the math. Affiliate links use
+        <code>rel="sponsored"</code> and never change the price you pay. Full detail on our
+        <a class="text-link underline underline-offset-2" href="/legal/disclosure/">disclosure page</a>.
+      </p>
+    </section>
+
+    <section class="space-y-2">
+      <h2 class="text-xl font-semibold">Corrections and updates</h2>
+      <p class="text-sm text-muted">
+        Short drama apps change prices, bonus percentages and reward terms without notice, so we
+        re-verify the five apps we cover roughly monthly and update the capture date on each page.
+        If a price on this site no longer matches what your app shows, tell us and we will re-check
+        it — corrections usually land within a day. Write to
+        <a class="text-link underline underline-offset-2" href="mailto:contact@dramalance.com">contact@dramalance.com</a>
+        with a screenshot if you have one.
       </p>
     </section>
 
@@ -39,6 +99,7 @@ import { pageOgImage } from '@/lib/seo';
       <h2 class="text-xl font-semibold">Explore the site</h2>
       <ul class="list-disc space-y-1 pl-5 text-sm text-muted">
         <li><a class="text-link underline underline-offset-2" href="/#ranking">Current rankings</a></li>
+        <li><a class="text-link underline underline-offset-2" href="/compare/best-short-drama-apps/">Best short drama apps, compared</a></li>
         <li><a class="text-link underline underline-offset-2" href="/reviews/">All reviews</a></li>
         <li><a class="text-link underline underline-offset-2" href="/compare/">Comparisons</a></li>
         <li><a class="text-link underline underline-offset-2" href="/guides/">Guides</a></li>

@@ -34,7 +34,7 @@ Quick rule: **one series → DramaBox coins. A weekly habit → ReelShort's intr
 |---|---|---|
 | Episode unlock cost | 50 coins | 60 coins |
 | Best per-episode rate | ~$0.37 ($29.99 pack) | ~$0.46 ($29.99 pack) |
-| $10 buys (best rate) | ~27 episodes | ~18 episodes |
+| $10 buys (in packs) | ~21 episodes ($9.99) | ~18 episodes ($9.99) |
 | Weekly VIP (intro) | $16.99 | **$11.99** |
 | Weekly VIP (regular) | $19.99 after week 3 | **$22.99 after week 1** |
 | Yearly VIP | $149.99 (~$2.88/wk) | $199.99 (~$3.85/wk) |
@@ -46,7 +46,7 @@ Quick rule: **one series → DramaBox coins. A weekly habit → ReelShort's intr
 
 ## The money math side by side
 
-**If you buy coins:** DramaBox wins, and not by a little. Its 50-coin episodes at the $29.99 pack rate work out to $0.37, versus ReelShort's 60-coin episodes at $0.46. For a 60-episode series that is $22 versus $28. Same story at the $9.99 tier: $10 buys about 27 episodes on DramaBox and 18 on ReelShort.
+**If you buy coins:** DramaBox wins, and not by a little. Its 50-coin episodes at the $29.99 pack rate work out to $0.37, versus ReelShort's 60-coin episodes at $0.46. For a 60-episode series that is $22 versus $28. Same story at the $9.99 tier: about 21 episodes on DramaBox and 18 on ReelShort for the same $9.99; extrapolated at each app's best $29.99-pack rate, the same $10 stretches to 27 and 22 respectively.
 
 **If you subscribe:** ReelShort wins the first week decisively — $11.99 against DramaBox's $16.99, and it breaks even at only ~26 episodes a week (about four a day). DramaBox's break-even is ~46 episodes a week. But the picture flips at renewal: ReelShort steps up to $22.99 after **one** week, DramaBox only to $19.99 after **three**. From week four onward, DramaBox's subscription is the cheaper habit at $19.99.
 

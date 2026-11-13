@@ -34,7 +34,7 @@ Quick rule: **grinding for free → DramaBox. Planning to subscribe → GoodShor
 |---|---|---|
 | Episode unlock cost | 50 coins | 50 coins |
 | Best per-episode rate | ~$0.37 ($29.99 pack) | ~$0.33–0.37 ($29.99 pack, promo-dependent) |
-| $10 buys (best pack) | ~27 episodes | ~21 episodes (thin small-pack bonus) |
+| $10 buys (in packs) | ~21 episodes ($9.99) | ~21 episodes ($9.99) |
 | Weekly VIP (intro) | $16.99 × 2 weeks | **$11.99 × 3 weeks** |
 | Weekly VIP (regular) | $19.99 | **$18.99** |
 | Yearly VIP | $149.99 (~$2.88/wk) | **$129.99** (~$2.50/wk) |
@@ -47,7 +47,7 @@ Quick rule: **grinding for free → DramaBox. Planning to subscribe → GoodShor
 
 ## The money math side by side
 
-**If you buy coins:** a dead heat with fine print. Both charge 50 coins per episode and both anchor the $29.99 pack near 4,000 total coins. The differences are in the bonus economy: DramaBox's tiers are fixed (+1,050 bonus on the big pack), while GoodShort rotates its bonus between sessions (+35% one visit, +50% the next) — and its small packs carry thinner bonuses, so the $9.99 entry tier buys 21 episodes on GoodShort against DramaBox's 27. Practical read: start on DramaBox; if you escalate to big packs, check GoodShort's current bonus banner first.
+**If you buy coins:** a dead heat with fine print. Both charge 50 coins per episode and both anchor the $29.99 pack near 4,000 total coins. The differences are in the bonus economy: DramaBox's tiers are fixed (+1,050 bonus on the big pack), while GoodShort rotates its bonus between sessions (+35% one visit, +50% the next) — and at the $9.99 entry tier the packs are identical (1,000 + 50 coins, ~21 episodes each). Practical read: the entry tier is a true tie; DramaBox's edge is its fixed bonus structure, while GoodShort can win the big packs when its +50% banner is up.
 
 **If you subscribe:** GoodShort wins on every rung. The intro — $11.99 for three weeks against DramaBox's $16.99 for two — costs 29% less per week and lasts 50% longer, giving you a real evaluation window. The break-evens land at about **32 episodes a week** (GoodShort intro) versus **46** (DramaBox intro). The steady state keeps the pattern: $18.99 versus $19.99. And the annual gap is the widest in the category at $129.99 versus $149.99.
 

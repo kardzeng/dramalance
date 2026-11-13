@@ -6,7 +6,7 @@ import { pageOgImage } from '@/lib/seo';
 
 <BaseLayout
   title={`Affiliate Disclosure — ${site.name}`}
-  description="FTC-style affiliate disclosure for DramaLance."
+  description="Dramalance earns commissions from affiliate links to short drama apps. This does not change the price you pay, and brands cannot buy rankings or scores."
   canonicalPath="/legal/disclosure/"
   ogImage={pageOgImage('/legal/disclosure/')}
 >
@@ -14,12 +14,30 @@ import { pageOgImage } from '@/lib/seo';
     <h1 class="text-3xl font-bold tracking-tight">Affiliate Disclosure</h1>
     <p class="text-muted">{site.disclosure}</p>
     <p class="text-sm text-muted">
-      Some links on {site.domain} are affiliate tracking links. If you click and purchase or top up
-      inside a partner app, we may earn a commission. This does not change the price you pay.
+      Dramalance is an independent review site for short-drama apps. We test every app we write
+      about on real devices and pay for our own subscriptions — brands do not see our reviews
+      before publication and cannot buy a placement, a score, or a ranking.
     </p>
     <p class="text-sm text-muted">
-      Pages with affiliate links show a disclosure near the top of the content. Affiliate links use
-      <code>rel="sponsored"</code>.
+      Some links on {site.domain} are affiliate tracking links. If you click one and subscribe or
+      top up inside a partner app, we may earn a commission from the app's affiliate program.
+      <strong>This does not change the price you pay</strong> — the price you see in the app is
+      the same whether or not you arrived through our links.
+    </p>
+    <p class="text-sm text-muted">
+      How we make money, in one line: commissions from affiliate programs, nothing else. We do not
+      sell sponsored posts, we do not run display ads, and we do not accept payment for rankings.
+      Our scores and the prices we publish come from screenshots taken inside each app's US App
+      Store listing, dated on every page.
+    </p>
+    <p class="text-sm text-muted">
+      Affiliate links are marked and use <code>rel="sponsored"</code>. Pages containing affiliate
+      links show a disclosure near the top of the content, before the first affiliate link
+      appears, per FTC endorsement guidelines.
+    </p>
+    <p class="text-sm text-muted">
+      Prices and promotions change without notice and differ by region. Always verify on your own
+      paywall before buying. Questions about this disclosure: see our contact page.
     </p>
   </article>
 </BaseLayout>

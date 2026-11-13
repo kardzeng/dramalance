@@ -81,7 +81,7 @@ A moderately active user can genuinely pull 150–250 bonus a day — one to thr
 
 ## How it compares
 
-ShortMax is the sampler; DramaBox is the coin workhorse; ReelShort is the subscription flagship; NetShort is the free-economy play; GoodShort is the annual-plan specialist. The full five-way table with live prices is in [Best Short Drama Apps in 2026](/reviews/best-short-drama-apps/), the coin-champion breakdown in our [DramaBox review](/reviews/dramabox/), and the subscription specialist in [ReelShort](/reviews/reelshort/).
+ShortMax is the sampler; DramaBox is the coin workhorse; ReelShort is the subscription flagship; NetShort is the free-economy play; GoodShort is the annual-plan specialist. The full five-way table with live prices is in [Best Short Drama Apps in 2026](/compare/best-short-drama-apps/), the coin-champion breakdown in our [DramaBox review](/reviews/dramabox/), and the subscription specialist in [ReelShort](/reviews/reelshort/).
 
 ---
 
