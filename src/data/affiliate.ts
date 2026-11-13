@@ -19,9 +19,12 @@ const PLACEHOLDER_HOST = 'REPLACE_WITH_DRAMACPS_TRACKING_LINK';
 
 /** Paste real tracking URLs here. Keys must match apps.ts affiliateKey values. */
 export const affiliateLinks: Record<AffiliateKey, string> = {
-  dramabox: `https://${PLACEHOLDER_HOST}/dramabox`,
-  reelshort: `https://${PLACEHOLDER_HOST}/reelshort`,
-  netshort: `https://${PLACEHOLDER_HOST}/netshort`,
+  // DramaCPS drama-level tracking links (homepage links not provided by platform).
+  // Source: DramaCPS material library, captured 2026-11-13.
+  // NEVER modify any parameter of these URLs.
+  dramabox: 'https://r.reelsgo.tv/p0yfHS2cSUpl',
+  reelshort: 'https://r.reelsgo.tv/r14565GNbbzG',
+  netshort: 'https://r.reelsgo.tv/rRlVMqdsSd8Q',
   shortmax: `https://${PLACEHOLDER_HOST}/shortmax`,
   goodshort: `https://${PLACEHOLDER_HOST}/goodshort`,
 };
