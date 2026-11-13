@@ -1,31 +1,93 @@
 ---
-title: "GoodShort Review (2026): Romance Catalog With Aggressive Unlocks"
-description: "Placeholder GoodShort review for romance fans, coin promotions, and mid-arc paywall friction."
+title: "GoodShort Review 2026: DramaBox's Coin Math with the Cheapest Annual Plan in the Category"
+description: "GoodShort charges the same 50 coins an episode as DramaBox and its $11.99 intro week runs three times longer. But its free path is the weakest we've tested, and the two price ladders at checkout are confusing."
 appSlug: goodshort
 publishedAt: 2026-11-10
-updatedAt: 2026-11-10
+updatedAt: 2026-11-13
 faqs:
-  - question: "Is GoodShort mainly romance?"
-    answer: "Romance and fantasy dominate the positioning, but the exact mix changes. Skim the homepage categories before committing to a subscription."
-  - question: "Do GoodShort coin promos help?"
-    answer: "Often yes for binge buyers — but only if you already know which titles you will finish. Impulse packs still waste money."
+  - question: "Is GoodShort worth paying for?"
+    answer: "For subscribers, quietly yes: its $11.99 intro weekly runs for three weeks (not one, like ReelShort's), the steady rate is $18.99 — under everyone else's — and the $129.99 annual plan is the cheapest yearly VIP in the category at about $2.50 a week. For coin buyers it is a wash with DramaBox: the same 50 coins an episode and near-identical pack rates. The weak spot is free viewing: its reward economy pays roughly 50 bonus a day with no free route to VIP."
+  - question: "How much does one GoodShort episode cost?"
+    answer: "50 coins or Bonus — the same rate as DramaBox. The $29.99 pack (3,000 coins plus a bonus that varied between +1,050 and +1,500 across our sessions) works out to roughly $0.33–0.37 an episode, statistically a tie with DramaBox's $0.37."
+  - question: "How much is GoodShort VIP?"
+    answer: "Weekly VIP is $11.99 for the first three weeks (a stated 37% off the $18.99 list), then $18.99 a week. On the in-app purchase path we also saw US$12.99 intro and US$19.99 steady — see the payment-channel note below. Yearly VIP is $129.99 (US$149.99 in-app), about $2.50 a week."
+  - question: "Why does GoodShort show two different prices?"
+    answer: "Across a single testing session the app displayed two price ladders: $11.99/$18.99 weekly and $129.99 yearly on one screen, US$12.99/US$19.99/US$149.99 on another, with both Web Pay and In-app Pay buttons at the bottom. The pattern strongly suggests the web payment channel undercuts Apple's in-app pricing by about 8% — worth checking both buttons at checkout."
+  - question: "Can I watch GoodShort for free?"
+    answer: "Slowly. Locked episodes open at 50 coins each, and the Rewards tab pays about 320 bonus in the first check-in week (30/30/50/30/30/60/90), 4 bonus per ad batch, and 5–10 bonus for watching episodes daily. Third-party offer walls advertise 1,000+ bonus for playing games. It works out to roughly one unlocked episode a day of moderate grinding — the weakest free path we have measured, with no free route to VIP days."
+  - question: "What is GoodShort's catalogue like?"
+    answer: "The VIP shelf claims 100,000+ dramas — six times DramaBox's stated 16,000+. Onboarding splits preferences between Fantasy (werewolf, magic, vampire, paranormal, dragon) and Romance (billionaire, marriage, love-triangle, mafia). VIP adds no-ads viewing, 1080p, downloads, early access to new dramas and daily points."
 ---
 
-## Overview
+## The 30-second verdict
 
-**Placeholder copy.** GoodShort leans into romance-heavy vertical shorts. Replace this with concrete notes on unlock cadence and UI clarity for first-time users.
+GoodShort is the quiet price-killer of the category: **DramaBox's coin math attached to the cheapest subscription ladder we have measured**. Same 50-coin episodes, near-identical pack rates — but the intro week is $11.99 for *three* weeks, the steady rate undercuts everyone at $18.99, and the $129.99 annual plan is the best yearly value in short drama.
 
-## Pricing notes (verify before publish)
+The tradeoffs are real, though: the free path is the weakest we have tested, the bonus economy is stingy enough to feel like decoration, and the app shows two different price ladders depending on how you pay — which is either a deal or a red flag depending on how much you trust checkout screens.
 
-- Weekly / monthly / coin placeholders must be verified.
-- Document how promotions are surfaced in the wallet screen.
+## What GoodShort actually is
+
+GoodShort leans on volume and breadth. Its VIP shelf claims **100,000+ dramas** — against DramaBox's stated 16,000+ and everything else we have browsed — and onboarding asks you to pick between two tracks: **More Fantasy** (werewolf, magic, vampire, paranormal, dragon) or **More Romance** (billionaire, marriage, sweet, love-triangle, mafia). The split is more than marketing; both shelves were visibly stocked in our session. VIP perks read like the category standard — no ads, 1080p, downloads, early access to new dramas — plus a daily points reward.
+
+## Coin math: a dead heat with DramaBox
+
+Episodes cost **50 coins or Bonus**, matching DramaBox exactly. The packs, captured in the US App Store:
+
+| Pack | Price | Coins (incl. bonus) | Episodes at 50 coins |
+|---|---|---|---|
+| 500 | $4.99 | 500 | 10 |
+| 1,000 + 50 | $9.99 | 1,050 | 21 |
+| 2,000 + bonus | $19.99 | 2,200–2,500* | 44–50 |
+| 3,000 + bonus | $29.99 | 4,050–4,500* | 81–90 |
+
+\* The bonus percentage **changed between our sessions** — +10%/+35% on one visit, +25%/+50% on the next, minutes apart. These are rotating promotions, not fixed tiers.
+
+At the conservative end, the $29.99 pack works out to **$0.37 an episode** — a dead heat with DramaBox. At the promotional end, $0.33, which would make it the cheapest coin product we have measured. **Our $10 test:** the $9.99 pack buys about **21 episodes**, versus DramaBox's 27 — the smaller pack carries a thinner bonus, so DramaBox wins the entry tier while GoodShort can win the big packs on promo weeks.
+
+## The subscription ladder — cheapest in the category, with a catch
+
+Here is where GoodShort quietly beats everyone:
+
+- **$11.99 a week for the first three weeks** (a coupon screen confirms "37% OFF, weekly VIP's first 3 weeks", struck through from $18.99). ReelShort's famous intro week lasts *one* week; DramaBox's $16.99 intro lasts two. GoodShort gives you three weeks to decide at the lowest intro price.
+- **Steady state $18.99/week** — under DramaBox's $19.99, NetShort's $19.99, and way under ReelShort's $22.99.
+- **Annual $129.99** — about **$2.50 a week**, the cheapest yearly VIP we have measured (DramaBox $149.99, NetShort $149.99, ReelShort $199.99).
+
+**The break-even:** at the best coin rate, $11.99 buys the equivalent of about 1,618 coins ≈ **32 episodes a week**. If you binge five episodes a day, the intro weeks pay for themselves twice over.
+
+**The catch: two price ladders.** Within a single session we captured the store showing US$12.99 intro / US$19.99 steady / US$149.99 yearly, and minutes later $11.99 / $18.99 / $129.99 — with both **Web Pay** and **In-app Pay** buttons sitting at the bottom of the screen. The most plausible read: paying through the web channel avoids Apple's cut and the savings pass to you, roughly 8%. We cannot confirm the mechanism from screenshots alone, so treat it as a checkout-time experiment: tap both buttons and compare before you confirm. If web pay is genuinely cheaper, that is real money — $20 a year on the annual plan.
+
+## The free path is an afterthought
+
+Every rival we have tested treats the free economy as a product. GoodShort treats it as a footnote:
+
+- Check-in week pays **320 bonus total** (30/30/50/30/30/60/90) — about one episode a day at best
+- Watching ads pays 4 bonus per batch, up to 10 batches; watching 5 or 10 episodes daily pays 5 or 10 bonus
+- Following the app on Facebook, TikTok, Instagram or YouTube pays **1 bonus each** — the single stingiest reward we have seen in this category
+- Third-party offer walls (adjeo, tapjoy) advertise "1,000+ Bonus" for playing mobile games — real, but slow and unreliable
+- The VIP Points claw machine — with on-screen wins like "Free Yearly VIP" — is **VIP-only**. Non-payers cannot even spin
+
+Net total: a committed free user unlocks roughly one episode a day, with no path to free VIP days anywhere in the app. ReelShort funds VIP days through Gems; NetShort hands them out on a wheel; GoodShort's machine is behind the paywall.
+
+## Cancelling
+
+Standard for the category: auto-renew with cancellation in your phone's subscription settings (iOS → Settings → Apple ID → Subscriptions), at least 24 hours before renewal. Coins and Bonus are non-refundable once used. There is a "Restore" button in the store for purchases that fail to credit.
 
 ## Who should use GoodShort
 
-- Romance fans who already expect to unlock episodes
-- Users chasing frequent coin promotions
+- **Subscribers.** The $11.99×3-weeks intro, $18.99 steady state and $129.99 annual are the best subscription ladder in the category on pure price.
+- **Big-pack coin buyers on promo weeks.** If the +50% bonus banner is up, the $29.99 pack briefly becomes the cheapest coins we have measured.
+- **Fantasy readers.** The werewolf/vampire/dragon shelf is a genuine second pillar, not a tag.
 
 ## Who should skip it
 
-- Strict budget viewers
-- Anyone sensitive to mid-arc cliffhanger paywalls
+- **Free-first viewers.** One episode a day of grinding, no free VIP route. NetShort is the better zero-dollar app by a wide margin.
+- **Anyone confused at checkout.** Two price ladders plus two payment buttons is a dark-pattern-adjacent layout; if you do not want to think about it, DramaBox's pricing is transparent by comparison.
+- **Small-pack buyers.** The $4.99/$9.99 tiers carry thin bonuses; DramaBox's entry packs buy more episodes for the same money.
+
+## How it compares
+
+GoodShort versus DramaBox is the fairest fight in this category — same 50-coin episodes, different subscription ladders — and we break it down number by number in [DramaBox vs GoodShort](/compare/dramabox-vs-goodshort/). For the subscription flagship, see our [ReelShort review](/reviews/reelshort/); for the free-economy play, [NetShort](/reviews/netshort/); and for zero-spend tactics, start with [how to watch DramaBox free](/guides/how-to-watch-dramabox-free/).
+
+---
+
+*Pricing captured in the US App Store on 13 November 2026. GoodShort displays two price ladders (Web Pay vs In-app Pay) and rotates coin-pack bonuses; prices differ by region and change without notice — verify on your own paywall before buying. We do not accept payment for rankings; see our [methodology](/about/).*
