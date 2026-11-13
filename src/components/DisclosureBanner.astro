@@ -8,8 +8,8 @@ interface Props {
 const { compact = false } = Astro.props;
 ---
 
-<aside class:list={[compact ? 'text-xs' : 'text-sm', 'text-muted']} data-affiliate-disclosure="true">
-  <p>
+<aside class:list={[compact ? 'text-xs' : 'text-sm', 'text-muted leading-5']} data-affiliate-disclosure="true">
+  <p class="break-words">
     <span class="font-semibold text-ink">Affiliate disclosure:</span>
     {' '}
     {site.disclosure}

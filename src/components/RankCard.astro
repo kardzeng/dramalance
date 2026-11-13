@@ -21,63 +21,66 @@ const pills = [...app.tags, platformTag(app.platforms)];
 <article
   id={isTop ? 'ranking' : undefined}
   class:list={[
-    'relative rounded-2xl bg-surface p-6 shadow-[0_2px_8px_rgba(0,0,0,0.06)] lg:p-7',
+    'relative rounded-2xl bg-surface p-4 shadow-[0_2px_8px_rgba(0,0,0,0.06)] sm:p-6 lg:p-7',
     isTop ? 'border-2 border-top' : 'border border-border',
   ]}
 >
   {
     isTop && (
-      <div class="absolute left-0 top-0 rounded-br-md bg-top px-3 py-1.5 text-xs font-bold text-white">
+      <div class="absolute left-0 top-0 rounded-br-md bg-top px-2.5 py-1 text-[11px] font-bold text-white sm:px-3 sm:py-1.5 sm:text-xs">
         Top Drama App 2026
       </div>
     )
   }
   {
     isRunner && (
-      <div class="absolute left-0 top-0 rounded-br-md bg-runner px-3 py-1.5 text-xs font-bold text-white">
+      <div class="absolute left-0 top-0 rounded-br-md bg-runner px-2.5 py-1 text-[11px] font-bold text-white sm:px-3 sm:py-1.5 sm:text-xs">
         Runner-up
       </div>
     )
   }
 
-  <div class:list={['lg:grid lg:grid-cols-[auto_1fr_auto] lg:items-start lg:gap-8', (isTop || isRunner) && 'mt-6']}>
+  <div class:list={['lg:grid lg:grid-cols-[auto_1fr_auto] lg:items-start lg:gap-8', (isTop || isRunner) && 'mt-5 sm:mt-6']}>
     <!-- Left: rank + icon -->
-    <div class="flex items-center gap-4 lg:pt-1">
+    <div class="flex items-center gap-3 sm:gap-4 lg:pt-1">
       <div
-        class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-ink text-base font-bold"
+        class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 border-ink text-sm font-bold sm:h-11 sm:w-11 sm:text-base"
         aria-label={`Rank ${app.rank}`}
       >
         {app.rank}
       </div>
-      <AppIcon app={app} sizeClass="h-20 w-20" textClass="text-2xl" />
+      <AppIcon app={app} sizeClass="h-14 w-14 sm:h-20 sm:w-20" textClass="text-xl sm:text-2xl" />
 
       <!-- Mobile score (hidden on desktop; desktop score sits on the right) -->
-      <div class="ml-auto flex items-center gap-2.5 lg:hidden">
+      <div class="ml-auto flex items-center gap-2 sm:gap-2.5 lg:hidden">
         <div class="text-right">
-          <div class="text-sm font-bold text-score">{label}</div>
+          <div class="text-xs font-bold text-score sm:text-sm">{label}</div>
           <div class="mt-0.5 flex justify-end gap-px" aria-hidden="true">
             {Array.from({ length: 5 }).map((_, i) => (
-              <span class:list={['text-[13px]', i < starsFilled ? 'text-star' : 'text-border']}>★</span>
+              <span class:list={['text-[12px] sm:text-[13px]', i < starsFilled ? 'text-star' : 'text-border']}>★</span>
             ))}
           </div>
         </div>
-        <div class="rounded-md bg-score px-2.5 py-1.5 text-center text-white">
-          <div class="text-[1.35rem] font-bold leading-none tabular-nums">{score10.toFixed(1)}</div>
+        <div class="rounded-md bg-score px-2 py-1.5 text-center text-white sm:px-2.5">
+          <div class="text-xl font-bold leading-none tabular-nums sm:text-[1.35rem]">{score10.toFixed(1)}</div>
         </div>
       </div>
     </div>
 
     <!-- Center: copy + CTA -->
-    <div class="mt-4 min-w-0 lg:mt-0">
-      <h2 class="text-xl font-bold leading-snug text-ink lg:text-2xl">
+    <div class="mt-3 min-w-0 sm:mt-4 lg:mt-0">
+      <h2 class="text-lg font-bold leading-snug text-ink sm:text-xl lg:text-2xl">
         {app.name}
-        <span class="font-semibold text-muted"> – {app.shortLabel}</span>
+        <span class="mt-0.5 block font-semibold text-muted sm:mt-0 sm:inline">
+          <span class="hidden sm:inline"> – </span>
+          {app.shortLabel}
+        </span>
       </h2>
 
       <ul class="mt-3 grid gap-1.5 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
         {
           app.pros.slice(0, 3).map((item) => (
-            <li class="flex gap-2 text-[15px] leading-6 text-muted">
+            <li class="flex gap-2 text-sm leading-6 text-muted sm:text-[15px]">
               <span class="mt-[1px] font-bold text-check" aria-hidden="true">
                 ✓
               </span>
@@ -87,25 +90,25 @@ const pills = [...app.tags, platformTag(app.platforms)];
         }
       </ul>
 
-      <div class="mt-5 flex flex-wrap items-center gap-4">
+      <div class="mt-4 flex flex-col gap-3 sm:mt-5 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
         <AffiliateLink
           affiliateKey={app.affiliateKey}
           variant="button"
           label={ctaLabel}
-          class="min-w-[160px] px-8 py-3 text-base"
+          class="w-full min-w-0 px-5 py-3 text-center text-base sm:w-auto sm:min-w-[160px] sm:px-8"
         />
         <a
           href={`/reviews/${app.slug}/`}
-          class="text-sm font-medium text-ink underline decoration-border underline-offset-2 hover:text-link"
+          class="text-center text-sm font-medium text-ink underline decoration-border underline-offset-2 hover:text-link sm:text-left"
         >
           Read {app.name} review
         </a>
       </div>
 
-      <div class="mt-4 flex flex-wrap gap-2">
+      <div class="mt-3 flex flex-wrap gap-2 sm:mt-4">
         {
           pills.map((tag) => (
-            <span class="rounded-full bg-pill px-3.5 py-1.5 text-[12px] font-medium text-pill-text">{tag}</span>
+            <span class="rounded-full bg-pill px-3 py-1 text-[11px] font-medium text-pill-text sm:px-3.5 sm:py-1.5 sm:text-[12px]">{tag}</span>
           ))
         }
       </div>

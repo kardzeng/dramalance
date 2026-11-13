@@ -74,25 +74,47 @@ const shell = wide ? 'max-w-6xl' : 'max-w-5xl';
   </head>
   <body class="flex min-h-screen flex-col">
     <header class="border-b border-border bg-surface">
-      <div class={`mx-auto flex ${shell} items-center justify-between gap-6 px-6 py-4 lg:px-8`}>
-        <a href="/" class="flex items-center gap-3 text-[1.35rem] font-extrabold tracking-tight text-ink lg:text-[1.5rem]">
-          <SiteLogo class="h-10 w-10 shrink-0 drop-shadow-sm lg:h-11 lg:w-11" />
+      <div class={`mx-auto flex ${shell} items-center justify-between gap-3 px-4 py-3 sm:px-6 sm:py-4 lg:px-8`}>
+        <a href="/" class="flex min-w-0 items-center gap-2.5 text-[1.2rem] font-extrabold tracking-tight text-ink sm:gap-3 sm:text-[1.35rem] lg:text-[1.5rem]">
+          <SiteLogo class="h-9 w-9 shrink-0 drop-shadow-sm sm:h-10 sm:w-10 lg:h-11 lg:w-11" />
           <span>Drama<span class="text-brand-600">Lance</span></span>
         </a>
-        <nav class="flex flex-wrap items-center justify-end gap-x-6 gap-y-1 text-base font-bold text-ink/80 lg:gap-x-7 lg:text-[1.05rem]">
+
+        <!-- Desktop nav -->
+        <nav class="hidden items-center gap-x-7 text-[1.05rem] font-bold text-ink/80 lg:flex">
           <a class="hover:text-brand-700" href="/#ranking">Rankings</a>
           <a class="hover:text-brand-700" href="/reviews/">Reviews</a>
           <a class="hover:text-brand-700" href="/compare/">Compare</a>
           <a class="hover:text-brand-700" href="/guides/">Guides</a>
           <a class="hover:text-brand-700" href="/about/">About</a>
         </nav>
+
+        <!-- Mobile menu (no JS) -->
+        <details class="relative lg:hidden">
+          <summary
+            class="flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-lg border border-border bg-page text-ink marker:content-none [&::-webkit-details-marker]:hidden"
+            aria-label="Open menu"
+          >
+            <span class="sr-only">Menu</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            </svg>
+          </summary>
+          <nav class="absolute right-0 z-50 mt-2 w-48 overflow-hidden rounded-xl border border-border bg-surface py-1 shadow-lg">
+            <a class="block px-4 py-2.5 text-sm font-semibold text-ink hover:bg-page" href="/#ranking">Rankings</a>
+            <a class="block px-4 py-2.5 text-sm font-semibold text-ink hover:bg-page" href="/reviews/">Reviews</a>
+            <a class="block px-4 py-2.5 text-sm font-semibold text-ink hover:bg-page" href="/compare/">Compare</a>
+            <a class="block px-4 py-2.5 text-sm font-semibold text-ink hover:bg-page" href="/guides/">Guides</a>
+            <a class="block px-4 py-2.5 text-sm font-semibold text-ink hover:bg-page" href="/about/">About</a>
+          </nav>
+        </details>
       </div>
     </header>
 
     <main class="flex-1">
       {
         showAffiliateDisclosure && (
-          <div class={`mx-auto ${shell} px-6 py-2 lg:px-8`}>
+          <div class={`mx-auto ${shell} px-4 py-2 sm:px-6 lg:px-8`}>
             <DisclosureBanner compact />
           </div>
         )
