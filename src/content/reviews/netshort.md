@@ -1,6 +1,6 @@
 ---
-title: "NetShort Review 2026: Best Free Path, Most Expensive Coins"
-description: "NetShort charges 98 coins an episode — the most expensive we've tested — but unlocks episodes for two ads and pays out real VIP days on a daily spin."
+title: "NetShort Review 2026: 98 Coins/Episode, $15.99 VIP & Free Path"
+description: "NetShort costs 98 coins per episode ($9.99 = 11 episodes), VIP is $15.99 then $19.99 ($149.99/year). See coin math, 2-ad free unlocks, and NetShort vs DramaBox."
 appSlug: netshort
 publishedAt: 2026-11-10
 updatedAt: 2026-11-13
@@ -81,6 +81,8 @@ The fine print is standard for the category: benefits activate within 24 hours o
 ## How it compares
 
 ReelShort is the subscription flagship with the cheapest first week and premium originals; NetShort is the free-economy play with the widest genre shelf and a no-cliff $19.99 steady state. The full side-by-side is in [ReelShort vs NetShort](/compare/reelshort-vs-netshort/), the coin-champion breakdown is in our [DramaBox review](/reviews/dramabox/), and if you are optimizing for zero spend across apps, start with [how to watch DramaBox free](/guides/how-to-watch-dramabox-free/) — then apply the same task discipline to NetShort's richer Rewards tab.
+
+For readers searching "NetShort vs DramaBox": NetShort charges **98 coins per episode** vs DramaBox's **50**; a $9.99 pack buys **11 episodes** vs **21**; both annual plans are **$149.99**. If you subscribe and want out, the exit path is in [how to cancel NetShort VIP](/guides/how-to-cancel-netshort-subscription/).
 
 ---
 

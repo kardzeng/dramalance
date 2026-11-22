@@ -1,6 +1,6 @@
 ---
-title: "DramaBox Review (2026): 16,000 Series, 50 Coins an Episode"
-description: "We tested DramaBox in-app: what the 6 free episodes actually cover, coin-pack math down to cost per episode, and whether the $16.99 weekly plan pays off."
+title: "DramaBox Review 2026: 50 Coins/Episode, $16.99 VIP & $10 = 21 Episodes"
+description: "DramaBox costs 50 coins per episode; the $9.99 pack buys 21 episodes. VIP is $16.99 for three weeks, then $19.99 ($149.99/year). See free episodes and coin math."
 appSlug: dramabox
 publishedAt: 2026-11-10
 updatedAt: 2026-11-13

@@ -1,6 +1,6 @@
 ---
-title: "ReelShort Review 2026: Worth $11.99, or a $22.99 Trap?"
-description: "ReelShort's first VIP week costs $11.99, then jumps to $22.99. We break down 60-coin episodes, the free Gems path, and how to cancel in time."
+title: "ReelShort Review 2026: Real Cost, 60 Coins & VIP Math"
+description: "ReelShort VIP: $11.99 week one, then $22.99 ($199.99/year). Episodes are 60 coins. See real cost per episode, $9.99 = 18 episodes, and the free Gems path."
 appSlug: reelshort
 publishedAt: 2026-11-10
 updatedAt: 2026-11-13
@@ -21,7 +21,7 @@ faqs:
 
 ## The 30-second verdict
 
-ReelShort is worth it **if you treat it as a subscription product**. Its VIP week one at $11.99 unlocks every episode, removes ads, and throws in a daily reward — and the break-even against coins is only about 26 episodes a week, the lowest we have measured in this category. The trap is week four: the price steps up to $22.99 and stays there, and coins at that point are often the cheaper instrument again.
+ReelShort is worth it **if you treat it as a subscription product**. Its VIP week one at $11.99 unlocks every episode, removes ads, and throws in a daily reward — and the break-even against coins is about 26 episodes a week, below DramaBox's ~46 but above NetShort's ~21. The trap is week four: the price steps up to $22.99 and stays there, and coins at that point are often the cheaper instrument again.
 
 If you are a sampler — one series, then gone — buy a single coin pack and cancel nothing. If you are a binger, take the intro week, set a renewal reminder, and decide before it expires.
 
@@ -54,7 +54,7 @@ Episodes cost 60 coins — a fifth more than DramaBox's 50 — and the packs loo
 | 2,000 + 400 | $19.99 | 2,400 | $0.00833 | 40 |
 | 3,000 + 900 | $29.99 | 3,900 | **$0.00769** | 65 |
 
-**Our $10 test:** the $9.99 pack turns $10 into about **18 episodes**. At DramaBox's best rate the same money buys 27 — so coin-for-coin, ReelShort is the pricier per-episode product. A 60-episode series costs roughly **$28** at the best pack rate, versus $22 on DramaBox.
+**Our $10 test:** the $9.99 pack turns $10 into about **18 episodes**; the comparable DramaBox $9.99 pack buys **21 episodes**. The 27-episode figure is an extrapolation from DramaBox's $29.99 tier, not what $10 actually buys. Coin-for-coin, ReelShort is the pricier per-episode product. A 60-episode series costs roughly **$28** at the best pack rate, versus $22 on DramaBox.
 
 Coins make sense for one series. They stop making sense long before you would think.
 
@@ -77,6 +77,8 @@ ReelShort's own terms are clear about the mechanics: cancel **at least 24 hours 
 
 Do it the day before week three ends, not the day of. There is no proration and no refund path for a period that already started.
 
+For the full tap-by-tap exit path — including the day-6 calendar reminder and the store refund route — see [how to cancel ReelShort VIP](/guides/how-to-cancel-reelshort-weekly-subscription/).
+
 ## Who should use ReelShort
 
 - **Bingers who will actually use the intro week.** Twenty-six episodes is four a day — most people evaluating "is this show worth it" will clear that in the first weekend.
@@ -91,7 +93,7 @@ Do it the day before week three ends, not the day of. There is no proration and 
 
 ## How it compares
 
-DramaBox is the coins product: cheaper per episode, deeper catalogue, pricier intro week. ReelShort is the subscription product: cheapest first week in the category, ad-free, and the only one with a free path to VIP days. The full side-by-side with live prices is in [DramaBox vs ReelShort](/compare/dramabox-vs-reelshort/), and if you are optimizing for zero spend, start with [how to watch DramaBox free](/guides/how-to-watch-dramabox-free/) — the mechanics differ more than the marketing suggests.
+DramaBox is the coins product: cheaper per episode, deeper catalogue, pricier intro week. ReelShort is the subscription product: cheapest first week in the category, ad-free, and the only one with a free path to VIP days. The full side-by-side with live prices is in [DramaBox vs ReelShort](/compare/dramabox-vs-reelshort/), and if you are optimizing for zero spend, start with [how to watch DramaBox free](/guides/how-to-watch-dramabox-free/) — the mechanics differ more than the marketing suggests. For the subscription-vs-subscription case, see [ReelShort vs NetShort](/compare/reelshort-vs-netshort/), where the $22.99 week-four price is compared against NetShort's $19.99 steady state.
 
 ---
 

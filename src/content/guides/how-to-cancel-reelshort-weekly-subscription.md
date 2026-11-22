@@ -1,6 +1,6 @@
 ---
-title: "How to Cancel ReelShort VIP: Stop the $22.99 Renewal (2026)"
-description: "ReelShort's weekly VIP jumps to $22.99 after the intro week. Here is the exact cancellation path for iPhone and Android, and when to cancel."
+title: "How to Cancel ReelShort Subscription (2026): Stop the $22.99 Renewal"
+description: "ReelShort VIP: $11.99 week one, then $22.99. Cancel on day 6 in iOS or Google Play settings — exact steps, 24-hour rule, and what happens to coins. ReelShort Abo kündigen."
 relatedAppSlugs:
   - reelshort
 publishedAt: 2026-11-10
@@ -40,6 +40,8 @@ ReelShort's weekly plan is the best first-week deal in short drama — $11.99, 4
 6. Confirm. The screen will now show "Expires" instead of "Renews," with the exact end date — **screenshot it**
 
 Alternative route: **App Store app → tap your profile (top right) → Subscriptions → ReelShort → Cancel**.
+
+German-language searchers: the path is the same — **Einstellungen → Apple ID → Abos → ReelShort → Abo kündigen** (iOS), or **Google Play → Zahlungen & Abonnements → Abonnements → ReelShort → Abonnement kündigen** (Android).
 
 ## Cancel on Android (Google Play billing)
 
@@ -84,7 +86,7 @@ Neither route is guaranteed, and both work best within a few days of the charge.
 
 ## If you want to keep watching without the subscription
 
-Canceling does not mean quitting. The play we recommend in our [ReelShort review](/reviews/reelshort/) is to run the coin economy after the intro week: at the $29.99 pack rate, coins cost about $0.46 an episode — cheaper than the $22.99 weekly unless you clear 50 episodes a week. And the free path is real: the VIP Gems daily drop can fund a free 1-day VIP pass at 3,000 gems, which is worth banking if you are between series. For zero-dollar tactics across all five apps, see [Best Free Short Drama Apps](/compare/best-free-short-drama-apps/).
+Canceling does not mean quitting. The play we recommend in our [ReelShort review](/reviews/reelshort/) is to run the coin economy after the intro week: at the $29.99 pack rate, coins cost about $0.46 an episode — cheaper than the $22.99 weekly unless you clear 50 episodes a week. And the free path is real: the VIP Gems daily drop can fund a free 1-day VIP pass at 3,000 gems, which is worth banking if you are between series. For zero-dollar tactics across all five apps, see [Best Free Short Drama Apps](/compare/best-free-short-drama-apps/). If you are comparing the long-run price after cancellation, see [ReelShort vs NetShort](/compare/reelshort-vs-netshort/) — NetShort holds at $19.99/week while ReelShort rises to $22.99.
 
 ---
 
