@@ -1,9 +1,9 @@
 ---
-title: "ReelShort Review 2026: Real Cost, 60 Coins & VIP Math"
-description: "ReelShort VIP: $11.99 week one, then $22.99 ($199.99/year). Episodes are 60 coins. See real cost per episode, $9.99 = 18 episodes, and the free Gems path."
+title: "ReelShort Subscription Cost 2026: 60 Coins & VIP Math"
+description: "ReelShort subscription cost: $11.99 week one, then $22.99 ($199.99/year). Episodes are 60 coins. See real cost per episode, $9.99 = 18 episodes, and the free Gems path."
 appSlug: reelshort
 publishedAt: 2026-11-10
-updatedAt: 2026-12-03
+updatedAt: 2026-12-10
 faqs:
   - question: "How much does a ReelShort subscription cost per month?"
     answer: "The intro week is $11.99. After that, the standard weekly plan is $22.99, which is about $99 a month across 4.33 weeks; the $199.99 annual plan averages $16.67 a month billed once. Prices were captured in the US App Store on 13 November 2026 and this answer was refreshed on 3 December 2026."
@@ -14,7 +14,7 @@ faqs:
   - question: "How do I cancel ReelShort on iPhone or Android?"
     answer: "iPhone/iPad: Settings → your Apple ID → Subscriptions → ReelShort → Cancel Subscription. Android: Google Play → profile → Payments & subscriptions → Subscriptions → ReelShort → Cancel subscription. Cancel at least 24 hours before renewal; access continues to the end of the paid period."
   - question: "Is ReelShort worth paying for?"
-    answer: "If you will watch more than about 26 episodes a week, the first-week VIP at $11.99 is better value than coins. If you watch less, buy one coin pack instead — coins at the best rate work out to about $0.46 an episode. The catch is the regular weekly price: after week three it rises to $22.99."
+    answer: "If you will watch more than about 26 episodes a week, the first-week VIP at $11.99 is better value than coins. If you watch less, buy one coin pack instead — coins at the best rate work out to about $0.46 an episode. The catch is the regular weekly price: after the first week it rises to $22.99."
   - question: "How much does one ReelShort episode cost?"
     answer: "60 coins per episode. Coin packs run from $4.99 (500 coins, about $0.60 an episode) to $29.99 (3,000 + 900 bonus coins, about $0.46 an episode)."
   - question: "Can I watch ReelShort for free?"
@@ -83,7 +83,7 @@ ReelShort's own terms are clear about the mechanics: cancel **at least 24 hours 
 - **iOS:** Settings → tap your name → Subscriptions → ReelShort → Cancel Subscription
 - **Android:** Google Play → profile → Payments & subscriptions → Subscriptions → ReelShort → Cancel
 
-Do it the day before week three ends, not the day of. There is no proration and no refund path for a period that already started.
+Do it on day six — the day before the intro week ends — not on day seven. There is no proration and no refund path for a period that already started.
 
 For the full tap-by-tap exit path — including the day-6 calendar reminder and the store refund route — see [how to cancel ReelShort VIP](/guides/how-to-cancel-reelshort-weekly-subscription/).
 
