@@ -3,8 +3,12 @@ title: "DramaBox Review 2026: 50 Coins/Episode, $16.99 VIP & $10 = 21 Episodes"
 description: "DramaBox costs 50 coins per episode; the $9.99 pack buys 21 episodes. VIP is $16.99 for three weeks, then $19.99 ($149.99/year). See free episodes and coin math."
 appSlug: dramabox
 publishedAt: 2026-11-10
-updatedAt: 2026-11-13
+updatedAt: 2026-12-03
 faqs:
+  - question: "DramaBox vs ReelShort: which is cheaper in 2026?"
+    answer: "DramaBox is cheaper per episode (50 coins vs 60, about $0.37 vs $0.46 at the best pack rate) and its $19.99 steady weekly price undercuts ReelShort's $22.99. ReelShort's $11.99 first week is cheaper for a single binge week."
+  - question: "How do I cancel DramaBox on iPhone or Android?"
+    answer: "iOS: Settings → your Apple ID → Subscriptions → DramaBox → Cancel Subscription. Android: Google Play → profile → Payments & subscriptions → Subscriptions → DramaBox → Cancel subscription. Cancel at least 24 hours before renewal; access continues to the end of the paid period."
   - question: "Is DramaBox free to watch?"
     answer: "Partly. On the title we tested in November 2026, episodes 1–6 played without payment and episode 7 triggered the unlock prompt. You can also collect reward coins from daily check-ins, rewarded ads and one-off login bonuses, which is enough for roughly 2–4 extra episodes a day — not a whole series."
   - question: "How much does one DramaBox episode cost?"
@@ -111,6 +115,52 @@ Production quality is inconsistent in the way this whole category is inconsisten
 Against ReelShort, DramaBox wins on library size and slightly on free-episode generosity; ReelShort wins on production polish and clearer plan options. Against NetShort, DramaBox costs more per episode but has far more to watch. The full breakdown with live prices is in our [DramaBox vs ReelShort comparison](/compare/dramabox-vs-reelshort/).
 
 If you only want to spend as little as possible, read our guide to [watching DramaBox free](/guides/how-to-watch-dramabox-free/) before you top up — the reward-coin order of operations matters more than people expect.
+
+## DramaBox vs ReelShort: cost, catalogue and exit path compared
+
+The two apps compete on different strengths, and the numbers make it clear:
+
+| | DramaBox | ReelShort |
+|---|---|---|
+| Coins per episode | 50 | 60 |
+| Episodes from $9.99 | 21 | 18 |
+| Best rate per episode | ~$0.37 | ~$0.46 |
+| Intro weekly | $16.99 for three weeks | $11.99 for one week |
+| Standard weekly | $19.99 | $22.99 |
+| Annual | $149.99 | $199.99 |
+| Break-even vs coins | ~46 episodes/week | ~26 episodes/week |
+| Free sample we observed | 6 episodes | Several episodes + VIP Gems |
+
+ReelShort wins the first week and the production polish. DramaBox wins everything after the intro period: a lower steady weekly price, a $50 cheaper annual plan, cheaper coins and a much larger catalogue. If you are comparing the **ReelShort subscription cost** after its intro week against DramaBox's, the answer is $22.99 versus $19.99 — and DramaBox's weekly plan also breaks even later, so the two are closest for heavy viewers. For the longer comparison, see [DramaBox vs ReelShort](/compare/dramabox-vs-reelshort/).
+
+## DramaBox VIP cost and cancellation by device
+
+The weekly plan is $16.99 for the first three weeks, then $19.99; annual is $149.99. Prices were captured on 13 November 2026 and this section was refreshed on 3 December 2026. Cancellation is handled by the store, not the DramaBox app:
+
+- **iPhone/iPad:** Settings → your name → Subscriptions → DramaBox → Cancel Subscription. The subscription follows your Apple ID across devices.
+- **Android phone/tablet:** Google Play → profile icon → Payments & subscriptions → Subscriptions → DramaBox → Cancel subscription. Sign in with the Google account that bought it.
+
+Cancel at least 24 hours before the renewal date. VIP access continues until the paid week or year ends, and coins remain in your account. There is no proration for a period that already started, and coins and memberships are non-refundable once used.
+
+## Is DramaBox worth it in 2026? Break-even by viewing habit
+
+**Two or three episodes a night (about 20 a week):** buy the $9.99 coin pack. It covers 21 episodes at 50 coins each and costs nothing to stop.
+
+**One series every week or two (40–60 episodes a week):** the $16.99 intro weeks are good value and the $19.99 weekly plan becomes reasonable once you clear roughly 46 episodes a week. Track a week before committing.
+
+**A series every few days, all year:** the $149.99 annual plan is the cheapest route in this group — about $2.88 a week — and it includes offline downloads and 1080p. It only wins if you are still watching in month nine.
+
+The free path is a discount, not a substitute: daily check-ins and rewarded ads fund roughly two to four episodes a day. Read [how to watch DramaBox free](/guides/how-to-watch-dramabox-free/) before paying.
+
+## DramaBox coins FAQ: expiry, refunds and locked titles
+
+**Do reward coins expire?** Treat them as a short-term balance. DramaBox spends coins first and consumes reward coins automatically when your balance runs short, so they rarely sit untouched for long.
+
+**Can I get a refund?** The app's terms say coins and memberships are non-refundable once used. For an accidental renewal, ask the store — Apple's reportaproblem.apple.com or Google Play's order history — rather than DramaBox.
+
+**Why can't I unlock a title with coins?** Some content is membership-only. Coins will not open it at any price; only VIP does. Check the unlock tips before topping up for a title you have not sampled.
+
+**Data update:** in-app prices captured 13 November 2026; this section refreshed 3 December 2026. Regional stores and promotions differ.
 
 ---
 

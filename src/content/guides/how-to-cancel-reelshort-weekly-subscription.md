@@ -4,8 +4,14 @@ description: "ReelShort VIP: $11.99 week one, then $22.99. Cancel on day 6 in iO
 relatedAppSlugs:
   - reelshort
 publishedAt: 2026-11-10
-updatedAt: 2026-11-13
+updatedAt: 2026-12-03
 faqs:
+  - question: "How much does a ReelShort subscription cost per month?"
+    answer: "The first week is $11.99; the standard week is $22.99, which works out to roughly $99 a month if it renews every week. The $199.99 annual plan averages $16.67 a month but is billed once. Prices captured 13 November 2026, refreshed 3 December 2026."
+  - question: "How do I cancel a ReelShort yearly subscription?"
+    answer: "Use the same store path as the weekly plan: iOS Settings → Apple ID → Subscriptions → ReelShort, or Google Play → Payments & subscriptions → Subscriptions. Cancel at least 24 hours before the annual renewal date; VIP normally continues until the paid year ends, and a refund for unused months is not guaranteed."
+  - question: "Can I cancel ReelShort from my iPad or Android tablet?"
+    answer: "Yes, as long as the tablet uses the same Apple ID or Google account that bought the subscription. iPhone and iPad share an Apple ID subscription; Android phones and tablets share a Google Play subscription. A different account will not show the plan."
   - question: "Can I cancel ReelShort VIP inside the app?"
     answer: "No. ReelShort subscriptions are billed through the App Store or Google Play, and cancellation only works in your phone's subscription settings: iOS → Settings → your Apple ID → Subscriptions → ReelShort → Cancel Subscription. ReelShort's own terms direct you there and ask you to cancel at least 24 hours before the renewal date."
   - question: "When exactly should I cancel to avoid the $22.99 renewal?"
@@ -87,6 +93,49 @@ Neither route is guaranteed, and both work best within a few days of the charge.
 ## If you want to keep watching without the subscription
 
 Canceling does not mean quitting. The play we recommend in our [ReelShort review](/reviews/reelshort/) is to run the coin economy after the intro week: at the $29.99 pack rate, coins cost about $0.46 an episode — cheaper than the $22.99 weekly unless you clear 50 episodes a week. And the free path is real: the VIP Gems daily drop can fund a free 1-day VIP pass at 3,000 gems, which is worth banking if you are between series. For zero-dollar tactics across all five apps, see [Best Free Short Drama Apps](/compare/best-free-short-drama-apps/). If you are comparing the long-run price after cancellation, see [ReelShort vs NetShort](/compare/reelshort-vs-netshort/) — NetShort holds at $19.99/week while ReelShort rises to $22.99.
+
+## ReelShort subscription cost before you cancel (2026 numbers)
+
+Knowing the price makes the cancellation decision easier. These figures were captured in the US App Store on 13 November 2026 and refreshed on 3 December 2026; your store may show a different amount or an account-specific offer.
+
+| What you pay | Price | What happens next |
+|---|---|---|
+| Intro VIP week | $11.99 | First 7 days; the next charge is the standard rate |
+| Standard VIP week | $22.99 | Auto-renews weekly until cancelled |
+| Annual VIP | $199.99 | $3.85/week, renews after 12 months |
+| Coin pack fallback | $9.99 | 1,100 coins ≈ 18 episodes, no renewal |
+
+At $22.99 a week, ReelShort costs about **$100 a month** and roughly **$1,195 a year** if left untouched. The annual plan cuts that to $199.99. Cancel on day six and you keep the whole intro week for $11.99 — the cheapest outcome of all.
+
+## How to cancel ReelShort on iPhone, iPad and Android tablet
+
+The menus are the same as on a phone, but the account you are signed into decides whether the subscription appears.
+
+- **iPhone and iPad (Apple ID billing):** Settings → your name → Subscriptions → ReelShort → Cancel Subscription. An Apple ID subscription follows you across every iOS device, so cancelling on an iPad also cancels the iPhone copy. If nothing appears, you are signed into a different Apple ID than the one that purchased VIP.
+- **Android phone and tablet (Google Play billing):** Play Store → profile icon → Payments & subscriptions → Subscriptions → ReelShort → Cancel subscription. Tablets without the Play Store can still manage the plan in a browser at play.google.com while signed into the purchasing Google account.
+- **Shared or family accounts:** the subscription is tied to the purchaser, not the person watching. Ask the account holder to cancel; ReelShort support cannot do it from the app side.
+
+After cancelling, tap back into the subscription screen once and confirm it reads "Expires", not "Renews". Save a screenshot with the date.
+
+## How to cancel a ReelShort yearly subscription
+
+Annual VIP uses the identical store path — iOS Settings → Apple ID → Subscriptions, or Google Play → Payments & subscriptions → Subscriptions — but the timing matters more. Cancelling stops the next 12-month renewal; it does not normally refund the months you have already paid for. If the annual charge happened yesterday, request a refund through Apple's reportaproblem.apple.com or Google Play's order history and explain the accidental renewal; approval is discretionary. If you are mid-year and still watching, leaving the plan active is usually cheaper than buying $22.99 weeks on top of it.
+
+## ReelShort cancellation FAQ: billing, refunds and coming back
+
+### Can I cancel ReelShort on someone else's phone?
+
+No. The subscription screen is tied to the Apple ID or Google account that paid. You can sign into that account on your own device, but you cannot cancel a subscription billed to somebody else's account from yours.
+
+### Will cancelling delete my account or coins?
+
+No. Cancelling only stops recurring billing. Your login, watch history, coins, reward coins and VIP Gems stay in the account; reward coins can still expire under ReelShort's terms, so spend them soon.
+
+### Can I subscribe again later?
+
+Yes. Re-subscribing starts a new billing period, but the $11.99 intro offer is not guaranteed for returning users — check the price on the paywall before you tap. If you want the cheapest long-term setup, compare the annual number above against the coin path in our [ReelShort review](/reviews/reelshort/) before renewing.
+
+**Data update:** pricing last verified 13 November 2026; this guide was refreshed 3 December 2026. Menu labels vary by OS version and region; the store-settings route does not.
 
 ---
 
