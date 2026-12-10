@@ -8,7 +8,7 @@ faqs:
   - question: "Is GoodShort worth paying for?"
     answer: "For subscribers, quietly yes: its $11.99 intro weekly runs for three weeks (not one, like ReelShort's), the steady rate is $18.99 — under everyone else's — and the $129.99 annual plan is the cheapest yearly VIP in the category at about $2.50 a week. For coin buyers it is a wash with DramaBox: the same 50 coins an episode and near-identical pack rates. The weak spot is free viewing: its reward economy pays roughly 50 bonus a day with no free route to VIP."
   - question: "How much does one GoodShort episode cost?"
-    answer: "50 coins or Bonus — the same rate as DramaBox. The $29.99 pack (3,000 coins plus a bonus that varied between +1,050 and +1,500 across our sessions) works out to roughly $0.33–0.37 an episode, statistically a tie with DramaBox's $0.37."
+    answer: "50 coins or Bonus — the same rate as DramaBox. The top $49.99 pack buys 5,000 coins plus a 2,000-coin bonus (+40%), about $0.36 an episode; right now even the $4.99 tier carries +100% bonus, or $0.25 an episode. Bonus percentages rotate, so recalculate on the day you buy."
   - question: "How much does a GoodShort subscription cost?"
     answer: "Weekly VIP is $11.99 for the first three weeks (a stated 37% off the $18.99 list), then $18.99 a week. On the in-app purchase path we also saw US$12.99 intro and US$19.99 steady — see the payment-channel note below. Yearly VIP is $129.99 (US$149.99 in-app), about $2.50 a week."
   - question: "Why does GoodShort show two different prices?"
@@ -31,18 +31,18 @@ GoodShort leans on volume and breadth. Its VIP shelf claims **100,000+ dramas** 
 
 ## Coin math: a dead heat with DramaBox
 
-Episodes cost **50 coins or Bonus**, matching DramaBox exactly. The packs, captured in the US App Store:
+Episodes cost **50 coins or Bonus**, matching DramaBox exactly. The packs on the current paywall (captured 10 December 2026):
 
 | Pack | Price | Coins (incl. bonus) | Episodes at 50 coins |
 |---|---|---|---|
-| 500 | $4.99 | 500 | 10 |
+| 500 + 500 | $4.99 | 1,000 | 20 |
 | 1,000 + 50 | $9.99 | 1,050 | 21 |
-| 2,000 + bonus | $19.99 | 2,200–2,500* | 44–50 |
-| 3,000 + bonus | $29.99 | 4,050–4,500* | 81–90 |
+| 2,000 + 500 | $19.99 | 2,500 | 50 |
+| 5,000 + 2,000 | $49.99 | 7,000 | 140 |
 
-\* The bonus percentage **changed between our sessions** — +10%/+35% on one visit, +25%/+50% on the next, minutes apart. These are rotating promotions, not fixed tiers.
+\* Bonus percentages rotate — the same paywall currently shows **+100%, +5%, +25% and +40%** across the four tiers, so the coin totals above reflect this capture and will move between sessions.
 
-At the conservative end, the $29.99 pack works out to **$0.37 an episode** — a dead heat with DramaBox. At the promotional end, $0.33, which would make it the cheapest coin product we have measured. **Our $10 test:** the $9.99 pack buys about **21 episodes** — pack-for-pack identical to DramaBox's, since both carry the same 1,000 + 50 structure. GoodShort only pulls ahead on the $29.99 tier when the bigger bonus banner is up.
+At the top tier, $49.99 works out to **about $0.36 an episode**; the $4.99 tier with its +100% bonus is even cheaper at **$0.25 an episode** while the promotion lasts. **Our $10 test:** the $9.99 pack buys about **21 episodes** — pack-for-pack identical to DramaBox's, since both carry the same 1,000 + 50 structure.
 
 ## The subscription ladder — cheapest in the category, with a catch
 
@@ -59,7 +59,7 @@ Here is where GoodShort quietly beats everyone:
 - **Steady state $18.99/week** — under DramaBox's $19.99, NetShort's $19.99, and way under ReelShort's $22.99.
 - **Annual $129.99** — about **$2.50 a week**, the cheapest yearly VIP we have measured (DramaBox $149.99, NetShort $149.99, ReelShort $199.99).
 
-**The break-even:** at the best coin rate, $11.99 buys the equivalent of about 1,618 coins ≈ **32 episodes a week**. If you binge five episodes a day, the intro weeks pay for themselves twice over.
+**The break-even:** at the current best coin rate ($4.99 for 1,000 coins incl. bonus), $11.99 buys the equivalent of roughly **2,400 coins ≈ 48 episodes a week**. At the top-tier rate it is about 33 episodes. Either way, if you binge five episodes a day the intro weeks pay for themselves.
 
 **The catch: two price ladders.** Within a single session we captured the store showing US$12.99 intro / US$19.99 steady / US$149.99 yearly, and minutes later $11.99 / $18.99 / $129.99 — with both **Web Pay** and **In-app Pay** buttons sitting at the bottom of the screen. The most plausible read: paying through the web channel avoids Apple's cut and the savings pass to you, roughly 8%. We cannot confirm the mechanism from screenshots alone, so treat it as a checkout-time experiment: tap both buttons and compare before you confirm. If web pay is genuinely cheaper, that is real money — $20 a year on the annual plan.
 
@@ -82,7 +82,7 @@ Standard for the category: auto-renew with cancellation in your phone's subscrip
 ## Who should use GoodShort
 
 - **Subscribers.** The $11.99×3-weeks intro, $18.99 steady state and $129.99 annual are the best subscription ladder in the category on pure price.
-- **Big-pack coin buyers on promo weeks.** If the +50% bonus banner is up, the $29.99 pack briefly becomes the cheapest coins we have measured.
+- **Big-pack coin buyers on promo weeks.** The $49.99 tier currently adds +2,000 bonus coins (+40%) — good value if the +40% banner is still up.
 - **Fantasy readers.** The werewolf/vampire/dragon shelf is a genuine second pillar, not a tag.
 
 ## Who should skip it
