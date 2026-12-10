@@ -8,11 +8,11 @@ faqs:
   - question: "Is GoodShort worth paying for?"
     answer: "For subscribers, quietly yes: its $11.99 intro weekly runs for three weeks (not one, like ReelShort's), the steady rate is $18.99 — under everyone else's — and the $129.99 annual plan is the cheapest yearly VIP in the category at about $2.50 a week. For coin buyers it is a wash with DramaBox: the same 50 coins an episode and near-identical pack rates. The weak spot is free viewing: its reward economy pays roughly 50 bonus a day with no free route to VIP."
   - question: "How much does one GoodShort episode cost?"
-    answer: "50 coins or Bonus — the same rate as DramaBox. The top $49.99 pack buys 5,000 coins plus a 2,000-coin bonus (+40%), about $0.36 an episode; right now even the $4.99 tier carries +100% bonus, or $0.25 an episode. Bonus percentages rotate, so recalculate on the day you buy."
+    answer: "50 coins or Bonus — the same rate as DramaBox. On Web Pay the top $49.99 pack buys 5,000 coins plus 2,000 bonus (+40%), about $0.36 an episode; In-app Pay cuts that bonus to +25% (about $0.48). The $4.99 tier carries +100% bonus on both paths, or $0.25 an episode. Bonus percentages rotate, so recalculate on the day you buy."
   - question: "How much does a GoodShort subscription cost?"
-    answer: "Weekly VIP is $11.99 for the first three weeks (a stated 37% off the $18.99 list), then $18.99 a week. On the in-app purchase path we also saw US$12.99 intro and US$19.99 steady — see the payment-channel note below. Yearly VIP is $129.99 (US$149.99 in-app), about $2.50 a week."
+    answer: "On Web Pay, weekly VIP is $11.99 for the first three weeks (a stated 37% off the $18.99 list), then $18.99 a week; yearly is $129.99, about $2.50 a week. Switch to In-app Pay and the same plans cost $12.99/$19.99 weekly and $149.99 yearly — see the payment-channel note below."
   - question: "Why does GoodShort show two different prices?"
-    answer: "Across a single testing session the app displayed two price ladders: $11.99/$18.99 weekly and $129.99 yearly on one screen, US$12.99/US$19.99/US$149.99 on another, with both Web Pay and In-app Pay buttons at the bottom. The pattern strongly suggests the web payment channel undercuts Apple's in-app pricing by about 8% — worth checking both buttons at checkout."
+    answer: "The two buttons at the bottom of the paywall switch the entire price book. Web Pay shows $11.99/$18.99 weekly and $129.99 yearly; In-app Pay shows $12.99/$19.99 weekly and $149.99 yearly. Web Pay also adds a bigger coin bonus on the $19.99 and $49.99 packs — it is cheaper on every line, by roughly 8% on subscriptions. Tap Web Pay before you confirm."
   - question: "Can I watch GoodShort for free?"
     answer: "Slowly. Locked episodes open at 50 coins each, and the Rewards tab pays about 320 bonus in the first check-in week (30/30/50/30/30/60/90), 4 bonus per ad batch, and 5–10 bonus for watching episodes daily. Third-party offer walls advertise 1,000+ bonus for playing games. It works out to roughly one unlocked episode a day of moderate grinding — the weakest free path we have measured, with no free route to VIP days."
   - question: "What is GoodShort's catalogue like?"
@@ -31,7 +31,7 @@ GoodShort leans on volume and breadth. Its VIP shelf claims **100,000+ dramas** 
 
 ## Coin math: a dead heat with DramaBox
 
-Episodes cost **50 coins or Bonus**, matching DramaBox exactly. The packs on the current paywall (captured 10 December 2026):
+Episodes cost **50 coins or Bonus**, matching DramaBox exactly. The packs on the Web Pay path (captured 10 December 2026):
 
 | Pack | Price | Coins (incl. bonus) | Episodes at 50 coins |
 |---|---|---|---|
@@ -40,9 +40,9 @@ Episodes cost **50 coins or Bonus**, matching DramaBox exactly. The packs on the
 | 2,000 + 500 | $19.99 | 2,500 | 50 |
 | 5,000 + 2,000 | $49.99 | 7,000 | 140 |
 
-\* Bonus percentages rotate — the same paywall currently shows **+100%, +5%, +25% and +40%** across the four tiers, so the coin totals above reflect this capture and will move between sessions.
+\* Bonus percentages rotate **and differ by payment path**. On Web Pay the four tiers show +100%/+5%/+25%/+40%; switch to In-app Pay and the same $19.99 and $49.99 tiers drop to **+10% and +25%**. The totals above are the Web Pay capture and will move between sessions.
 
-At the top tier, $49.99 works out to **about $0.36 an episode**; the $4.99 tier with its +100% bonus is even cheaper at **$0.25 an episode** while the promotion lasts. **Our $10 test:** the $9.99 pack buys about **21 episodes** — pack-for-pack identical to DramaBox's, since both carry the same 1,000 + 50 structure.
+At the top tier, $49.99 works out to **about $0.36 an episode** on Web Pay and **$0.48** on In-app Pay; the $4.99 tier with its +100% bonus is even cheaper at **$0.25 an episode** on both paths while the promotion lasts. **Our $10 test:** the $9.99 pack buys about **21 episodes** — pack-for-pack identical to DramaBox's, since both carry the same 1,000 + 50 structure.
 
 ## The subscription ladder — cheapest in the category, with a catch
 
@@ -61,7 +61,16 @@ Here is where GoodShort quietly beats everyone:
 
 **The break-even:** at the current best coin rate ($4.99 for 1,000 coins incl. bonus), $11.99 buys the equivalent of roughly **2,400 coins ≈ 48 episodes a week**. At the top-tier rate it is about 33 episodes. Either way, if you binge five episodes a day the intro weeks pay for themselves.
 
-**The catch: two price ladders.** Within a single session we captured the store showing US$12.99 intro / US$19.99 steady / US$149.99 yearly, and minutes later $11.99 / $18.99 / $129.99 — with both **Web Pay** and **In-app Pay** buttons sitting at the bottom of the screen. The most plausible read: paying through the web channel avoids Apple's cut and the savings pass to you, roughly 8%. We cannot confirm the mechanism from screenshots alone, so treat it as a checkout-time experiment: tap both buttons and compare before you confirm. If web pay is genuinely cheaper, that is real money — $20 a year on the annual plan.
+**The catch: two price ladders.** Toggling the two buttons at the bottom of the paywall switches the whole price book:
+
+| | Web Pay | In-app Pay |
+|---|---|---|
+| Intro week | $11.99 (3 weeks) | $12.99 (3 weeks) |
+| Steady week | $18.99 | $19.99 |
+| Annual | $129.99 | $149.99 |
+| $49.99 coin bonus | +2,000 (+40%) | +1,250 (+25%) |
+
+Web Pay is cheaper on **every** line — roughly 8% on subscriptions, and it stacks a bigger coin bonus too. The likely reason is that the web channel avoids Apple's in-app cut, but we cannot confirm the mechanism from screenshots alone. What is confirmed: tap **Web Pay**, not In-app Pay, before you confirm — on the annual plan alone that is **$20 a year**.
 
 ## The free path is an afterthought
 
@@ -97,4 +106,4 @@ GoodShort versus DramaBox is the fairest fight in this category — same 50-coin
 
 ---
 
-*Pricing captured in the US App Store on 13 November 2026. GoodShort displays two price ladders (Web Pay vs In-app Pay) and rotates coin-pack bonuses; prices differ by region and change without notice — verify on your own paywall before buying. We do not accept payment for rankings; see our [methodology](/about/).*
+*Pricing captured in the US App Store on 13 November 2026 and re-verified on both payment paths on 10 December 2026. GoodShort displays two price ladders (Web Pay vs In-app Pay) and rotates coin-pack bonuses; prices differ by region and change without notice — verify on your own paywall before buying. We do not accept payment for rankings; see our [methodology](/about/).*
