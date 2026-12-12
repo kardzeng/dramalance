@@ -1,10 +1,12 @@
 ---
-title: "ReelShort Subscription Cost 2026: 60 Coins & VIP Math"
-description: "ReelShort subscription cost: $11.99 week one, then $22.99 ($199.99/year). Episodes are 60 coins. See real cost per episode, $9.99 = 18 episodes, and the free Gems path."
+title: "ReelShort Subscription Cost 2026: $11.99 First Week, Then $22.99"
+description: "How much is ReelShort? VIP is $11.99 for the first week, then $22.99 ($199.99/year); episodes cost 60 coins. See full pricing, coin math and the free Gems path."
 appSlug: reelshort
 publishedAt: 2026-11-10
-updatedAt: 2026-12-10
+updatedAt: 2026-12-12
 faqs:
+  - question: "How much is ReelShort?"
+    answer: "ReelShort VIP is $11.99 for the first week, then $22.99 a week unless you cancel. The annual plan is $199.99 billed once. Without VIP, episodes cost 60 coins each. US App Store prices captured 13 November 2026; your store may differ."
   - question: "How much does a ReelShort subscription cost per month?"
     answer: "The intro week is $11.99. After that, the standard weekly plan is $22.99, which is about $99 a month across 4.33 weeks; the $199.99 annual plan averages $16.67 a month billed once. Prices were captured in the US App Store on 13 November 2026 and this answer was refreshed on 3 December 2026."
   - question: "Is a ReelShort yearly subscription worth it?"
@@ -29,7 +31,7 @@ faqs:
 
 ## The 30-second verdict
 
-ReelShort is worth it **if you treat it as a subscription product**. Its VIP week one at $11.99 unlocks every episode, removes ads, and throws in a daily reward — and the break-even against coins is about 26 episodes a week, below DramaBox's ~46 but above NetShort's ~21. The trap is week four: the price steps up to $22.99 and stays there, and coins at that point are often the cheaper instrument again.
+ReelShort is worth it **if you treat it as a subscription product**. Its VIP week one at $11.99 unlocks every episode, removes ads, and throws in a daily reward — and the break-even against coins is about 26 episodes a week, below DramaBox's ~46 but above NetShort's ~21. The trap is the week-two renewal: right after the first week the price steps up to $22.99 and stays there, and coins at that point are often the cheaper instrument again.
 
 If you are a sampler — one series, then gone — buy a single coin pack and cancel nothing. If you are a binger, take the intro week, set a renewal reminder, and decide before it expires.
 
@@ -66,12 +68,12 @@ Episodes cost 60 coins — a fifth more than DramaBox's 50 — and the packs loo
 
 Coins make sense for one series. They stop making sense long before you would think.
 
-## The VIP math — and the week-four cliff
+## The VIP math — and the week-two cliff
 
 The subscription is where ReelShort gets aggressive, in both directions:
 
 - **Week one: $11.99** (48% off the $22.99 list price). At the best coin rate, $11.99 buys the equivalent of about 1,559 coins ≈ **26 episodes**. Watch more than that in a week and VIP has already paid for itself — with ad-free viewing and 1080P on top.
-- **Week four onward: $22.99/week.** The break-even climbs to about **50 episodes a week**. Below that, you are overpaying versus coins.
+- **Week two onward: $22.99/week.** After the first week the break-even climbs to about **50 episodes a week**. Below that, you are overpaying versus coins.
 - **Yearly: $199.99**, which works out to $3.85 a week. If you are still watching in month nine, this beats everything — but it is a 12-month commitment, so do not buy it in week one.
 
 Practical read: the $11.99 intro week is the best first-week deal in this category. The correct play is to subscribe once, binge hard for seven days, then make a conscious decision before the $22.99 auto-renewal hits.
@@ -101,7 +103,7 @@ For the full tap-by-tap exit path — including the day-6 calendar reminder and 
 
 ## How it compares
 
-DramaBox is the coins product: cheaper per episode, deeper catalogue, pricier intro week. ReelShort is the subscription product: cheapest first week in the category, ad-free, and the only one with a free path to VIP days. The full side-by-side with live prices is in [DramaBox vs ReelShort](/compare/dramabox-vs-reelshort/), and if you are optimizing for zero spend, start with [how to watch DramaBox free](/guides/how-to-watch-dramabox-free/) — the mechanics differ more than the marketing suggests. For the subscription-vs-subscription case, see [ReelShort vs NetShort](/compare/reelshort-vs-netshort/), where the $22.99 week-four price is compared against NetShort's $19.99 steady state.
+DramaBox is the coins product: cheaper per episode, deeper catalogue, pricier intro week. ReelShort is the subscription product: cheapest first week in the category, ad-free, and the only one with a free path to VIP days. The full side-by-side with live prices is in [DramaBox vs ReelShort](/compare/dramabox-vs-reelshort/), and if you are optimizing for zero spend, start with [how to watch DramaBox free](/guides/how-to-watch-dramabox-free/) — the mechanics differ more than the marketing suggests. For the subscription-vs-subscription case, see [ReelShort vs NetShort](/compare/reelshort-vs-netshort/), where the $22.99 post-intro price is compared against NetShort's $19.99 steady state.
 
 ## ReelShort subscription cost in 2026: every price in one table
 
@@ -120,7 +122,7 @@ The monthly number is where people get surprised. A standard $22.99 week repeate
 
 The yearly plan is the cheapest way to keep ReelShort running if you watch every week, and the worst way to "try it out". At $199.99 it works out to $3.85 a week — less than a coffee — and it undercuts the standard weekly plan by about **83%** over 52 weeks. At the best coin rate, $3.85 a week buys about eight episodes; VIP removes ads and unlocks the catalogue, which is a meaningful upgrade over coin-by-coin viewing.
 
-The catch is commitment. Annual memberships auto-renew as a 12-month plan, and cancelling generally stops the next renewal rather than refunding unused months. Our advice: take the $11.99 intro week first, then decide. If you are still opening ReelShort in week three and you watch at least eight episodes a week, switching to annual is defensible. If your habit is one series a month, it is not.
+The catch is commitment. Annual memberships auto-renew as a 12-month plan, and cancelling generally stops the next renewal rather than refunding unused months. Our advice: take the $11.99 intro week first, then decide. If you are still watching after the intro week and you clear at least eight episodes a week, switching to annual is defensible. If your habit is one series a month, it is not.
 
 ## Is ReelShort worth it in 2026? Three honest scenarios
 

@@ -1,16 +1,18 @@
 ---
-title: "GoodShort Subscription Cost 2026: 50 Coins, VIP Price & Free Path"
-description: "GoodShort subscription cost and VIP pricing: $11.99 intro week for three weeks, then $18.99; $129.99 a year. Episodes are 50 coins. See the full price ladder and free path."
+title: "GoodShort Subscription Cost 2026: VIP Price, Discounts & 50 Coins"
+description: "How much is GoodShort? VIP is $11.99/week for three weeks, then $18.99; annual $129.99. Episodes cost 50 coins. See discounts, coin packs and Web Pay vs In-app prices."
 appSlug: goodshort
 publishedAt: 2026-11-10
-updatedAt: 2026-12-10
+updatedAt: 2026-12-12
 faqs:
   - question: "Is GoodShort worth paying for?"
     answer: "For subscribers, quietly yes: its $11.99 intro weekly runs for three weeks (not one, like ReelShort's), the steady rate is $18.99 — under everyone else's — and the $129.99 annual plan is the cheapest yearly VIP in the category at about $2.50 a week. For coin buyers it is a wash with DramaBox: the same 50 coins an episode and near-identical pack rates. The weak spot is free viewing: its reward economy pays roughly 50 bonus a day with no free route to VIP."
   - question: "How much does one GoodShort episode cost?"
     answer: "50 coins or Bonus — the same rate as DramaBox. On Web Pay the top $49.99 pack buys 5,000 coins plus 2,000 bonus (+40%), about $0.36 an episode; In-app Pay cuts that bonus to +25% (about $0.48). The $4.99 tier carries +100% bonus on both paths, or $0.25 an episode. Bonus percentages rotate, so recalculate on the day you buy."
-  - question: "How much does a GoodShort subscription cost?"
+  - question: "How much is a GoodShort membership or subscription?"
     answer: "On Web Pay, weekly VIP is $11.99 for the first three weeks (a stated 37% off the $18.99 list), then $18.99 a week; yearly is $129.99, about $2.50 a week. Switch to In-app Pay and the same plans cost $12.99/$19.99 weekly and $149.99 yearly — see the payment-channel note below."
+  - question: "Does GoodShort have a discount or promo code?"
+    answer: "The discount we have verified is the Web Pay intro rate: $11.99 a week for the first three weeks instead of $18.99. In-app Pay charges $12.99 a week for the same intro period. We have not verified any working GoodShort promo codes, so check the paywall rather than trusting coupon sites."
   - question: "Why does GoodShort show two different prices?"
     answer: "The two buttons at the bottom of the paywall switch the entire price book. Web Pay shows $11.99/$18.99 weekly and $129.99 yearly; In-app Pay shows $12.99/$19.99 weekly and $149.99 yearly. Web Pay also adds a bigger coin bonus on the $19.99 and $49.99 packs — it is cheaper on every line, by roughly 8% on subscriptions. Tap Web Pay before you confirm."
   - question: "Can I watch GoodShort for free?"
@@ -57,7 +59,7 @@ Here is where GoodShort quietly beats everyone:
 
 - **$11.99 a week for the first three weeks** (a coupon screen confirms "37% OFF, weekly VIP's first 3 weeks", struck through from $18.99). ReelShort's famous intro week lasts *one* week; DramaBox's $16.99 intro lasts three. GoodShort gives you three weeks to decide at the lowest intro price.
 - **Steady state $18.99/week** — under DramaBox's $19.99, NetShort's $19.99, and way under ReelShort's $22.99.
-- **Annual $129.99** — about **$2.50 a week**, the cheapest yearly VIP we have measured (DramaBox $149.99, NetShort $149.99, ReelShort $199.99).
+- **Annual $129.99** — about **$2.50 a week**, the cheapest yearly VIP we have measured (DramaBox $149.99, ReelShort $199.99). NetShort's annual price is not confirmed in our records, so we do not quote one here.
 
 **The break-even:** at the current best coin rate ($4.99 for 1,000 coins incl. bonus), $11.99 buys the equivalent of roughly **2,400 coins ≈ 48 episodes a week**. At the top-tier rate it is about 33 episodes. Either way, if you binge five episodes a day the intro weeks pay for themselves.
 
