@@ -5,13 +5,13 @@ appSlugs:
   - reelshort
   - netshort
 publishedAt: 2026-11-10
-updatedAt: 2026-11-13
+updatedAt: 2026-12-14
 verdict: "ReelShort for payers — cheaper coins ($0.46 vs $0.65 an episode), premium originals, and the category's cheapest first VIP week. NetShort for free viewers — it's the only app with per-episode ad-unlock and a Lucky Spin that can win a 1-month VIP pass."
 faqs:
   - question: "Which is cheaper, ReelShort or NetShort?"
     answer: "For paying viewers, ReelShort: 60 coins an episode works out to about $0.46 at the best pack rate, versus NetShort's 98 coins at roughly $0.65 — and ReelShort's $9.99 starter pack beats NetShort's $9.99 pack, which only buys about 11 episodes. For non-payers, NetShort: it is the only one with a watch-2-ads-per-episode unlock."
   - question: "Which app has the better subscription?"
-    answer: "ReelShort wins the first week ($11.99 versus NetShort's $15.99, or about $11.99 with NetShort's new-user coupon — but NetShort's coupon lasts two weeks). The steady state flips it: NetShort stays at $19.99 a week, while ReelShort jumps to $22.99 after week one. Annually, NetShort ($149.99) beats ReelShort ($199.99) by 25%."
+    answer: "ReelShort wins the first week ($11.99 versus NetShort's $15.99, or about $11.99 with NetShort's new-user coupon — but NetShort's coupon lasts two weeks). The steady state flips it: NetShort stays at $19.99 a week, while ReelShort jumps to $22.99 after week one. For a 12-month plan, ReelShort's annual price is $199.99; we do not quote a NetShort annual price because it is not confirmed in our records."
   - question: "Can I watch NetShort or ReelShort completely free?"
     answer: "NetShort, more easily. It unlocks one episode per 2 ads watched, pays a fast task list (check-ins, article reads, ad views) and runs a daily Lucky Spin that can win a 1-month VIP pass. ReelShort's free path — reward coins plus a VIP Gems daily drop — can also fund free VIP days, but each one takes far more grinding."
   - question: "Which app has more show variety?"
@@ -38,7 +38,7 @@ Quick rule: **willing to spend money → ReelShort. Watching free on principle �
 | Cheapest entry pack | $4.99 (500 coins) | none visible ($9.99 smallest) |
 | Weekly VIP (intro) | **$11.99** (week 1) | $15.99 (weeks 1–2; ~$11.99 with new-user coupon) |
 | Weekly VIP (regular) | $22.99 after week 1 | **$19.99** steady, no cliff |
-| Yearly VIP | $199.99 (~$3.85/wk) | **$149.99** (~$2.88/wk) |
+| Yearly VIP | $199.99 (~$3.85/wk) | Not confirmed — no figure quoted |
 | Per-episode free unlock | None | **2 ads = 1 episode** |
 | Free VIP path | VIP Gems daily drop → 1-day pass (heavy grind) | Lucky Spin daily → can win 3-day / **1-month VIP** |
 | Genre lean | Flagship originals, high fantasy, anime shelf | Web-novel adaptations, widest category shelf, Community tab |
@@ -48,7 +48,7 @@ Quick rule: **willing to spend money → ReelShort. Watching free on principle �
 
 **If you buy coins:** ReelShort wins everywhere. Its best-rate episode costs $0.46 against NetShort's $0.65 — a 40% premium for NetShort — and the gap is worst at the starter tier, where $9.99 buys 18 episodes on ReelShort but only 11 on NetShort. A 60-episode series costs about $28 on ReelShort versus $39 on NetShort. NetShort also lacks a visible $4.99 sampler pack, so "just one series" experiments start $5 higher.
 
-**If you subscribe:** Week one belongs to ReelShort — $11.99 against NetShort's $15.99 (about $11.99 after its new-user $4-off coupon, which applies to two billing periods). But the trajectories diverge sharply: ReelShort steps up to $22.99 after a single week, while NetShort settles at $19.99 with no step-up at all. From week three onward, NetShort is the cheaper weekly habit — and its annual plan undercuts ReelShort's by $50. The break-evens land close: about 26 episodes a week for ReelShort's intro week, about 21 for NetShort's.
+**If you subscribe:** Week one belongs to ReelShort — $11.99 against NetShort's $15.99 (about $11.99 after its new-user $4-off coupon, which applies to two billing periods). But the trajectories diverge sharply: ReelShort steps up to $22.99 after a single week, while NetShort settles at $19.99 with no step-up at all. From week three onward, NetShort is the cheaper weekly habit. ReelShort's annual plan is $199.99; we do not quote a NetShort annual price because it is not confirmed in our records. The break-evens land close: about 26 episodes a week for ReelShort's intro week, about 21 for NetShort's.
 
 **The crossover, in one sentence:** a one-week binge favors ReelShort; a months-long habit flips to NetShort's $19.99 or, better, to DramaBox's $19.99 with a far deeper catalogue.
 
@@ -72,7 +72,7 @@ One caveat shared by both: reward coins are spent automatically when your paid b
 
 - You are a **non-payer**: per-episode ad-unlock plus the spin and task economy can genuinely get you to the credits for $0
 - You want shelf breadth — Plot Twist, Mystery, Karma Payback — or you read the original web novels
-- You'll subscribe long-term: $19.99 steady state with no week-one cliff, and a $149.99 annual plan
+- You'll subscribe long-term: $19.99 steady state with no week-one cliff
 
 ## What both apps get wrong
 

@@ -1,9 +1,9 @@
 ---
 title: "NetShort Review 2026: 98 Coins/Episode, $15.99 VIP & Free Path"
-description: "NetShort costs 98 coins per episode ($9.99 = 11 episodes), VIP is $15.99 then $19.99 ($149.99/year). See coin math, 2-ad free unlocks, and NetShort vs DramaBox."
+description: "NetShort costs 98 coins per episode ($9.99 = 11 episodes), VIP is $15.99 then $19.99 (annual price unconfirmed). See coin math, 2-ad free unlocks, and NetShort vs DramaBox."
 appSlug: netshort
 publishedAt: 2026-11-10
-updatedAt: 2026-12-03
+updatedAt: 2026-12-14
 faqs:
   - question: "Are NetShort coins cheaper than DramaBox coins?"
     answer: "No. NetShort charges 98 coins per episode versus DramaBox's 50, and its best $49.99 pack works out to about $0.65 an episode against DramaBox's $0.37. NetShort wins on the free path, not on coin value."
@@ -14,7 +14,7 @@ faqs:
   - question: "How much does one NetShort episode cost?"
     answer: "98 coins per episode — the highest per-episode price in the category. The smallest coin pack shown was $9.99 for 1,000 + 100 coins (about $0.89 an episode); the best value is the $49.99 pack for 5,000 + 2,500 coins, which works out to about $0.65 an episode. Compare DramaBox at $0.37 and ReelShort at $0.46."
   - question: "How much is NetShort VIP?"
-    answer: "Weekly VIP is $15.99 a week for the first two weeks (list price $19.99), then $19.99 a week. A fresh install also gets a $4-off coupon for the first two billing periods, which drops the intro weeks to about $11.99. Annual VIP is $149.99, the same price as DramaBox's yearly plan."
+    answer: "Weekly VIP is $15.99 a week for the first two weeks (list price $19.99), then $19.99 a week. A fresh install also gets a $4-off coupon for the first two billing periods, which drops the intro weeks to about $11.99. We do not quote an annual price because NetShort's yearly figure is not confirmed in our records — check the paywall for the current number."
   - question: "When is NetShort VIP worth it?"
     answer: "At roughly 21 episodes a week. VIP at $15.99 buys the equivalent of about 2,078 coins at the best pack rate, and episodes cost 98 coins each — so if you binge more than about 21 episodes a week (three a day), the weekly subscription beats coins. Below that, buy coins or grind the free path."
   - question: "How do I cancel NetShort VIP?"
@@ -62,7 +62,7 @@ There is also a VIP Points redemption (300 points extends VIP by a day), which m
 
 ## The VIP math
 
-Weekly VIP is **$15.99 for the first two weeks** (struck through from $19.99), then **$19.99/week**. Annual is **$149.99** — the same number as DramaBox's yearly plan, and $50 cheaper than ReelShort's.
+Weekly VIP is **$15.99 for the first two weeks** (struck through from $19.99), then **$19.99/week**. We do not publish an annual figure: NetShort's yearly price is not confirmed in our records, so check the in-app paywall if you are considering a 12-month plan.
 
 - At $15.99, VIP buys the equivalent of about 2,078 coins at the best pack rate ≈ **21 episodes a week**. Three episodes a day is the break-even.
 - On a fresh install we were also shown a **$4-off coupon for the first two billing periods**, which drops the intro weeks to roughly $11.99 — briefly the cheapest intro in the category, matching ReelShort's famous first week, but for *two* weeks instead of one.
@@ -86,7 +86,7 @@ The fine print is standard for the category: benefits activate within 24 hours o
 
 ReelShort is the subscription flagship with the cheapest first week and premium originals; NetShort is the free-economy play with the widest genre shelf and a no-cliff $19.99 steady state. The full side-by-side is in [ReelShort vs NetShort](/compare/reelshort-vs-netshort/), the coin-champion breakdown is in our [DramaBox review](/reviews/dramabox/), and if you are optimizing for zero spend across apps, start with [how to watch DramaBox free](/guides/how-to-watch-dramabox-free/) — then apply the same task discipline to NetShort's richer Rewards tab.
 
-For readers searching "NetShort vs DramaBox": NetShort charges **98 coins per episode** vs DramaBox's **50**; a $9.99 pack buys **11 episodes** vs **21**; both annual plans are **$149.99**. If you subscribe and want out, the exit path is in [how to cancel NetShort VIP](/guides/how-to-cancel-netshort-subscription/).
+For readers searching "NetShort vs DramaBox": NetShort charges **98 coins per episode** vs DramaBox's **50**; a $9.99 pack buys **11 episodes** vs **21**. DramaBox's annual plan is **$149.99**; NetShort's annual price is not confirmed in our records, so we do not quote one. If you subscribe and want out, the exit path is in [how to cancel NetShort VIP](/guides/how-to-cancel-netshort-subscription/).
 
 ## NetShort coins: what 98 coins per episode really costs
 
@@ -111,14 +111,14 @@ If you are choosing between the two, this is the table to keep open:
 | Best rate per episode | ~$0.65 | ~$0.37 |
 | Intro weekly | $15.99 for two weeks (about $11.99 with the new-user coupon) | $16.99 for three weeks |
 | Standard weekly | $19.99, no step-up | $19.99 after the intro |
-| Annual | $149.99 | $149.99 |
+| Annual | Not confirmed — no figure quoted | $149.99 |
 | Ad-to-unlock an episode | 2 ads, one episode at a time | No direct equivalent |
 
-DramaBox wins on paid value and catalogue depth; NetShort wins on the zero-dollar route and genre variety. The subscriptions converge at $19.99 a week and $149.99 a year, so if you are going to pay monthly there is little between them — the decision comes down to which shelf you prefer and whether you will use the two-ad unlock. For the full five-app view, see [best free short drama apps](/compare/best-free-short-drama-apps/).
+DramaBox wins on paid value and catalogue depth; NetShort wins on the zero-dollar route and genre variety. The weekly subscriptions converge at $19.99, so if you are going to pay week to week there is little between them — the decision comes down to which shelf you prefer and whether you will use the two-ad unlock. For the full five-app view, see [best free short drama apps](/compare/best-free-short-drama-apps/).
 
 ## NetShort subscription cost and cancellation by device
 
-Weekly VIP is $15.99 for the first two weeks and $19.99 afterwards; the annual plan is $149.99. Renewal charges can land within 24 hours before the period ends, so cancellation belongs in your phone's store settings, at least a day early.
+Weekly VIP is $15.99 for the first two weeks and $19.99 afterwards; we do not quote an annual figure because NetShort's yearly price is not confirmed in our records. Renewal charges can land within 24 hours before the period ends, so cancellation belongs in your phone's store settings, at least a day early.
 
 - **iPhone/iPad:** Settings → your Apple ID → Subscriptions → NetShort → Cancel. The same Apple ID subscription appears on both devices.
 - **Android phone/tablet:** Google Play → profile → Payments & subscriptions → Subscriptions → NetShort → Cancel subscription. Use the Google account that made the purchase.
