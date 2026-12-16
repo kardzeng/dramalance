@@ -4,7 +4,6 @@ description: "How much is GoodShort? VIP is $11.99/week for three weeks, then $1
 appSlug: goodshort
 publishedAt: 2026-11-10
 updatedAt: 2026-12-12
-draft: true
 faqs:
   - question: "Is GoodShort worth paying for?"
     answer: "For subscribers, quietly yes: its $11.99 intro weekly runs for three weeks (not one, like ReelShort's), the steady rate is $18.99 — under everyone else's — and the $129.99 annual plan is the cheapest yearly VIP in the category at about $2.50 a week. For coin buyers it is a wash with DramaBox: the same 50 coins an episode and near-identical pack rates. The weak spot is free viewing: its reward economy pays roughly 50 bonus a day with no free route to VIP."

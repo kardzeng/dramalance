@@ -4,7 +4,6 @@ description: "ShortMax sells the cheapest trial pack in short drama — $3.49 fo
 appSlug: shortmax
 publishedAt: 2026-11-10
 updatedAt: 2026-11-13
-draft: true
 faqs:
   - question: "Is ShortMax worth paying for?"
     answer: "For a first taste, yes — its $3.49 pack (350 coins + 350 bonus) works out to about $0.25 an episode, the cheapest trial in the category. For a habit, no: the $19.99 weekly pass has no intro discount, breaks even only at about 48 episodes a week (the highest in the category), and rivals underbid it at every step. ShortMax is a coin app disguised as a subscription app."
