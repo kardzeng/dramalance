@@ -81,7 +81,7 @@ Then attach `dramalance.com` in the Cloudflare Pages project settings.
 
 ### After go-live checklist
 
-1. Paste real tracking URLs for ShortMax and GoodShort into `src/data/affiliate.ts`. DramaBox, ReelShort, and NetShort already use DramaCPS links. Do not add a custom redirect wrapper.
+1. Paste a real tracking URL for GoodShort into `src/data/affiliate.ts`. DramaBox, ReelShort, NetShort, and ShortMax already use DramaCPS links. Do not add a custom redirect wrapper.
 2. Submit `https://dramalance.com/sitemap-index.xml` in Google Search Console.
 3. Verify prices in `src/data/apps.ts` against each official app.
 4. First-hand copy is already written under `src/content/` (5 reviews, 5 compares, 4 guides).
@@ -101,7 +101,7 @@ Target: SEO score ≥ 95. This repo already ships per-page title/description/can
 ## Data notes
 
 - Change prices/scores in `src/data/apps.ts` only.
-- DramaBox, ReelShort, and NetShort already use real DramaCPS links in `src/data/affiliate.ts`. ShortMax and GoodShort are still `REPLACE_WITH_DRAMACPS_TRACKING_LINK`.
+- DramaBox, ReelShort, NetShort, and ShortMax already use real DramaCPS links in `src/data/affiliate.ts`. GoodShort is still `REPLACE_WITH_DRAMACPS_TRACKING_LINK`.
 - Verify all prices against official apps before publishing.
 
 ## Compliance checklist (do not skip)

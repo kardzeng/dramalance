@@ -25,7 +25,7 @@ export const affiliateLinks: Record<AffiliateKey, string> = {
   dramabox: 'https://r.reelsgo.tv/p0yfHS2cSUpl',
   reelshort: 'https://r.reelsgo.tv/r14565GNbbzG',
   netshort: 'https://r.reelsgo.tv/rRlVMqdsSd8Q',
-  shortmax: `https://${PLACEHOLDER_HOST}/shortmax`,
+  shortmax: 'https://r.reelsgo.tv/vtcZPpnvfUAG',
   goodshort: `https://${PLACEHOLDER_HOST}/goodshort`,
 };
 
