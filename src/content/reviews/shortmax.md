@@ -3,14 +3,14 @@ title: "ShortMax Review 2026: The $3.49 Sampler and the $19.99 Wall"
 description: "ShortMax sells the cheapest trial pack in short drama — $3.49 for 14 episodes — but its $19.99 weekly pass has no intro discount and its bonus coins expire in 5 days. Full coin math from in-app testing."
 appSlug: shortmax
 publishedAt: 2026-11-10
-updatedAt: 2026-11-13
+updatedAt: 2026-12-16
 faqs:
   - question: "Is ShortMax worth paying for?"
     answer: "For a first taste, yes — its $3.49 pack (350 coins + 350 bonus) works out to about $0.25 an episode, the cheapest trial in the category. For a habit, no: the $19.99 weekly pass has no intro discount, breaks even only at about 48 episodes a week (the highest in the category), and rivals underbid it at every step. ShortMax is a coin app disguised as a subscription app."
   - question: "How much does one ShortMax episode cost?"
     answer: "50 coins per episode. Packs run $3.49 (350 + 350 coins, ~$0.25/ep) to $34.99 (3,500 + 700 coins, ~$0.42/ep). Unusually, the smallest pack is the best value — on bigger packs the per-episode rate worsens to $0.42–0.50, worse than DramaBox's $0.37."
   - question: "How much is ShortMax VIP?"
-    answer: "Weekly Pass Pro is $19.99 a week — flat, with no intro discount, the only major app in the category that doesn't offer one. Annual Pass Pro is $149.99 (about $2.88 a week), which matches DramaBox and NetShort but loses to GoodShort's $129.99."
+    answer: "Weekly Pass Pro is $19.99 a week — flat, with no intro discount, the only major app in the category that doesn't offer one. Annual Pass Pro is $149.99 (about $2.88 a week), matching DramaBox but losing to GoodShort's $129.99. NetShort's annual price is not confirmed in our records, so we do not quote one here."
   - question: "Do ShortMax bonus coins expire?"
     answer: "Yes — and fast. ShortMax's own rules state bonus is valid for 5 days and is automatically expired and liquidated after that, the shortest validity we have measured. ReelShort's reward coins merely 'can expire'; ShortMax's have a hard deadline. Earn and spend within the same week, or you are donating to the house."
   - question: "Can I watch ShortMax for free?"
@@ -50,7 +50,7 @@ Every rival we have tested builds a staircase — a cheap intro week, then a ste
 
 - **Weekly Pass Pro: $19.99/week, flat.** The banner markets "~$2.86/Day" — a curious unit, and the only subscription in our comparison with **no intro discount**. ReelShort starts at $11.99, DramaBox at $16.99, NetShort at $15.99, GoodShort at $11.99 for three weeks. ShortMax starts where they end.
 - **The break-even is ~48 episodes a week** at the best big-pack coin rate — the highest in the category by a wide margin (DramaBox 46 on its *regular* price; GoodShort 32 on its intro). Unless you are watching seven episodes a day, every single day, coins are the better instrument.
-- **Annual Pass Pro: $149.99** (~$0.41/day), which ties DramaBox and NetShort and loses to GoodShort's $129.99. If you have watched on ShortMax for months, the annual pass is defensible; buying it in week one is not.
+- **Annual Pass Pro: $149.99** (~$0.41/day), which ties DramaBox and loses to GoodShort's $129.99. NetShort's annual price is not confirmed in our records, so we do not quote one here. If you have watched on ShortMax for months, the annual pass is defensible; buying it in week one is not.
 
 **The fine print has one unique clause:** purchases "cannot be utilized in TikTok Mini Programs" — ShortMax also runs inside TikTok's mini-app ecosystem, and your coins do not travel between the two. Auto-renewal charges 24 hours before expiry, there is no refund after a successful renewal, and cancellation runs through iOS Settings → Subscriptions → Shortmax or the in-app **Manage Membership** page (support: shorttv.service@shorttv.live).
 

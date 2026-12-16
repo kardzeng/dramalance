@@ -8,7 +8,7 @@ appSlugs:
   - goodshort
   - shortmax
 publishedAt: 2026-11-10
-updatedAt: 2026-11-13
+updatedAt: 2026-12-16
 verdict: "DramaBox is the best all-rounder — the cheapest big-pack coins ($0.37 an episode), the deepest catalogue and the strongest free rewards loop. ReelShort wins if you will subscribe ($11.99 intro week), NetShort wins if you won't pay at all (2 ads = 1 episode), GoodShort wins on the annual plan ($129.99), and ShortMax's $3.49 pack is the cheapest way to try the format. There is no single winner — there is a right tool for each kind of viewer."
 faqs:
   - question: "What is the best short drama app overall?"
@@ -57,7 +57,7 @@ Two rules we held ourselves to: prices below are the ones **displayed on the pay
 | Weekly intro | $16.99 × 3 wks | $11.99 × 1 wk | $15.99 × 2 wks | $11.99 × 3 wks | none |
 | Weekly steady | $19.99 | $22.99 | $19.99 | $18.99 | $19.99 |
 | Intro break-even | ~46 eps/wk | ~26 eps/wk | ~21 eps/wk | ~32 eps/wk | ~48 eps/wk |
-| Annual | $149.99 | $199.99 | $149.99 | **$129.99** | $149.99 |
+| Annual | $149.99 | $199.99 | Not confirmed | **$129.99** | $149.99 |
 | Free-path ceiling | ~100–200 coins/day | Coins + free VIP days | Coins + 2 ads/ep + VIP lottery | ~50 bonus/day | ~150–250/day, **expires in 5 days** |
 | Signature extra | 16,000+ titles, AI chat | Anime shelf, Classics | Community tab, widest genres | 100,000+ claim, fantasy shelf | Chinese titles in feed |
 | Best for | Most people | Daily bingers | Non-payers | Annual subscribers | First-timers |
@@ -91,7 +91,7 @@ Coins suit samplers; subscriptions suit bingers. The question is always the same
 | DramaBox | $16.99 × 3 wks | ~46 eps/wk | $19.99 |
 | ShortMax | none | ~48 eps/wk | $19.99 from day one |
 
-Read this table as three decisions. **One binge week:** ReelShort's $11.99 is the best single week, full stop. **A monthly habit:** GoodShort's three-week $11.99 intro gives you the longest evaluation window, and its $18.99 steady state undercuts everyone. **A months-long commitment:** the annual plans sort to GoodShort ($129.99) ahead of DramaBox, NetShort and ShortMax (tied at $149.99) and far ahead of ReelShort ($199.99).
+Read this table as three decisions. **One binge week:** ReelShort's $11.99 is the best single week, full stop. **A monthly habit:** GoodShort's three-week $11.99 intro gives you the longest evaluation window, and its $18.99 steady state undercuts everyone. **A months-long commitment:** among the annual plans we can confirm, GoodShort ($129.99) leads DramaBox and ShortMax (tied at $149.99), which in turn undercut ReelShort ($199.99). NetShort's annual price is not confirmed in our records, so we do not quote one here.
 
 ShortMax is the caution flag: its pass starts at $19.99 with no intro discount, and no rival's steady price is higher. We could not construct a viewing pattern where it wins.
 
@@ -124,7 +124,7 @@ The cheapest sustained coins ($0.37 an episode), a 16,000+ catalogue heavy on ma
 
 ### #2 ReelShort — the subscription flagship
 
-Production values that look like television, a $11.99 first week that breaks even at 26 episodes (the category's best weekly deal), ad-free 1080p, and the only anime shelf plus a VIP-only Classics library. The week-four cliff — $22.99, a 92% jump — is the price of that polish. Full numbers in our [ReelShort review](/reviews/reelshort/).
+Production values that look like television, a $11.99 first week that breaks even at 26 episodes (the category's best weekly deal), ad-free 1080p, and the only anime shelf plus a VIP-only Classics library. After the first week it jumps to $22.99 — a 92% rise — which is the price of that polish. Full numbers in our [ReelShort review](/reviews/reelshort/).
 
 ### #3 NetShort — the free-economy play
 
