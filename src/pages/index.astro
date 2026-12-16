@@ -64,7 +64,7 @@ const faqs = [
 
 <BaseLayout
   title={`Best Short Drama Apps ${year} — Ranked & Compared | DramaLance`}
-  description={`Independent ${year} rankings of DramaBox, ReelShort, NetShort, ShortMax, and GoodShort. Compare price, free path, and paywall fairness before you subscribe.`}
+  description={`Independent ${year} rankings of DramaBox, ReelShort, and NetShort. Compare price, free path, and paywall fairness before you subscribe.`}
   canonicalPath="/"
   ogImage={pageOgImage('/')}
   showAffiliateDisclosure
@@ -103,8 +103,6 @@ const faqs = [
             { slug: 'dramabox', class: 'left-[36%] top-[34%] z-30 w-[30%] -rotate-[9deg]' },
             { slug: 'reelshort', class: 'left-[28%] top-[4%] z-20 w-[25%] rotate-[8deg]' },
             { slug: 'netshort', class: 'left-[4%] top-[18%] z-10 w-[23%] -rotate-[14deg]' },
-            { slug: 'shortmax', class: 'right-[4%] top-[24%] z-20 w-[22%] rotate-[12deg]' },
-            { slug: 'goodshort', class: 'left-[16%] top-[58%] z-20 w-[23%] rotate-[10deg]' },
           ].map(({ slug, class: pos }) => {
             const app = ranked.find((a) => a.slug === slug);
             if (!app?.iconSrc) return null;

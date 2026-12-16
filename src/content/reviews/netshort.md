@@ -114,7 +114,7 @@ If you are choosing between the two, this is the table to keep open:
 | Annual | Not confirmed — no figure quoted | $149.99 |
 | Ad-to-unlock an episode | 2 ads, one episode at a time | No direct equivalent |
 
-DramaBox wins on paid value and catalogue depth; NetShort wins on the zero-dollar route and genre variety. The weekly subscriptions converge at $19.99, so if you are going to pay week to week there is little between them — the decision comes down to which shelf you prefer and whether you will use the two-ad unlock. For the full five-app view, see [best free short drama apps](/compare/best-free-short-drama-apps/).
+DramaBox wins on paid value and catalogue depth; NetShort wins on the zero-dollar route and genre variety. The weekly subscriptions converge at $19.99, so if you are going to pay week to week there is little between them — the decision comes down to which shelf you prefer and whether you will use the two-ad unlock. For the free-path comparison, see [best free short drama apps](/compare/best-free-short-drama-apps/).
 
 ## NetShort subscription cost and cancellation by device
 

@@ -6,6 +6,7 @@ appSlugs:
   - goodshort
 publishedAt: 2026-11-10
 updatedAt: 2026-11-13
+draft: true
 verdict: "Coin buyers: dead heat — both charge 50 coins an episode and near-identical pack rates. Subscribers: GoodShort wins on every tier ($11.99 intro × 3 weeks, $18.99 steady, $129.99 annual). Free viewers: DramaBox, easily — its rewards economy pays 3–4× more daily, with real auto-deduction mechanics to navigate instead of nothing."
 faqs:
   - question: "Which is cheaper, DramaBox or GoodShort?"

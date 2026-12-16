@@ -5,13 +5,7 @@
  * Do NOT wrap links in a custom redirect layer.
  */
 
-export const AFFILIATE_KEYS = [
-  'dramabox',
-  'reelshort',
-  'netshort',
-  'shortmax',
-  'goodshort',
-] as const;
+export const AFFILIATE_KEYS = ['dramabox', 'reelshort', 'netshort'] as const;
 
 export type AffiliateKey = (typeof AFFILIATE_KEYS)[number];
 
@@ -25,8 +19,6 @@ export const affiliateLinks: Record<AffiliateKey, string> = {
   dramabox: 'https://r.reelsgo.tv/p0yfHS2cSUpl',
   reelshort: 'https://r.reelsgo.tv/r14565GNbbzG',
   netshort: 'https://r.reelsgo.tv/rRlVMqdsSd8Q',
-  shortmax: `https://${PLACEHOLDER_HOST}/shortmax`,
-  goodshort: `https://${PLACEHOLDER_HOST}/goodshort`,
 };
 
 export function isAffiliateKey(key: string): key is AffiliateKey {
