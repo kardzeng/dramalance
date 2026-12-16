@@ -26,7 +26,7 @@ export const affiliateLinks: Record<AffiliateKey, string> = {
   reelshort: 'https://r.reelsgo.tv/r14565GNbbzG',
   netshort: 'https://r.reelsgo.tv/rRlVMqdsSd8Q',
   shortmax: 'https://r.reelsgo.tv/vtcZPpnvfUAG',
-  goodshort: `https://${PLACEHOLDER_HOST}/goodshort`,
+  goodshort: 'https://r.reelsgo.tv/2pNYapHaOU5g',
 };
 
 export function isAffiliateKey(key: string): key is AffiliateKey {
